@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="gradSneha" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="76" fill="url(#gradSneha)" stroke="#ddd6fe" stroke-width="4"/>
+  <circle cx="80" cy="62" r="28" fill="#ffffff" opacity="0.95"/>
+  <path d="M 38 126 A 44 44 0 0 1 122 126 Z" fill="#ffffff" opacity="0.95"/>
+  <text x="80" y="150" font-family="'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">SNEHA</text>
+</svg>

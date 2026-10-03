@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse student startup ideas across EdTech, HealthTech, AgriTech, FinTech, CleanTech, GovTech and compare XML vs JSON data schemas." />
+    <title>Startup Ideas Matrix – FounderHub</title>
+    
+    <!-- External CSS (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Internal CSS Demonstrator (Unit 3, Slides 29-35) -->
+    <style>
+        .schema-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .schema-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html" class="active">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Internal Quick-Jump Navigation Links (Unit 2, Slides 68 & 70) ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#ideas-grid">&#128161; All Startup Concepts</a></li>
+                <li><a href="#comparison-matrix">&#128202; Domain Matrix (Table &amp; Rowspan)</a></li>
+                <li><a href="#xml-vs-json">&#128196; XML vs JSON Comparison</a></li>
+                <li><a href="#data-schemas">&#128203; Live Data Schemas</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== Page Header ===== -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Student Startup Ideas Directory</h1>
+                <p>
+                    Explore verified concepts submitted by student founders. Features an in-depth domain matrix with 
+                    HTML table cell merges (<code>rowspan</code> &amp; <code>colspan</code>) and data format comparisons.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== Startup Ideas Grid ===== -->
+        <section class="section" id="ideas-grid">
+            <div class="container">
+                <h2 class="section-title">Verified Student Concepts (9 Domains)</h2>
+                <p class="section-subtitle">
+                    Each concept addresses a concrete market pain point. Connect with the creators through the 
+                    <a href="contact.html">Contact &amp; Matching Form</a>.
+                </p>
+
+                <div class="grid-3">
+
+                    <!-- Idea 1: EdTech -->
+                    <article class="idea-card" id="edtech">
+                        <span class="idea-domain">EdTech</span>
+                        <h3>AI-Powered Peer Tutoring App</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Students preparing for competitive exams like JEE, GATE, and CAT struggle to find affordable, <u>on-demand peer tutors</u> in their regional languages.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>An algorithmic matching platform pairing junior students with verified seniors who scored in the top 1<sup>st</sup> percentile.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">HTML5/CSS3</span>
+                            <span class="tag">React</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Peer tutoring improves retention by up to <strong>45%</strong> compared to static lectures.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 2: HealthTech -->
+                    <article class="idea-card" id="healthtech">
+                        <span class="idea-domain">HealthTech</span>
+                        <h3>Campus Mental Wellness Tracker</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Rising stress and burnout in university hostels with severe shortage of licensed counselors and <mark>social stigma</mark> around seeking help.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A completely anonymous daily mood journal that delivers personalized micro-wellness routines and emergency campus helpline routing.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Healthcare Ethics</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Mental health is health. Zero personal data collected &mdash; 100% anonymous.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 3: AgriTech -->
+                    <article class="idea-card" id="agritech">
+                        <span class="idea-domain">AgriTech</span>
+                        <h3>Smart Crop Advisory System</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Smallholder farmers lose up to 35% of crops due to unpredictable weather, improper pest control, and lack of localized H<sub>2</sub>O moisture data.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A multimodal WhatsApp chatbot connected to low-cost soil IoT sensors, providing alerts in 8 regional languages.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">IoT / ESP32</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">WhatsApp API</span>
+                            <span class="tag">Agronomy</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Helping farmers optimize water usage by <strong>30%</strong> via sensor telemetry.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 4: FinTech -->
+                    <article class="idea-card" id="fintech">
+                        <span class="idea-domain">FinTech</span>
+                        <h3>Student UPI Expense &amp; Split Tracker</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>College students living away from home struggle with budget management, roommate expense splitting, and impulsive monthly spend.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>Gamified expense tracking with automated SMS/UPI parse, round-up micro-savings, and roommate balance reconciliation.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Data Visualisation</span>
+                            <span class="tag">FinTech</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Teaching foundational financial literacy through daily habit gamification.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 5: CleanTech -->
+                    <article class="idea-card" id="cleantech">
+                        <span class="idea-domain">CleanTech</span>
+                        <h3>Hostel Energy &amp; CO<sub>2</sub> Dashboard</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>College hostels and academic blocks waste thousands of kilowatt-hours annually due to unmonitored air conditioning and lighting.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>Smart sub-metering devices with a public dormitory energy leaderboard, reducing carbon footprint (CO<sub>2</sub>) through friendly gamification.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">IoT Hardware</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">Web Dashboard</span>
+                            <span class="tag">CleanTech</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Targeting <strong>20 Metric Tons</strong> of CO<sub>2</sub> avoidance across campus buildings.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 6: Creator Economy -->
+                    <article class="idea-card">
+                        <span class="idea-domain">Creator Economy</span>
+                        <h3>Student Creator Collaboration Network</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Student YouTubers, podcasters, and designers have no dedicated professional directory to assemble production crews or pitch brand sponsors.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A portfolio showcase where campus creators collaborate on cross-promotions, share production gear, and split ad revenues.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Community</span>
+                            <span class="tag">Video Editing</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;From dorm room studios to mainstream digital media companies.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 7: GovTech -->
+                    <article class="idea-card">
+                        <span class="idea-domain">GovTech</span>
+                        <h3>Civic Grievance Transparency Tracker</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Citizens submitting municipal complaints about potholes, water leaks, or streetlights face opaque turnaround times and lack of accountability.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A public civic tracker that aggregates municipal portals, automatically pings designated ward officers, and publishes resolution SLA stats.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Open Data APIs</span>
+                            <span class="tag">Web Scraping</span>
+                            <span class="tag">Civic Tech</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Fostering transparency in municipal governance through open web technology.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 8: LegalTech -->
+                    <article class="idea-card">
+                        <span class="idea-domain">LegalTech</span>
+                        <h3>Automated Student NDA &amp; IP Generator</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Student builders often hesitate to share ideas without legal safeguards, yet cannot afford corporate attorney drafting fees.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A dynamic questionnaire generating legally compliant non-disclosure agreements, founder vest schedules, and IP assignment contracts in PDF format.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Contract Law</span>
+                            <span class="tag">PDF Generation</span>
+                            <span class="tag">TypeScript</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Safeguarding student IP rights before the first line of code is written.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                    <!-- Idea 9: FoodTech -->
+                    <article class="idea-card">
+                        <span class="idea-domain">FoodTech</span>
+                        <h3>Hostel Meal Delivery Network</h3>
+                        
+                        <p class="idea-label">Target Problem</p>
+                        <p>Students in college towns grow tired of mess food, while hundreds of talented neighborhood home cooks have no delivery distribution.</p>
+
+                        <p class="idea-label">Proposed Solution</p>
+                        <p>A scheduled subscription tiffin marketplace connecting certified home chefs with hungry hostelers for nutritious, home-style meals.</p>
+
+                        <p class="idea-label">Required Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Hyperlocal Logistics</span>
+                            <span class="tag">Mobile Web</span>
+                            <span class="tag">Operations</span>
+                        </div>
+
+                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
+                            &ldquo;Empowering culinary micro-entrepreneurs while feeding campus hostels.&rdquo;
+                        </blockquote>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Domain Evaluation Matrix Table with Rowspan & Colspan (Unit 2, Slides 55-67) ===== -->
+        <section class="section section-alt" id="comparison-matrix">
+            <div class="container">
+                <h2 class="section-title">Startup Domain Evaluation Matrix</h2>
+                <p class="section-subtitle">
+                    Demonstrating advanced HTML table structure with <code>colspan</code> (horizontal merge), 
+                    <code>rowspan</code> (vertical merge), <code>&lt;caption&gt;</code>, and accessibility scopes (Unit 2, Slides 60-61).
+                </p>
+
+                <div class="table-responsive">
+                    <table>
+                        <caption>Table 2: Sector Complexity, Market Readiness, and Resource Allocation Matrix</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Domain Sector</th>
+                                <th scope="col">Venture Concept</th>
+                                <th scope="col">Target Audience</th>
+                                <th scope="col">Development Complexity</th>
+                                <th scope="col">Regulatory Compliance</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Category 1: Education & Wellness (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
+                                    <strong>Education &amp; Student Wellness</strong>
+                                </th>
+                                <td>AI Peer Tutoring Engine</td>
+                                <td>Competitive Exam Aspirants</td>
+                                <td>Medium (ML matching)</td>
+                                <td>Low (Standard UGC)</td>
+                                <td><span class="badge-table badge-green">In Prototype</span></td>
+                            </tr>
+                            <tr>
+                                <td>Campus Mental Wellness App</td>
+                                <td>Hostel Residents &amp; Counselors</td>
+                                <td>High (Data Privacy)</td>
+                                <td>High (Medical Disclaimers)</td>
+                                <td><span class="badge-table badge-amber">Idea Stage</span></td>
+                            </tr>
+
+                            <!-- Category 2: Engineering & DeepTech (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#f0fdf4; vertical-align:middle; text-align:center;">
+                                    <strong>Engineering &amp; Sustainability</strong>
+                                </th>
+                                <td>Smart Crop Advisory (IoT)</td>
+                                <td>Small &amp; Marginal Farmers</td>
+                                <td>High (Hardware + Cloud)</td>
+                                <td>Medium (Agri Norms)</td>
+                                <td><span class="badge-table badge-blue">Field Tested</span></td>
+                            </tr>
+                            <tr>
+                                <td>Campus CO<sub>2</sub> Energy Monitor</td>
+                                <td>University Infrastructure Teams</td>
+                                <td>Medium (Embedded Sensors)</td>
+                                <td>Low (Campus Internal)</td>
+                                <td><span class="badge-table badge-green">In Prototype</span></td>
+                            </tr>
+
+                            <!-- Category 3: Commerce & Governance (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#faf5ff; vertical-align:middle; text-align:center;">
+                                    <strong>Finances &amp; Civic Governance</strong>
+                                </th>
+                                <td>Student Budget &amp; Splitter</td>
+                                <td>Undergraduates / Roommates</td>
+                                <td>Medium (UPI Integration)</td>
+                                <td>Medium (RBI / NPCI Rules)</td>
+                                <td><span class="badge-table badge-green">In Beta</span></td>
+                            </tr>
+                            <tr>
+                                <td>Civic Grievance Redressal</td>
+                                <td>Citizens &amp; Municipal Staff</td>
+                                <td>High (Government Portals)</td>
+                                <td>High (Data Protection)</td>
+                                <td><span class="badge-table badge-amber">Researching</span></td>
+                            </tr>
+
+                            <!-- Multi-column merged row (demonstrates colspan="6") -->
+                            <tr>
+                                <td colspan="6" style="background:#f8fafc; text-align:center; font-weight:600; color:var(--primary);">
+                                    &#128161; All listed student ventures are eligible for campus incubation grants up to &#8377;2,50,000.
+                                </td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="6">
+                                    <em>Source: FounderHub Academic Review Panel &bull; Evaluation criteria aligned with Web Development Curriculum.</em>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Web Fundamentals: XML vs. JSON Comparison (Web Fundamentals, Slides 10-12) ===== -->
+        <section class="section" id="xml-vs-json">
+            <div class="container">
+                <h2 class="section-title">Data Exchange Formats: XML vs. JSON</h2>
+                <p class="section-subtitle">
+                    A core Web Fundamentals topic (Slides 10-12): Comparing eXtensible Markup Language (XML) 
+                    and JavaScript Object Notation (JSON) for modern web APIs.
+                </p>
+
+                <div class="table-responsive">
+                    <table>
+                        <caption>Table 3: Architectural Comparison Between XML and JSON Data Formats</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Comparison Metric</th>
+                                <th scope="col">XML (eXtensible Markup Language)</th>
+                                <th scope="col">JSON (JavaScript Object Notation)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Syntax Structure</th>
+                                <td>Tags with opening &amp; closing pairs: <code>&lt;item&gt;...&lt;/item&gt;</code></td>
+                                <td>Key-value pairs using curly braces: <code>{"key": "value"}</code></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Payload Size &amp; Overhead</th>
+                                <td>Larger size due to repeated closing tags (verbose)</td>
+                                <td>Significantly smaller size (concise, minimal overhead)</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Parsing Speed</th>
+                                <td>Slower; requires dedicated DOM/SAX XML parsers</td>
+                                <td>Instant native parsing via <code>JSON.parse()</code> in JavaScript</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Data Types Supported</th>
+                                <td>Text strings only (attributes define typing)</td>
+                                <td>Native Strings, Numbers, Booleans, Arrays, Objects, Null</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Primary Use Cases</th>
+                                <td>Enterprise SOAP services, banking, configuration files</td>
+                                <td>Modern REST APIs, GraphQL, NoSQL documents, Web Apps</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Real-World Examples</th>
+                                <td>Financial SWIFT feeds, insurance databases, Android XML</td>
+                                <td>GitHub API, Twitter/X API, FounderHub REST Endpoints</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Live Data Schema Examples (Slide 10 vs Slide 11) -->
+                <div id="data-schemas" style="margin-top: 36px;">
+                    <h3>Live Startup Idea Payload Example in Both Formats</h3>
+                    <p>Notice the syntactic difference when transmitting the &ldquo;AI Peer Tutoring&rdquo; startup concept:</p>
+
+                    <div class="schema-container">
+
+                        <!-- XML Example -->
+                        <div>
+                            <h4 style="color:#d97706;">&#128196; XML Representation (eXtensible Markup Language)</h4>
+                            <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;startupIdea id="001"&gt;
+    &lt;title&gt;AI-Powered Peer Tutoring&lt;/title&gt;
+    &lt;domain&gt;EdTech&lt;/domain&gt;
+    &lt;founder&gt;Aarav Kumar&lt;/founder&gt;
+    &lt;status&gt;Active&lt;/status&gt;
+    &lt;techStack&gt;
+        &lt;skill&gt;HTML5&lt;/skill&gt;
+        &lt;skill&gt;CSS3&lt;/skill&gt;
+        &lt;skill&gt;Python&lt;/skill&gt;
+        &lt;skill&gt;Node.js&lt;/skill&gt;
+    &lt;/techStack&gt;
+    &lt;fundingGoal currency="INR"&gt;250000&lt;/fundingGoal&gt;
+&lt;/startupIdea&gt;</code></pre>
+                            <p style="font-size:0.85rem; color:var(--text-light);">
+                                Self-descriptive tag tree, custom tags, platform independent (Slide 10).
+                            </p>
+                        </div>
+
+                        <!-- JSON Example -->
+                        <div>
+                            <h4 style="color:#2563eb;">&#128203; JSON Representation (JavaScript Object Notation)</h4>
+                            <pre><code>{
+  "startupIdea": {
+    "id": 1,
+    "title": "AI-Powered Peer Tutoring",
+    "domain": "EdTech",
+    "founder": "Aarav Kumar",
+    "status": "Active",
+    "skills": ["HTML5", "CSS3", "Python", "Node.js"],
+    "fundingGoal": 250000,
+    "verified": true
+  }
+}</code></pre>
+                            <p style="font-size:0.85rem; color:var(--text-light);">
+                                Lightweight key-value format, native array support, fast JSON parsing (Slide 11).
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Call to Action ===== -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Have an Innovative Concept of Your Own?</h2>
+                <p>Register your concept on FounderHub and recruit fellow student developers, designers, and marketers.</p>
+                <div class="cta-btns">
+                    <a href="contact.html" class="btn btn-white">Submit Startup Concept &rarr;</a>
+                    <a href="founders.html" class="btn btn-outline-white">Browse Co-Founder Profiles</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        Academic Web Development project demonstrating HTML5 Semantic Elements, 
+                        CSS3 styling techniques, and fundamental three-tier web concepts.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Academic References</h4>
+                    <ul>
+                        <li><a href="about.html#html5-syllabus">Unit 2: HTML Tables &amp; Forms</a></li>
+                        <li><a href="about.html#css3-syllabus">Unit 3: CSS Box Model</a></li>
+                        <li><a href="#xml-vs-json">Web Fundamentals: XML vs JSON</a></li>
+                        <li><a href="contact.html">HTTP Form Submission</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Actions</h4>
+                    <ul>
+                        <li><a href="contact.html">Submit Your Idea</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com">Contact Coordinator</a></li>
+                        <li><a href="#ideas-grid">&#8593; Back to Top</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Course Project.</p>
+                <p>Demonstrating Semantic Tables, Rowspan/Colspan &amp; Web Data Protocols</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

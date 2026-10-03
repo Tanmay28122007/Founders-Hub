@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="In-depth student founder profile of Aarav Kumar on FounderHub – featuring credentials, project media, and CSS precedence demonstration." />
+    <title>Aarav Kumar Profile – FounderHub</title>
+    
+    <!-- External CSS Stylesheet (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Internal CSS Stylesheet Demonstrator (Unit 3, Slides 29-38) -->
+    <style>
+        /* 
+           Internal CSS rules defined inside <style> tag in <head>.
+           According to Unit 3 Slide 36:
+           Precedence Order: Inline CSS > Internal CSS > External CSS
+        */
+        .profile-banner-bg {
+            background-image: url('images/founder-banner.svg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            border-radius: var(--radius);
+            height: 220px;
+            margin-bottom: 24px;
+            border: 2px solid var(--border);
+            position: relative;
+        }
+
+        .precedence-internal {
+            color: #15803d; /* Forest Green applied via Internal CSS */
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html" class="active">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Quick Anchor Bookmarks ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#about-aarav">&#128100; About Aarav</a></li>
+                <li><a href="#credentials">&#127891; Academic Credentials (Table)</a></li>
+                <li><a href="#multimedia-pitch">&#127916; Voice &amp; Video Pitch</a></li>
+                <li><a href="#css-precedence">&#9878; CSS Precedence Demonstrator</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== Profile Container ===== -->
+        <div class="container" style="padding-top: 32px; padding-bottom: 64px;">
+
+            <!-- Back Link -->
+            <p style="margin-bottom: 20px;">
+                <a href="founders.html" style="font-weight:600;">&larr; Back to Founders Directory</a>
+            </p>
+
+            <!-- Banner using CSS background-image (Unit 3, Slide 52 & 73) -->
+            <div class="profile-banner-bg" role="img" aria-label="Aarav Kumar Founder Profile Banner"></div>
+
+            <div class="grid-2" style="grid-template-columns: 1fr 2fr; gap: 32px; align-items: start;">
+
+                <!-- ===== Sidebar with Founder Bio Card ===== -->
+                <aside class="card text-center" style="position:sticky; top:80px;">
+                    <img src="images/avatar-aarav.svg" alt="Aarav Kumar portrait" class="founder-avatar" style="width:110px; height:110px; margin:0 auto 16px;" />
+                    <h2 style="font-size:1.6rem; margin-bottom:4px;">Aarav Kumar</h2>
+                    <span class="role-tag">Full-Stack &amp; AI Engineer</span>
+                    <p style="font-size:0.92rem; color:var(--text-mid); margin-bottom:12px;">
+                        3<sup>rd</sup> Year B.Tech &bull; Computer Science &amp; Engineering<br />
+                        <strong>IIT Delhi</strong>, New Delhi, India
+                    </p>
+
+                    <div style="margin: 16px 0;">
+                        <span class="badge-table badge-green">&#9679; Actively Recruiting Co-Founders</span>
+                    </div>
+
+                    <hr style="margin: 16px 0;" />
+
+                    <div style="text-align:left; font-size:0.9rem;">
+                        <p><strong>Primary Domain:</strong> EdTech &amp; Machine Learning</p>
+                        <p><strong>Current Venture:</strong> AI Peer Tutoring App</p>
+                        <p><strong>Incubation:</strong> SIH 2025 Finalist Track</p>
+                        <p><strong>Availability:</strong> 15-20 hours/week</p>
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <a href="contact.html" class="btn btn-primary" style="width:100%;">Connect with Aarav &rarr;</a>
+                    </div>
+                </aside>
+
+                <!-- ===== Main Profile Details ===== -->
+                <article class="profile-details">
+
+                    <!-- Section 1: About Bio -->
+                    <section class="card" id="about-aarav" style="margin-bottom: 24px;">
+                        <h3 style="color:var(--primary); margin-bottom:12px;">&#128100; Founder Biography &amp; Vision</h3>
+                        <p>
+                            Hello! I'm <strong>Aarav Kumar</strong>, an undergraduate software engineer passionate about 
+                            democratizing competitive examination coaching across India. Growing up in a Tier-2 town, 
+                            I experienced firsthand how top-tier coaching institutes charge exorbitant fees (often exceeding &#8377;1.5 Lakhs), 
+                            locking out bright rural students from quality guidance.
+                        </p>
+                        <p>
+                            At IIT Delhi, I conceived the <em>AI Peer Tutoring Engine</em> &mdash; an algorithm-backed platform 
+                            that connects college aspirants with verified peer tutors who recently cracked the exams. 
+                            Our mission is to cut test prep expenses by <mark>over 75%</mark> while enabling collegiate seniors 
+                            to earn respectable stipends while teaching.
+                        </p>
+                        <blockquote>
+                            &ldquo;True innovation in education does not replace teachers with machines; it connects students with the right human mentors faster.&rdquo;
+                        </blockquote>
+                    </section>
+
+                    <!-- Section 2: Academic & Hackathon Credentials Table (Unit 2, Slides 55-67) -->
+                    <section class="card" id="credentials" style="margin-bottom: 24px;">
+                        <h3 style="color:var(--primary); margin-bottom:12px;">&#127891; Academic Track Record &amp; Achievements</h3>
+                        <p style="font-size:0.9rem; color:var(--text-mid);">
+                            Demonstrating a semantic HTML table with cell merges (<code>rowspan</code> and <code>colspan</code>) and scope attributes:
+                        </p>
+
+                        <div class="table-responsive" style="margin: 14px 0 0;">
+                            <table>
+                                <caption>Table 4: Aarav Kumar Academic Milestones &amp; Project Track Record</caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Year / Period</th>
+                                        <th scope="col">Milestone / Program</th>
+                                        <th scope="col">Institution / Host</th>
+                                        <th scope="col">Outcome / Grade</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Merged row example: 2024-2025 demonstrates rowspan="2" -->
+                                    <tr>
+                                        <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
+                                            <strong>2024 &ndash; 2025</strong>
+                                        </th>
+                                        <td>B.Tech Computer Science &amp; Engg.</td>
+                                        <td>IIT Delhi</td>
+                                        <td>CGPA: <strong>9.24 / 10.0</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Smart India Hackathon (SIH)</td>
+                                        <td>Ministry of Education, GoI</td>
+                                        <td><span class="badge-table badge-green">2<sup>nd</sup> Place National</span></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" style="background:#eff6ff; text-align:center;"><strong>2023</strong></th>
+                                        <td>Full-Stack Engineering Internship</td>
+                                        <td>ZetaCloud Technologies (Bengaluru)</td>
+                                        <td>REST API Performance Optimization</td>
+                                    </tr>
+                                    <!-- Merged column example: colspan="4" -->
+                                    <tr>
+                                        <td colspan="4" style="background:#f8fafc; text-align:center; font-size:0.85rem; color:var(--text-mid);">
+                                            <em>Certified in HTML5, CSS3, Data Structures &amp; Algorithms by NPTEL (Elite Gold Certification).</em>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 3: Native Multimedia Pitch (Unit 2, Slides 42-48) -->
+                    <section class="card" id="multimedia-pitch" style="margin-bottom: 24px;">
+                        <h3 style="color:var(--primary); margin-bottom:12px;">&#127916; Pitch Presentation &amp; Voice Note</h3>
+                        <p style="font-size:0.9rem;">
+                            Hear Aarav's 60-second elevator pitch recorded natively in HTML5 <code>&lt;audio&gt;</code>:
+                        </p>
+
+                        <audio controls style="width:100%; margin: 8px 0 16px;">
+                            <source src="images/sample-pitch.mp3" type="audio/mpeg" />
+                            Your browser does not support the audio element.
+                        </audio>
+
+                        <p style="font-size:0.9rem; margin-top:14px;">
+                            Watch the prototype architectural demonstration in native HTML5 <code>&lt;video&gt;</code> with custom poster:
+                        </p>
+
+                        <video controls poster="images/founder-banner.svg" style="width:100%; border-radius:8px;">
+                            <source src="images/sample-pitch.mp3" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+                    </section>
+
+                    <!-- Section 4: Live CSS Precedence Demonstrator (Unit 3, Slides 36-38, 48) -->
+                    <section class="card" id="css-precedence">
+                        <h3 style="color:var(--primary); margin-bottom:8px;">&#9878; CSS Cascading Precedence Demonstration</h3>
+                        <p style="font-size:0.9rem;">
+                            As taught in <strong>Unit 3 Slides 36-38</strong>: When styles conflict, the browser evaluates 
+                            the CSS cascade according to strict precedence rules:
+                        </p>
+
+                        <div class="precedence-card">
+                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px;">1. External CSS Rule (from <code>css/style.css</code>):</p>
+                            <p class="precedence-external">
+                                &bull; This text is blue because it is styled via the external stylesheet <code>style.css</code>.
+                            </p>
+
+                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px; margin-top:14px;">2. Internal CSS Rule (from <code>&lt;style&gt;</code> in <code>&lt;head&gt;</code>):</p>
+                            <p class="precedence-internal">
+                                &bull; This text is green because the internal stylesheet overrides external definitions.
+                            </p>
+
+                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px; margin-top:14px;">3. Inline Style (from <code>style="..."</code> attribute):</p>
+                            <p style="color: #dc2626; font-weight: 700; font-size: 1.05rem;">
+                                &bull; This text is red because inline styles hold the HIGHEST precedence over internal and external rules!
+                            </p>
+                        </div>
+
+                        <div class="table-responsive" style="margin-top: 16px;">
+                            <table style="font-size:0.88rem;">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Cascade Priority</th>
+                                        <th scope="col">CSS Type</th>
+                                        <th scope="col">Where It Is Defined</th>
+                                        <th scope="col">Overriding Behavior</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="background:#fee2e2;">
+                                        <td><strong>1 (Highest)</strong></td>
+                                        <td><strong>Inline Style</strong></td>
+                                        <td>Inside the HTML tag: <code>&lt;p style="..."&gt;</code></td>
+                                        <td>Overrides all internal and external declarations</td>
+                                    </tr>
+                                    <tr style="background:#dcfce7;">
+                                        <td><strong>2 (Medium)</strong></td>
+                                        <td><strong>Internal Style</strong></td>
+                                        <td>Inside the <code>&lt;style&gt;</code> tag in <code>&lt;head&gt;</code></td>
+                                        <td>Overrides external stylesheet rules</td>
+                                    </tr>
+                                    <tr style="background:#dbeafe;">
+                                        <td><strong>3 (Base)</strong></td>
+                                        <td><strong>External CSS</strong></td>
+                                        <td>Separate <code>style.css</code> linked via <code>&lt;link&gt;</code></td>
+                                        <td>Applies site-wide baseline presentation</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        Demonstrating HTML5 semantic layouts, native multimedia players, and CSS cascading precedence rules.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course Concepts</h4>
+                    <ul>
+                        <li><a href="#css-precedence">CSS Precedence (Slide 36)</a></li>
+                        <li><a href="#credentials">HTML Tables with Rowspan</a></li>
+                        <li><a href="#multimedia-pitch">Native HTML5 Multimedia</a></li>
+                        <li><a href="about.html#box-model">CSS Box Model</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Actions</h4>
+                    <ul>
+                        <li><a href="contact.html">Apply for Co-Foundership</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com">Email Aarav</a></li>
+                        <li><a href="#about-aarav">&#8593; Back to Bio</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Built with Pure HTML5 &amp; CSS3 &bull; No JavaScript Dependencies</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

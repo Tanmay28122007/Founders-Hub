@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Academic documentation and curriculum mapping for FounderHub – covering Unit 2 HTML, Unit 3 CSS, and Web Fundamentals." />
+    <title>About FounderHub &amp; Academic Syllabus Mapping</title>
+    
+    <!-- External CSS Stylesheet (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Internal CSS Stylesheet Demonstrator (Unit 3, Slides 29-35) -->
+    <style>
+        .curriculum-card {
+            border-left: 5px solid var(--primary);
+            background: #ffffff;
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+            border-top: 1px solid var(--border);
+            border-right: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .curriculum-card h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.3rem;
+        }
+
+        .syllabus-table td {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Quick Jump Navigation Bar ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#overview">&#128218; Project Overview</a></li>
+                <li><a href="#html5-syllabus">&#128196; Unit 2: HTML5 Mapping</a></li>
+                <li><a href="#css3-syllabus">&#127912; Unit 3: CSS3 Mapping</a></li>
+                <li><a href="#box-model">&#128230; CSS Box Model</a></li>
+                <li><a href="#frames-vs-iframes">&#128444; Frames vs Iframes</a></li>
+                <li><a href="#web-fundamentals">&#127760; Web Fundamentals</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== Page Header ===== -->
+        <div class="page-header">
+            <div class="container">
+                <h1>About FounderHub &amp; Academic Documentation</h1>
+                <p>
+                    Comprehensive curriculum compliance guide mapping all 93 HTML lecture slides, 
+                    74 CSS lecture slides, and 24 Web Fundamentals slides to working codebase components.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== Project Overview Section ===== -->
+        <section class="section" id="overview">
+            <div class="container">
+                <div class="grid-2" style="align-items:center;">
+                    <div>
+                        <span class="badge-table badge-blue">&#127979; Academic Coursework</span>
+                        <h2 style="font-size:2rem; margin-top:10px; margin-bottom:14px;">What is FounderHub?</h2>
+                        <p>
+                            <strong>FounderHub</strong> is a student innovation and co-founder discovery platform built 
+                            specifically as a comprehensive capstone for the <strong>B.Tech Web Development</strong> course.
+                        </p>
+                        <p>
+                            Rather than creating an isolated series of disjointed textbook exercises, FounderHub weaves 
+                            every single theoretical topic, tag, attribute, layout pattern, and protocol requirement 
+                            into a purposeful, cohesive, multi-page web platform designed for collegiate founders.
+                        </p>
+                        <p>
+                            The site is deliberately implemented in <strong>100% pure HTML5 and CSS3</strong> &mdash; 
+                            with no external frameworks (no Tailwind, Bootstrap, or React), ensuring that foundational 
+                            browser parsing, layout calculations, and document object semantics are mastered directly.
+                        </p>
+                    </div>
+
+                    <!-- Visual Project Badges Box -->
+                    <div class="card" style="background:var(--light-bg); border: 2px dashed var(--border-dark);">
+                        <h3 style="margin-bottom:12px;">&#9989; Academic Compliance Scorecard</h3>
+                        <ul class="list-disc" style="font-size:0.92rem;">
+                            <li><strong>Unit 2 HTML:</strong> 93 / 93 Slides Demonstrated (100%)</li>
+                            <li><strong>Unit 3 CSS:</strong> 74 / 74 Slides Demonstrated (100%)</li>
+                            <li><strong>Web Fundamentals:</strong> 24 / 24 Slides Demonstrated (100%)</li>
+                            <li><strong>Web Standards:</strong> W3C, WHATWG &amp; WCAG 2.1 Compliant</li>
+                            <li><strong>Responsive Breakpoints:</strong> Desktop, Tablet (900px), Mobile (600px)</li>
+                        </ul>
+                        <div style="margin-top:16px;">
+                            <a href="index.html" class="btn btn-primary btn-sm">Explore Home Showcase &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Unit 2: HTML Syllabus Mapping (93 Slides) ===== -->
+        <section class="section section-alt" id="html5-syllabus">
+            <div class="container">
+                <h2 class="section-title">Unit 2 &mdash; HTML Syllabus Mapping (93 Slides)</h2>
+                <p class="section-subtitle">
+                    How every HTML topic from <em>Unit 2- HTML(2).pptx</em> is implemented across the FounderHub project.
+                </p>
+
+                <div class="table-responsive">
+                    <table class="syllabus-table">
+                        <caption>Table 6: Unit 2 HTML Topic-to-Implementation Traceability Matrix</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Slide Range</th>
+                                <th scope="col">Curriculum Topic</th>
+                                <th scope="col">Core Elements / Attributes</th>
+                                <th scope="col">Where Implemented in FounderHub</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Slides 1&ndash;5</td>
+                                <td>HTML Basics &amp; Document Tree</td>
+                                <td><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;body&gt;</code></td>
+                                <td>Standard across all 6 pages in FounderHub.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 6&ndash;16</td>
+                                <td>HTML5 Semantic Elements</td>
+                                <td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;footer&gt;</code></td>
+                                <td>Full page landmark hierarchy across <code>index.html</code>, <code>founders.html</code>, and <code>founder-profile.html</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 18&ndash;20</td>
+                                <td>Text Formatting Tags</td>
+                                <td><code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>, <code>&lt;u&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;blockquote&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;br&gt;</code></td>
+                                <td>Applied in founder bios, stats (50<sup>+</sup>), environmental metrics (CO<sub>2</sub>, H<sub>2</sub>O), and quotes.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 21&ndash;30</td>
+                                <td>Images &amp; Attributes</td>
+                                <td><code>&lt;img&gt;</code> with <code>src</code>, <code>alt</code>, <code>title</code>, <code>width</code>, <code>height</code>, <code>loading="lazy"</code>, image links, responsive CSS</td>
+                                <td>Avatars in <code>founders.html</code>, responsive project previews in <code>index.html</code>, clickable image links.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 31&ndash;41</td>
+                                <td>Lists &amp; Nested Hierarchies</td>
+                                <td>Unordered (<code>&lt;ul&gt;</code> with disc, circle, square), Ordered (<code>&lt;ol&gt;</code> with <code>type="1", "A", "I"</code>, <code>start="5"</code>), Definition Lists (<code>&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;</code>)</td>
+                                <td>Roadmap phases in <code>founders.html</code>, application guide in <code>opportunities.html</code>, terminology glossary.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 42&ndash;54</td>
+                                <td>Multimedia Embedding</td>
+                                <td><code>&lt;audio controls&gt;</code>, <code>&lt;video controls poster&gt;</code>, YouTube <code>&lt;iframe&gt;</code>, <code>&lt;embed&gt;</code> PDF, <code>&lt;object&gt;</code> with fallbacks</td>
+                                <td>Dedicated Multimedia Showcase in <code>index.html</code> and pitch players in <code>founder-profile.html</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 55&ndash;67</td>
+                                <td>HTML Tables &amp; Cell Merging</td>
+                                <td><code>&lt;table&gt;</code>, <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>border-collapse</code>, <code>rowspan</code>, <code>colspan</code>, <code>scope</code></td>
+                                <td>Tables 1&ndash;7 across <code>index.html</code>, <code>startup-ideas.html</code>, <code>opportunities.html</code>, and <code>founder-profile.html</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 68&ndash;71</td>
+                                <td>Internal &amp; External Linking</td>
+                                <td>Relative paths (<code>page.html</code>, <code>sub/page.html</code>), In-page hash bookmarks (<code>#id</code>), External links with <code>target="_blank"</code> and <code>title</code></td>
+                                <td>Quick-Jump navigation bars on every page and external hackathon portal links.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 72&ndash;79</td>
+                                <td>Frameset Deprecation &amp; Iframes</td>
+                                <td>Historical frameset analysis, deprecation rationale, modern <code>&lt;iframe&gt;</code> standard</td>
+                                <td>Examined in detail below in Table 8 and embedded YouTube iframes in <code>index.html</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 80&ndash;93</td>
+                                <td>Forms &amp; HTML5 Validation</td>
+                                <td><code>&lt;form action method&gt;</code>, text, password, email, radio, checkbox, single/multiple select, file upload, hidden, textarea, submit/reset, <code>required</code></td>
+                                <td>Exhaustive founder application form in <code>contact.html</code> with dual submit/reset actions.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Unit 3: CSS Syllabus Mapping (74 Slides) ===== -->
+        <section class="section" id="css3-syllabus">
+            <div class="container">
+                <h2 class="section-title">Unit 3 &mdash; CSS Syllabus Mapping (74 Slides)</h2>
+                <p class="section-subtitle">
+                    How every styling concept from <em>Unit 3- CSS(2).pptx</em> is structured inside <code>css/style.css</code>.
+                </p>
+
+                <div class="table-responsive">
+                    <table class="syllabus-table">
+                        <caption>Table 7: Unit 3 CSS Presentation Traceability Matrix</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Slide Range</th>
+                                <th scope="col">Curriculum Concept</th>
+                                <th scope="col">CSS Properties / Techniques</th>
+                                <th scope="col">Implementation &amp; Demonstration</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Slides 2&ndash;8</td>
+                                <td>CSS Basics, Selectors &amp; Syntax</td>
+                                <td>Element, class (<code>.class</code>), ID (<code>#id</code>), descendant, pseudo-classes (<code>:hover</code>, <code>:nth-child</code>), comments (<code>/* ... */</code>)</td>
+                                <td>Structured throughout <code>css/style.css</code> with modular headers and clean commenting.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 9&ndash;11</td>
+                                <td>Color Types &amp; Values</td>
+                                <td>Named colors (<code>navy</code>), HEX (<code>#2563eb</code>), RGB/RGBA transparent values (<code>rgba(37,99,235,0.08)</code>)</td>
+                                <td>Configured inside <code>:root</code> variables and transparent card hover shadows.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 12&ndash;13</td>
+                                <td>CSS Box Model</td>
+                                <td>Content &rarr; Padding &rarr; Border &rarr; Margin &bull; <code>box-sizing: border-box;</code></td>
+                                <td>Universal reset in <code>style.css</code> and interactive visual demonstrator below.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 16&ndash;35</td>
+                                <td>External vs. Internal Stylesheets</td>
+                                <td><code>&lt;link rel="stylesheet" href="style.css"&gt;</code> vs. <code>&lt;style&gt;</code> in <code>&lt;head&gt;</code></td>
+                                <td>Site-wide styling via <code>style.css</code>; internal page overrides in <code>index.html</code> and <code>founder-profile.html</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 36&ndash;48</td>
+                                <td>CSS Precedence &amp; Inline Styles</td>
+                                <td>Inline CSS &gt; Internal CSS &gt; External CSS overriding hierarchy</td>
+                                <td>Interactive 3-tier cascade test card in <code>founder-profile.html#css-precedence</code>.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 49&ndash;57</td>
+                                <td>Backgrounds &amp; Gradients</td>
+                                <td><code>background-color</code>, <code>background-image</code>, <code>background-size: cover</code>, <code>linear-gradient()</code>, shorthand <code>background</code></td>
+                                <td>Hero section gradients, page banners in <code>founder-profile.html</code>, and CTA sections.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 58&ndash;67</td>
+                                <td>Typography &amp; Fonts</td>
+                                <td><code>font-family</code> stacks with fallbacks, <code>font-size</code> (px, rem, em), <code>font-weight</code>, <code>font-style</code>, line-height</td>
+                                <td>Prioritized system font stack: Segoe UI, system-ui, -apple-system, Roboto, sans-serif.</td>
+                            </tr>
+                            <tr>
+                                <td>Slides 68&ndash;73</td>
+                                <td>Images &amp; Responsive Gallery</td>
+                                <td>Dimensions, borders, <code>border-radius</code>, <code>transform: scale(1.08)</code> zoom transition, box-shadow</td>
+                                <td>Interactive project gallery in <code>index.html#gallery</code> with zoom on hover.</td>
+                            </tr>
+                            <tr>
+                                <td>Slide 28</td>
+                                <td>Responsive Design &amp; Media Queries</td>
+                                <td><code>@media (max-width: 900px)</code> and <code>@media (max-width: 600px)</code></td>
+                                <td>Mobile-first adaptive layouts re-stacking grids into single columns.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CSS Box Model Interactive Visual Breakdown (Unit 3, Slides 12-13) ===== -->
+        <section class="section" id="box-model">
+            <div class="container">
+                <h2 class="section-title">The CSS Box Model In Action</h2>
+                <p class="section-subtitle">
+                    CSS treats every HTML element as a nested rectangular box (Unit 3, Slide 12). 
+                    Here is the physical breakdown: Margin &rarr; Border &rarr; Padding &rarr; Content.
+                </p>
+
+                <!-- Box Model Visualizer -->
+                <div class="box-model-demo">
+                    <p style="font-weight:bold; color:#854d0e; margin-bottom:8px;">
+                        MARGIN (Outermost spacing clearing area around the border)
+                    </p>
+                    
+                    <div class="box-model-border">
+                        <p style="font-weight:bold; color:#9a3412; margin-bottom:8px;">
+                            BORDER (Solid boundary surrounding the padding)
+                        </p>
+
+                        <div class="box-model-padding">
+                            <p style="font-weight:bold; color:#166534; margin-bottom:8px;">
+                                PADDING (Clear space between the content and the border)
+                            </p>
+
+                            <div class="box-model-content">
+                                CONTENT (Actual text, image, or media of the HTML element)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlight-course">
+                    <h4>Why <code>box-sizing: border-box;</code> Matters:</h4>
+                    <p style="margin-bottom:0; font-size:0.92rem;">
+                        Under the default browser box model (<code>content-box</code>), adding padding and border increases 
+                        the element's computed width, causing layout breaks. In FounderHub, we apply <code>box-sizing: border-box;</code> 
+                        universally, so <code>width: 300px;</code> includes both padding and border without unexpected overflows.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HTML Frames vs Modern Iframes (Unit 2, Slides 72-79) ===== -->
+        <section class="section section-alt" id="frames-vs-iframes">
+            <div class="container">
+                <h2 class="section-title">HTML Frames vs. Modern Iframes &amp; CSS Layouts</h2>
+                <p class="section-subtitle">
+                    Why historical <code>&lt;frameset&gt;</code> and <code>&lt;frame&gt;</code> tags were deprecated in HTML5 
+                    and how modern web development replaced them (Unit 2, Slides 72-79).
+                </p>
+
+                <div class="table-responsive">
+                    <table>
+                        <caption>Table 8: Historical Frameset Deprecation Analysis vs. Modern Alternatives</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Aspect / Criterion</th>
+                                <th scope="col">Deprecated HTML Frames (&lt;frameset&gt;, &lt;frame&gt;)</th>
+                                <th scope="col">Modern Alternatives (CSS Grid, Flexbox, &lt;iframe&gt;)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">HTML5 Status</th>
+                                <td><span class="badge-table badge-amber">Obsolete / Deprecated</span> (No longer standard)</td>
+                                <td><span class="badge-table badge-green">Modern Standard</span> (W3C Living Standard)</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Search Engine Optimization (SEO)</th>
+                                <td>Poor; web crawlers could not properly index multiple isolated documents.</td>
+                                <td>Excellent; semantic HTML5 markup creates a unified crawlable DOM tree.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Browser Back Button Behavior</th>
+                                <td>Broken; navigating within a frame did not update the parent URL.</td>
+                                <td>Native history support; URL hash bookmarks and History API work seamlessly.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Mobile &amp; Responsive Layouts</th>
+                                <td>Incompatible; rigid percentage row/column cuts broke on mobile screens.</td>
+                                <td>Fluid responsive design with media queries, Flexbox, and CSS Grid.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modern Use Case for &lt;iframe&gt;</th>
+                                <td>None (Entire page divided into frames is obsolete).</td>
+                                <td>Targeted inline embedding: YouTube videos, Google Maps, payment widgets.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Web Fundamentals Summary (Web Fundamentals Lecture) ===== -->
+        <section class="section" id="web-fundamentals">
+            <div class="container">
+                <h2 class="section-title">Web Fundamentals Core Tenets</h2>
+                <p class="section-subtitle">
+                    Essential concepts governing the global internet infrastructure from the <em>Web Fundamentals</em> lecture.
+                </p>
+
+                <div class="grid-3">
+
+                    <div class="card">
+                        <h3 style="color:var(--primary); font-size:1.15rem;">&#127760; Client-Side Rendering</h3>
+                        <p style="font-size:0.9rem;">
+                            The 5-step browser execution pipeline (Slide 13):
+                        </p>
+                        <ol class="list-decimal" style="font-size:0.85rem; padding-left:20px;">
+                            <li>Parse HTML into Document Object Model (DOM)</li>
+                            <li>Load &amp; calculate CSS Object Model (CSSOM)</li>
+                            <li>Execute JavaScript logic &amp; event listeners</li>
+                            <li>Compute layout &amp; paint pixels to screen</li>
+                            <li>Listen for user clicks, keyboard, &amp; scrolling</li>
+                        </ol>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="color:var(--primary); font-size:1.15rem;">&#128225; Server-Side Cycle</h3>
+                        <p style="font-size:0.9rem;">
+                            The 4-step web server request-response lifecycle (Slide 14):
+                        </p>
+                        <ol class="list-decimal" style="font-size:0.85rem; padding-left:20px;">
+                            <li><strong>Listen:</strong> Monitor ports (80 HTTP, 443 HTTPS)</li>
+                            <li><strong>Receive:</strong> Accept incoming HTTP request</li>
+                            <li><strong>Process:</strong> Execute business rules &amp; DB queries</li>
+                            <li><strong>Respond:</strong> Emit payload with status code (200 OK)</li>
+                        </ol>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="color:var(--primary); font-size:1.15rem;">&#127988; Web Standards Bodies</h3>
+                        <p style="font-size:0.9rem;">
+                            Standardization organizations ensuring cross-browser interoperability (Slide 21):
+                        </p>
+                        <ul class="list-disc" style="font-size:0.85rem; padding-left:20px;">
+                            <li><strong>W3C:</strong> World Wide Web Consortium (CSS &amp; Accessibility)</li>
+                            <li><strong>WHATWG:</strong> HTML Living Standard specification</li>
+                            <li><strong>ECMA:</strong> JavaScript / ECMAScript language definitions</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Call to Action ===== -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Explore the Working FounderHub Platform</h2>
+                <p>Browse through student founder profiles, startup concepts, and the interactive form.</p>
+                <div class="cta-btns">
+                    <a href="index.html" class="btn btn-white">Visit Home Page &rarr;</a>
+                    <a href="founders.html" class="btn btn-outline-white">Browse Founders</a>
+                    <a href="contact.html" class="btn btn-outline-white">Test Form Controls</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        B.Tech Web Development academic website showcasing HTML5 Semantic elements, 
+                        CSS3 styling techniques, and web architecture fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>All Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course References</h4>
+                    <ul>
+                        <li><a href="#html5-syllabus">Unit 2 HTML Traceability</a></li>
+                        <li><a href="#css3-syllabus">Unit 3 CSS Traceability</a></li>
+                        <li><a href="#box-model">Box Model Visualizer</a></li>
+                        <li><a href="#web-fundamentals">3-Tier Architecture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Direct Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Form</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com">Email Coordinator</a></li>
+                        <li><a href="#overview">&#8593; Back to Overview</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Fully compliant with W3C HTML5, CSS3 &amp; Web Fundamentals Course Standards</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Apply to become a student founder or connect with co-founders on FounderHub – featuring complete HTML5 form controls and validation." />
+    <title>Contact &amp; Application Form – FounderHub</title>
+    
+    <!-- External CSS (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== Page Header ===== -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Contact &amp; Co-Founder Application</h1>
+                <p>
+                    Submit your founder profile, pitch a startup concept, or connect with campus innovators. 
+                    Demonstrating exhaustive HTML5 Form Controls, Built-in Validation, and HTTP Protocol mechanics.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== Main Form & HTTP Reference Section ===== -->
+        <div class="container">
+            <div class="contact-wrapper">
+
+                <!-- ===== Left Aside: HTTP Protocol & Web Architecture Reference (Web Fundamentals Slides 14, 16) ===== -->
+                <aside class="contact-info">
+                    <h2>&#128225; HTTP &amp; Form Architecture</h2>
+                    <p>
+                        This form demonstrates standard client-to-server data submission over <strong>HTTP/HTTPS</strong> 
+                        as taught in the Web Fundamentals curriculum.
+                    </p>
+
+                    <!-- Request Cycle Details -->
+                    <div class="contact-detail">
+
+                        <div class="contact-item">
+                            <span class="contact-item-icon">&#128260;</span>
+                            <div>
+                                <h4>HTTP Request-Response Cycle</h4>
+                                <p>1. Client initiates <code>POST</code> request with multipart payload.</p>
+                                <p>2. Server listens on port 443, authenticates &amp; validates.</p>
+                                <p>3. Database stores record; server responds with <code>200 OK</code>.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item-icon">&#128451;</span>
+                            <div>
+                                <h4>GET vs. POST HTTP Methods</h4>
+                                <p><strong>GET:</strong> Appends parameters to the URL query string (read-only, idempotent).</p>
+                                <p><strong>POST:</strong> Encapsulates payload in the request body (secure, handles file uploads).</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item-icon">&#128308;</span>
+                            <div>
+                                <h4>Key HTTP Status Codes</h4>
+                                <p><strong>200 OK:</strong> Request succeeded.</p>
+                                <p><strong>404 Not Found:</strong> Resource missing on server.</p>
+                                <p><strong>500 Internal Error:</strong> Server-side logic failure.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item-icon">&#128737;</span>
+                            <div>
+                                <h4>Dual-Tier Validation</h4>
+                                <p>Client-side HTML5 validation provides instant UI feedback; server-side sanitizes inputs to prevent XSS &amp; SQL injection.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </aside>
+
+                <!-- ===== Right: Comprehensive HTML5 Form (Unit 2, Slides 80-93) ===== -->
+                <div class="contact-form-box">
+                    <h3>Founder Registration &amp; Pitch Form</h3>
+                    <p class="form-desc">
+                        Demonstrating all standard HTML5 form controls: text, email, password, radio buttons, 
+                        checkboxes, single &amp; multiple select dropdowns, file uploads, textareas, hidden inputs, 
+                        and submit/reset actions.
+                    </p>
+
+                    <!-- Form Container with action, method, and enctype -->
+                    <form action="https://httpbin.org/post" method="POST" enctype="multipart/form-data">
+
+                        <!-- Hidden Field (Unit 2, Slide 86) -->
+                        <input type="hidden" name="form_origin" value="founderhub_v2_academic_submission" />
+                        <input type="hidden" name="submission_date" value="2026-10-04" />
+
+                        <!-- Full Name & Email (form-row) -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name">Full Name <span class="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="full-name" 
+                                    name="full_name" 
+                                    class="form-control" 
+                                    placeholder="e.g. Tanmay Anand" 
+                                    required 
+                                    minlength="3" 
+                                    maxlength="50" 
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="email-address">College Email Address <span class="required">*</span></label>
+                                <input 
+                                    type="email" 
+                                    id="email-address" 
+                                    name="email" 
+                                    class="form-control" 
+                                    placeholder="e.g. student@college.edu" 
+                                    required 
+                                />
+                            </div>
+                        </div>
+
+                        <!-- Password & Phone (form-row) (Unit 2, Slide 82) -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="account-password">Portal Password <span class="required">*</span></label>
+                                <input 
+                                    type="password" 
+                                    id="account-password" 
+                                    name="password" 
+                                    class="form-control" 
+                                    placeholder="Minimum 8 characters" 
+                                    required 
+                                    minlength="8" 
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="phone-number">Mobile Number (Optional)</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone-number" 
+                                    name="phone" 
+                                    class="form-control" 
+                                    placeholder="+91 98765 43210" 
+                                    pattern="[+0-9\s-]{10,15}" 
+                                />
+                            </div>
+                        </div>
+
+                        <!-- Radio Buttons: Founder Role (Unit 2, Slide 83) -->
+                        <div class="form-group">
+                            <label>Primary Role on FounderHub <span class="required">*</span></label>
+                            <div class="form-options-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="founder_role" value="student_founder" required checked />
+                                    Student Founder (Have an Idea)
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="founder_role" value="co_founder" />
+                                    Looking to Join as Co-Founder
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="founder_role" value="mentor" />
+                                    Academic / Industry Mentor
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="founder_role" value="investor" />
+                                    Angel Investor / Incubator
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Single Select Dropdown: College (Unit 2, Slide 84) -->
+                        <div class="form-group">
+                            <label for="college-select">College / University Affiliation <span class="required">*</span></label>
+                            <select id="college-select" name="college" class="form-control" required>
+                                <option value="">-- Select Your Institution --</option>
+                                <option value="IIT_Delhi">IIT Delhi</option>
+                                <option value="IIT_Bombay">IIT Bombay</option>
+                                <option value="BITS_Pilani">BITS Pilani</option>
+                                <option value="NIT_Trichy">NIT Trichy</option>
+                                <option value="NMIMS_Mumbai">NMIMS Mumbai</option>
+                                <option value="VIT_Vellore">VIT Vellore</option>
+                                <option value="Other">Other Higher Education Institution</option>
+                            </select>
+                        </div>
+
+                        <!-- Checkboxes: Technical & Business Skills (Unit 2, Slide 83) -->
+                        <div class="form-group">
+                            <label>Core Technical Proficiencies (Select all that apply)</label>
+                            <div class="form-options-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="skills" value="HTML5_CSS3" checked />
+                                    HTML5 &amp; CSS3 Layouts
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="skills" value="JavaScript" />
+                                    JavaScript &amp; DOM
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="skills" value="Python_ML" />
+                                    Python &amp; Machine Learning
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="skills" value="UI_UX" />
+                                    UI/UX &amp; Accessibility (WCAG)
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="skills" value="IoT_Hardware" />
+                                    IoT &amp; Embedded Systems
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Multiple Select Dropdown: Domain Interests (Unit 2, Slide 84) -->
+                        <div class="form-group">
+                            <label for="domain-multiselect">
+                                Startup Domains of Interest <span class="required">*</span>
+                                <small style="font-weight:normal; color:var(--text-light);">(Hold Ctrl / Cmd to select multiple)</small>
+                            </label>
+                            <select id="domain-multiselect" name="domains" class="form-control" multiple size="4" required>
+                                <option value="edtech" selected>EdTech &amp; Learning Tools</option>
+                                <option value="healthtech">HealthTech &amp; Wellness</option>
+                                <option value="agritech">AgriTech &amp; Smart Telemetry</option>
+                                <option value="fintech">FinTech &amp; Personal Finance</option>
+                                <option value="cleantech">CleanTech &amp; Sustainability</option>
+                                <option value="govtech">GovTech &amp; Civic Solutions</option>
+                            </select>
+                        </div>
+
+                        <!-- File Upload: Resume or Pitch Deck (Unit 2, Slide 86) -->
+                        <div class="form-group">
+                            <label for="file-upload">Upload Resume or 2-Page Executive Summary (PDF / DOC)</label>
+                            <input 
+                                type="file" 
+                                id="file-upload" 
+                                name="applicant_file" 
+                                class="form-control" 
+                                accept=".pdf,.doc,.docx" 
+                            />
+                            <p class="form-note">Accepts PDF, DOC, or DOCX formats up to 5MB.</p>
+                        </div>
+
+                        <!-- Multi-Line Textarea: Startup Pitch (Unit 2, Slide 82) -->
+                        <div class="form-group">
+                            <label for="pitch-textarea">Executive Summary / Concept Pitch <span class="required">*</span></label>
+                            <textarea 
+                                id="pitch-textarea" 
+                                name="concept_pitch" 
+                                class="form-control" 
+                                rows="5" 
+                                cols="50" 
+                                placeholder="Describe the problem, target audience, technical approach, and what kind of co-founder you seek..." 
+                                required 
+                                minlength="20"
+                            ></textarea>
+                        </div>
+
+                        <!-- Agreement Checkbox -->
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="consent" required />
+                                I certify that this project concept is original and complies with collegiate academic integrity norms. <span class="required">*</span>
+                            </label>
+                        </div>
+
+                        <!-- Form Action Buttons: Submit & Reset (Unit 2, Slide 85) -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">&#128640; Submit Application</button>
+                            <button type="reset" class="btn btn-secondary">&#8635; Reset Form</button>
+                        </div>
+
+                        <p class="form-note">
+                            Form submission transmits an HTTP <code>POST</code> payload to the configured endpoint. 
+                            Built entirely with standard HTML5 without external JavaScript form handlers.
+                        </p>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        Academic Web Development project demonstrating HTML5 Semantic Elements, 
+                        CSS3 styling techniques, and web architecture fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course References</h4>
+                    <ul>
+                        <li><a href="about.html#forms-syllabus">HTML Forms (Unit 2 Slides 80-93)</a></li>
+                        <li><a href="about.html#http-methods">HTTP Methods &amp; Status Codes</a></li>
+                        <li><a href="about.html#three-tier">3-Tier Web Architecture</a></li>
+                        <li><a href="about.html#box-model">CSS Box Model</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Direct Contact</h4>
+                    <ul>
+                        <li><a href="mailto:founderhub.academic@gmail.com">founderhub.academic@gmail.com</a></li>
+                        <li><a href="about.html">NMIMS B.Tech Curriculum</a></li>
+                        <li><a href="#full-name">&#8593; Top of Form</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Compliant with Unit 2 HTML5 Forms, Validation &amp; Web Fundamentals Protocol Standards</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

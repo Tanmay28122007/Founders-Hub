@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FounderHub – Academic static web platform demonstrating HTML5 Semantic structure, CSS3 presentation, and Web Fundamentals for student entrepreneurs." />
+    <meta name="author" content="Tanmay Anand - B.Tech Web Development" />
+    <title>FounderHub – Find Ideas. Find People. Build Together.</title>
+
+    <!-- External Stylesheet (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Internal Stylesheet Demonstrator (Unit 3, Slides 29-35) -->
+    <style>
+        /* Internal CSS demonstration as taught in Unit 3 Slide 30 */
+        .academic-badge {
+            background-color: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .highlight-course {
+            background: linear-gradient(120deg, #dbeafe 0%, #eff6ff 100%);
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Semantic Header & Navigation (Unit 2, Slides 10 & 68) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Quick-Jump Bookmarks / Internal Anchor Navigation (Unit 2, Slide 68 & 70) ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#featured">&#128100; Featured Founders</a></li>
+                <li><a href="#gallery">&#127912; Startup Showcase</a></li>
+                <li><a href="#architecture">&#128187; Three-Tier Architecture</a></li>
+                <li><a href="#static-vs-dynamic">&#9878; Static vs Dynamic</a></li>
+                <li><a href="#multimedia">&#127916; Media Pitch Deck</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== Main Content Landmark (Unit 2, Slide 16) ===== -->
+    <main>
+
+        <!-- ===== Hero Section with CSS Gradient (Unit 3, Slide 55) ===== -->
+        <section class="hero" id="home-hero">
+            <div class="container">
+                <span class="academic-badge">&#127979; B.Tech Web Development Academic Project</span>
+                <br />
+                <span class="hero-badge">&#127775; Built for Student Innovation &amp; Co-Founder Matching</span>
+                <h1 class="hero-title">
+                    Find Ideas. Find People.<br />
+                    <span>Build Together.</span>
+                </h1>
+                <p class="hero-sub">
+                    A multi-page static platform demonstrating <strong>HTML5 Semantic Elements</strong>, 
+                    <strong>CSS3 Box Model &amp; Flexbox/Grid Layouts</strong>, and <strong>Web Architecture Fundamentals</strong>.
+                </p>
+                <div class="hero-btns">
+                    <a href="founders.html" class="btn btn-primary" title="Browse all student founders">Explore Founders &rarr;</a>
+                    <a href="startup-ideas.html" class="btn btn-secondary" title="View student startup concepts">Browse Ideas</a>
+                    <a href="contact.html" class="btn btn-accent" title="Apply to become a founder">Join as Founder</a>
+                </div>
+
+                <!-- Live Key Stats (Unit 2, Slide 20 formatting) -->
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <h3>50<sup>+</sup></h3>
+                        <p>Student Founders</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>30<sup>+</sup></h3>
+                        <p>Startup Concepts</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>&#8377;12<sup>L+</sup></h3>
+                        <p>Grant Opportunities</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>100<sup>%</sup></h3>
+                        <p>HTML5 &amp; CSS3 Compliant</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Featured Founders Section (Unit 2 Semantic <article> & <figure>) ===== -->
+        <section class="section" id="featured">
+            <div class="container">
+                <h2 class="section-title">Featured Student Founders</h2>
+                <p class="section-subtitle">
+                    Meet aspiring innovators leading campus ventures across engineering, design, and business domains.
+                </p>
+
+                <div class="grid-3">
+
+                    <!-- Founder 1 -->
+                    <article class="founder-card">
+                        <img src="images/avatar-aarav.svg" alt="Aarav Kumar avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Aarav Kumar</h3>
+                        <span class="role-tag">Full-Stack &amp; AI</span>
+                        <p>3<sup>rd</sup> Year B.Tech &bull; Computer Science &bull; IIT Delhi</p>
+                        <blockquote style="margin: 8px 0; font-size: 0.88rem;">
+                            &ldquo;Building scalable EdTech platforms to democratise exam prep.&rdquo;
+                        </blockquote>
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <a href="founder-profile.html" class="btn btn-primary btn-sm" title="View Aarav Kumar's detailed profile">View Profile &rarr;</a>
+                    </article>
+
+                    <!-- Founder 2 -->
+                    <article class="founder-card">
+                        <img src="images/avatar-priya.svg" alt="Priya Sharma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Priya Sharma</h3>
+                        <span class="role-tag">UI/UX &amp; Product</span>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; IT &bull; NIT Trichy</p>
+                        <blockquote style="margin: 8px 0; font-size: 0.88rem;">
+                            &ldquo;Designing accessible mental wellness tools for student campuses.&rdquo;
+                        </blockquote>
+                        <div class="tag-list">
+                            <span class="tag">Figma</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">HealthTech</span>
+                            <span class="tag">WCAG 2.1</span>
+                        </div>
+                        <a href="founder-profile.html" class="btn btn-primary btn-sm" title="View Priya Sharma's detailed profile">View Profile &rarr;</a>
+                    </article>
+
+                    <!-- Founder 3 -->
+                    <article class="founder-card">
+                        <img src="images/avatar-rohit.svg" alt="Rohit Verma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Rohit Verma</h3>
+                        <span class="role-tag">AgriTech &amp; IoT</span>
+                        <p>4<sup>th</sup> Year B.Tech &bull; Electronics &bull; BITS Pilani</p>
+                        <blockquote style="margin: 8px 0; font-size: 0.88rem;">
+                            &ldquo;Empowering marginal farmers with low-cost smart advisory systems.&rdquo;
+                        </blockquote>
+                        <div class="tag-list">
+                            <span class="tag">IoT</span>
+                            <span class="tag">Embedded C</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">AgriTech</span>
+                        </div>
+                        <a href="founder-profile.html" class="btn btn-primary btn-sm" title="View Rohit Verma's detailed profile">View Profile &rarr;</a>
+                    </article>
+
+                </div>
+
+                <div class="text-center" style="margin-top: 36px;">
+                    <a href="founders.html" class="btn btn-secondary">View All Student Founders &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CSS Image Gallery with Hover Zoom Effect (Unit 3, Slides 71-72) ===== -->
+        <section class="section section-alt" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Interactive CSS Project Gallery</h2>
+                <p class="section-subtitle">
+                    Hover over each venture to observe the <code>transform: scale(1.08)</code> zoom transition and CSS box shadows in action.
+                </p>
+
+                <div class="gallery">
+
+                    <!-- Gallery Item 1 -->
+                    <figure class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <a href="startup-ideas.html#edtech" title="Explore EdTech Projects">
+                                <img src="images/gallery-edtech.svg" alt="AI Peer Tutoring Engine screenshot" class="gallery-img" loading="lazy" />
+                            </a>
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h4>EdTech: AI Peer Tutoring</h4>
+                            <p>Skill-matching engine for competitive exam aspirants.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 2 -->
+                    <figure class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <a href="startup-ideas.html#healthtech" title="Explore HealthTech Projects">
+                                <img src="images/gallery-healthtech.svg" alt="Campus Wellness Tracker mobile preview" class="gallery-img" loading="lazy" />
+                            </a>
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h4>HealthTech: Campus Wellness</h4>
+                            <p>Anonymous mood logging and counselor appointment portal.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 3 -->
+                    <figure class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <a href="startup-ideas.html#agritech" title="Explore AgriTech Projects">
+                                <img src="images/gallery-agritech.svg" alt="Smart Crop Advisory Platform preview" class="gallery-img" loading="lazy" />
+                            </a>
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h4>AgriTech: Smart Crop Advisory</h4>
+                            <p>WhatsApp-based advisory delivering real-time weather &amp; pest alerts.</p>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 4 -->
+                    <figure class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <a href="startup-ideas.html#fintech" title="Explore FinTech Projects">
+                                <img src="images/gallery-fintech.svg" alt="Student Expense & Finance Tracker preview" class="gallery-img" loading="lazy" />
+                            </a>
+                        </div>
+                        <figcaption class="gallery-caption">
+                            <h4>FinTech: Student Finance Tracker</h4>
+                            <p>Gamified savings app with roommate expense splitter.</p>
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Web Fundamentals: Three-Tier Web Architecture (Web Fundamentals, Slides 17-22) ===== -->
+        <section class="section" id="architecture">
+            <div class="container">
+                <h2 class="section-title">Three-Tier Web Architecture</h2>
+                <p class="section-subtitle">
+                    How modern web applications separate Presentation, Application Logic, and Data Storage tiers (Web Fundamentals Lecture).
+                </p>
+
+                <!-- Architecture Diagram -->
+                <figure style="margin-bottom: 36px;">
+                    <img src="images/architecture-diagram.svg" alt="Diagram showing Tier 1 Presentation, Tier 2 Business Logic, and Tier 3 Data Storage" style="width:100%; max-height:480px;" />
+                    <figcaption>Figure 1: Complete Three-Tier Web Flow from Client Browser to Database (Web Fundamentals Slides 17-22)</figcaption>
+                </figure>
+
+                <!-- Three Tiers Detailed Cards -->
+                <div class="grid-3">
+
+                    <!-- Tier 1 -->
+                    <div class="tier-card tier-1">
+                        <div class="tier-header">
+                            <span class="tier-icon">&#128187;</span>
+                            <div>
+                                <span class="badge-table badge-blue">Tier 1</span>
+                                <h3 class="tier-title">Presentation Layer</h3>
+                            </div>
+                        </div>
+                        <p><strong>Client-Side Environment:</strong> Runs directly inside web browsers (Chrome, Firefox, Safari).</p>
+                        <ul class="list-disc" style="font-size:0.88rem; padding-left:18px;">
+                            <li><strong>HTML5:</strong> Content structuring &amp; semantic tags</li>
+                            <li><strong>CSS3:</strong> Box model, styling, and responsive media queries</li>
+                            <li><strong>Client Rendering:</strong> DOM tree parsing, CSSOM calculation &amp; painting</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tier 2 -->
+                    <div class="tier-card tier-2">
+                        <div class="tier-header">
+                            <span class="tier-icon">&#9881;</span>
+                            <div>
+                                <span class="badge-table badge-purple">Tier 2</span>
+                                <h3 class="tier-title">Application Layer</h3>
+                            </div>
+                        </div>
+                        <p><strong>Server-Side Logic:</strong> Handles business computations and APIs (Node.js, Python, Java).</p>
+                        <ul class="list-disc" style="font-size:0.88rem; padding-left:18px;">
+                            <li><strong>Request Cycle:</strong> Listen &rarr; Receive &rarr; Process &rarr; Respond</li>
+                            <li><strong>Authentication:</strong> Session management &amp; data validation</li>
+                            <li><strong>REST Endpoints:</strong> Emitting JSON responses (Slide 11)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tier 3 -->
+                    <div class="tier-card tier-3">
+                        <div class="tier-header">
+                            <span class="tier-icon">&#128451;</span>
+                            <div>
+                                <span class="badge-table badge-green">Tier 3</span>
+                                <h3 class="tier-title">Data Storage Layer</h3>
+                            </div>
+                        </div>
+                        <p><strong>Database Persistence:</strong> Securely stores records (PostgreSQL, MySQL, MongoDB).</p>
+                        <ul class="list-disc" style="font-size:0.88rem; padding-left:18px;">
+                            <li><strong>Data Integrity:</strong> Relational schemas &amp; ACID transactions</li>
+                            <li><strong>Scalability:</strong> Concurrent queries from millions of users</li>
+                            <li><strong>Persistence:</strong> Profiles, applications, and startup listings</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- URL Breakdown Box (Web Fundamentals Slide 15) -->
+                <div style="margin-top: 36px;">
+                    <h3>URL Anatomy Breakdown (Uniform Resource Locator)</h3>
+                    <p>Every resource on the World Wide Web is identified via a standardized URL:</p>
+                    <div class="url-breakdown">
+                        <span class="url-scheme">https://</span><!--
+                        --><span class="url-domain">www.founderhub.edu</span><!--
+                        --><span class="url-port">:443</span><!--
+                        --><span class="url-path">/opportunities/hackathons</span><!--
+                        --><span class="url-query">?sort=deadline&amp;track=ai</span><!--
+                        --><span class="url-fragment">#registration</span>
+                    </div>
+                    <p style="font-size:0.88rem; color:var(--text-light);">
+                        Key Components: 
+                        <span class="url-scheme" style="font-weight:bold;">Scheme</span> (https) &bull; 
+                        <span class="url-domain" style="font-weight:bold;">Domain</span> (founderhub.edu) &bull; 
+                        <span class="url-port" style="font-weight:bold;">Port</span> (:443) &bull; 
+                        <span class="url-path" style="font-weight:bold;">Path</span> (/opportunities/hackathons) &bull; 
+                        <span class="url-query" style="font-weight:bold;">Query</span> (?sort=deadline) &bull; 
+                        <span class="url-fragment" style="font-weight:bold;">Fragment</span> (#registration)
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Static vs Dynamic Website Comparison Table (Unit 2 Tables & Web Fundamentals Slide 6) ===== -->
+        <section class="section section-alt" id="static-vs-dynamic">
+            <div class="container">
+                <h2 class="section-title">Static vs. Dynamic Websites Comparison</h2>
+                <p class="section-subtitle">
+                    Demonstrating a full HTML semantic table with <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, 
+                    <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, and <code>scope</code> attributes (Unit 2, Slides 55-67).
+                </p>
+
+                <div class="table-responsive">
+                    <table>
+                        <caption>Table 1: Technical &amp; Architectural Comparison of Static and Dynamic Websites</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Feature / Metric</th>
+                                <th scope="col">Static Websites (Like FounderHub)</th>
+                                <th scope="col">Dynamic Websites (e.g. Amazon, LinkedIn)</th>
+                                <th scope="col">Evaluation &amp; Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Core Technologies</th>
+                                <td>HTML5, CSS3, Client-side assets</td>
+                                <td>HTML + CSS + JavaScript + Backend (Node/Python) + DB</td>
+                                <td><span class="badge-table badge-blue">Complexity</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Loading Speed</th>
+                                <td>Instant delivery (served directly from CDN/cache)</td>
+                                <td>Requires server-side processing &amp; database queries</td>
+                                <td><span class="badge-table badge-green">Static Wins</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Hosting &amp; Cost</th>
+                                <td>Extremely low cost (GitHub Pages, Netlify)</td>
+                                <td>Higher hosting &amp; maintenance costs for DB/servers</td>
+                                <td><span class="badge-table badge-green">Economical</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Content Updates</th>
+                                <td>Manual modifications to HTML files</td>
+                                <td>Automatic via CMS, forms, or admin dashboards</td>
+                                <td><span class="badge-table badge-amber">Dynamic Wins</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Security Profile</th>
+                                <td>High security (no backend vulnerabilities or SQL injection)</td>
+                                <td>Requires protection against XSS, CSRF, and SQLi</td>
+                                <td><span class="badge-table badge-green">Static Resilient</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Typical Use Cases</th>
+                                <td>Portfolios, course portals, brochures, documentation</td>
+                                <td>E-commerce, social media, online banking, SaaS</td>
+                                <td><span class="badge-table badge-purple">Purpose-Fit</span></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">
+                                    <em>Note: FounderHub is deliberately built as a high-fidelity static website to showcase pure HTML5 and CSS3 mastery without third-party frameworks.</em>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HTML Multimedia Embedding Showcase (Unit 2, Slides 42-54) ===== -->
+        <section class="section" id="multimedia">
+            <div class="container">
+                <h2 class="section-title">Multimedia Embedding in HTML5</h2>
+                <p class="section-subtitle">
+                    Embedding native <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code>, YouTube <code>&lt;iframe&gt;</code>, 
+                    and <code>&lt;embed&gt;</code> PDF documents with fallback support (Unit 2, Slides 42-54).
+                </p>
+
+                <div class="grid-2">
+
+                    <!-- Audio Example (Slide 43) -->
+                    <div class="media-container">
+                        <h3>&#127911; Native HTML5 Audio Element</h3>
+                        <p>Listen to an introductory student pitch audio snippet with browser playback controls:</p>
+                        <audio controls style="width:100%;">
+                            <source src="images/sample-pitch.mp3" type="audio/mpeg" />
+                            <source src="images/sample-pitch.ogg" type="audio/ogg" />
+                            Your browser does not support the audio element.
+                        </audio>
+                        <p style="font-size:0.85rem; color:var(--text-light); margin-top:8px;">
+                            Supported formats: MP3, Ogg, and WAV (Unit 2 Slide 43). Includes native play, pause, volume, and seeking controls.
+                        </p>
+                    </div>
+
+                    <!-- Video Example (Slide 46-48) -->
+                    <div class="media-container">
+                        <h3>&#127916; Native HTML5 Video with Poster</h3>
+                        <p>Sample founder pitch presentation with custom poster image and controls:</p>
+                        <video controls poster="images/founder-banner.svg" style="width:100%; border-radius:8px;">
+                            <source src="images/sample-pitch.mp3" type="video/mp4" />
+                            Your browser does not support the video element.
+                        </video>
+                        <p style="font-size:0.85rem; color:var(--text-light); margin-top:8px;">
+                            Video attributes demonstrated: <code>controls</code>, <code>poster="banner.svg"</code>, and fallback content.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="grid-2" style="margin-top: 24px;">
+
+                    <!-- YouTube Iframe Embedding (Slide 49) -->
+                    <div class="media-container">
+                        <h3>&#128250; Embedded Video via &lt;iframe&gt;</h3>
+                        <p>Embedding external video resources responsibly with aspect ratio container:</p>
+                        <div class="iframe-container">
+                            <iframe 
+                                src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" 
+                                title="FounderHub Pitch Demonstration" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p style="font-size:0.85rem; color:var(--text-light); margin-top:8px;">
+                            <code>&lt;iframe&gt;</code> attributes: <code>src</code>, <code>allowfullscreen</code>, <code>title</code> (Unit 2 Slide 49 &amp; 76-77).
+                        </p>
+                    </div>
+
+                    <!-- Embedded PDF Document (Slide 50 & 51) -->
+                    <div class="media-container">
+                        <h3>&#128196; PDF Document via &lt;embed&gt; &amp; &lt;object&gt;</h3>
+                        <p>Displaying downloadable student startup pitch deck directly in the browser:</p>
+                        <div class="embed-container">
+                            <object data="images/sample-pitch-deck.pdf" type="application/pdf" width="100%" height="100%">
+                                <embed src="images/sample-pitch-deck.pdf" type="application/pdf" />
+                                <p>Your browser does not support PDF embedding. <a href="images/sample-pitch-deck.pdf" download>Download Pitch Deck PDF</a>.</p>
+                            </object>
+                        </div>
+                        <p style="font-size:0.85rem; color:var(--text-light); margin-top:8px;">
+                            Using <code>&lt;embed&gt;</code> and <code>&lt;object&gt;</code> with graceful fallback links (Unit 2 Slides 50-51).
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Call to Action Section (Unit 2 Anchor Links) ===== -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Launch Your Startup Journey?</h2>
+                <p>Connect with student co-founders, validate your product idea, and apply for national hackathons.</p>
+                <div class="cta-btns">
+                    <a href="contact.html" class="btn btn-white">Submit Founder Profile</a>
+                    <a href="startup-ideas.html" class="btn btn-outline-white">Explore Ideas Matrix</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        A high-fidelity academic project designed for B.Tech Web Development courses. 
+                        Comprehensively implementing HTML5 Semantic Tags, CSS3 Presentation, and Web Fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course Topics</h4>
+                    <ul>
+                        <li><a href="about.html#html5-syllabus">Unit 2: HTML5 Semantics</a></li>
+                        <li><a href="about.html#css3-syllabus">Unit 3: CSS3 Styling</a></li>
+                        <li><a href="about.html#fundamentals">Web Fundamentals</a></li>
+                        <li><a href="founder-profile.html#css-precedence">CSS Precedence Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Form</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com" title="Email project coordinator">Email Us</a></li>
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" title="Visit GitHub (External Link)">GitHub Repository &#8599;</a></li>
+                        <li><a href="#home-hero" title="Return to top of page">&#8593; Back to Top</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &ndash; B.Tech Web Development Academic Project. All Rights Reserved.</p>
+                <p>Built with strictly pure HTML5 &amp; CSS3 &bull; W3C &amp; WHATWG Standards Compliant</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

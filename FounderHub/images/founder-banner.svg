@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bgGrad)"/>
+  <rect width="1200" height="400" fill="url(#glow)"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+  <circle cx="150" cy="80" r="180" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="1050" cy="320" r="140" fill="rgba(255,255,255,0.05)"/>
+  <!-- Decorative tech shapes -->
+  <rect x="850" y="80" width="220" height="140" rx="16" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+  <text x="880" y="125" fill="#f8fafc" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="bold">Three-Tier Architecture</text>
+  <text x="880" y="155" fill="#bae6fd" font-family="'Segoe UI', Roboto, sans-serif" font-size="13">1. Presentation: HTML5 / CSS3</text>
+  <text x="880" y="180" fill="#bae6fd" font-family="'Segoe UI', Roboto, sans-serif" font-size="13">2. Application: REST APIs</text>
+  <text x="880" y="205" fill="#bae6fd" font-family="'Segoe UI', Roboto, sans-serif" font-size="13">3. Database: JSON / SQL</text>
+  
+  <text x="80" y="160" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800">FounderHub</text>
+  <text x="80" y="210" fill="#fde047" font-family="'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600">Student Innovation &amp; Co-Founder Network</text>
+  <text x="80" y="250" fill="#e0f2fe" font-family="'Segoe UI', Roboto, sans-serif" font-size="16">Demonstrating HTML5 Semantic Structure, CSS3 Presentation &amp; Web Fundamentals</text>
+  
+  <rect x="80" y="280" width="140" height="42" rx="8" fill="#f59e0b"/>
+  <text x="110" y="307" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="bold">Explore Ideas</text>
+  
+  <rect x="235" y="280" width="160" height="42" rx="8" fill="rgba(255,255,255,0.2)" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="260" y="307" fill="#ffffff" font-family="'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600">Browse Founders</text>
+</svg>

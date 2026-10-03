@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse student founders, explore skill taxonomies, and view incubation cohort roadmaps on FounderHub." />
+    <title>Student Founders Directory – FounderHub</title>
+    
+    <!-- External CSS (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Internal CSS Demonstrator (Unit 3, Slides 29-35) -->
+    <style>
+        .founder-aside {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-top: 36px;
+        }
+
+        .cohort-badge {
+            background: #dbeafe;
+            color: #1d4ed8;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html" class="active">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Quick Jump Navigation (Unit 2, Slides 68 & 70) ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#founders-list">&#128100; Founders Directory</a></li>
+                <li><a href="#cohort-roadmap">&#128200; Incubation Roadmap (Ordered Lists)</a></li>
+                <li><a href="#skill-taxonomy">&#129504; Skill Taxonomy (Nested Lists)</a></li>
+                <li><a href="#founder-glossary">&#128218; Terminology (<span style="text-transform:lowercase;">&lt;dl&gt;</span> Glossary)</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== Main Content Landmark (Unit 2, Slide 16) ===== -->
+    <main>
+
+        <!-- ===== Page Header ===== -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Meet the Student Founders</h1>
+                <p>
+                    Connect with aspiring collegiate entrepreneurs. Demonstrates HTML5 semantic 
+                    <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, multiple list formats, and typography styling.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== Founders Grid Section ===== -->
+        <section class="section" id="founders-list">
+            <div class="container">
+                <h2 class="section-title">Active Student Founders (Cohort 2026)</h2>
+                <p class="section-subtitle">
+                    Each card showcases verified academic profiles, core technical proficiencies, and direct links to full bios.
+                </p>
+
+                <div class="grid-3">
+
+                    <!-- Founder 1: Aarav Kumar -->
+                    <article class="founder-card" id="founder-aarav">
+                        <img src="images/avatar-aarav.svg" alt="Aarav Kumar avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Aarav Kumar</h3>
+                        <span class="role-tag">Full-Stack &amp; AI Developer</span>
+                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>IIT Delhi</strong></p>
+                        
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            AI Peer Tutoring Engine for Tier-2 engineering students.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Code should solve real human pain points, not just pass test cases.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                    <!-- Founder 2: Priya Sharma -->
+                    <article class="founder-card" id="founder-priya">
+                        <img src="images/avatar-priya.svg" alt="Priya Sharma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Priya Sharma</h3>
+                        <span class="role-tag">UI/UX Designer &amp; Product Lead</span>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; IT &bull; <strong>NIT Trichy</strong></p>
+
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Figma</span>
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Design Systems</span>
+                            <span class="tag">Accessibility</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            Campus Mental Wellness App with anonymous counseling portals.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Design is not just what it looks like &mdash; design is how it works.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                    <!-- Founder 3: Rohit Verma -->
+                    <article class="founder-card" id="founder-rohit">
+                        <img src="images/avatar-rohit.svg" alt="Rohit Verma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Rohit Verma</h3>
+                        <span class="role-tag">IoT &amp; Hardware Engineer</span>
+                        <p>4<sup>th</sup> Year B.Tech &bull; ECE &bull; <strong>BITS Pilani</strong></p>
+
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">Python</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            Smart Crop Advisory via WhatsApp &amp; low-cost soil moisture telemetry.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Bringing IoT telemetry to rural smallholders at sub-&#8377;500 pricing.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                    <!-- Founder 4: Sneha Patel -->
+                    <article class="founder-card" id="founder-sneha">
+                        <img src="images/avatar-sneha.svg" alt="Sneha Patel avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Sneha Patel</h3>
+                        <span class="role-tag">FinTech &amp; Data Analyst</span>
+                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>NMIMS Mumbai</strong></p>
+
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">SQL</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">UPI APIs</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            Gamified student expense tracker and automatic roommate split-pay.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Financial literacy in college prevents debt traps in your thirties.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                    <!-- Founder 5: Vikram Malhotra -->
+                    <article class="founder-card" id="founder-vikram">
+                        <img src="images/avatar-vikram.svg" alt="Vikram Malhotra avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Vikram Malhotra</h3>
+                        <span class="role-tag">CleanTech &amp; Embedded Systems</span>
+                        <p>4<sup>th</sup> Year B.Tech &bull; Mech &bull; <strong>IIT Bombay</strong></p>
+
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">Embedded C</span>
+                            <span class="tag">Smart Meters</span>
+                            <span class="tag">Telemetry</span>
+                            <span class="tag">CleanTech</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            Campus dormitory energy conservation dashboard reducing CO<sub>2</sub>.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Sustainability isn't sacrifice &mdash; it's smarter resource allocation.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                    <!-- Founder 6: Ananya Iyer -->
+                    <article class="founder-card" id="founder-ananya">
+                        <img src="images/avatar-ananya.svg" alt="Ananya Iyer avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Ananya Iyer</h3>
+                        <span class="role-tag">Growth Marketer &amp; Community Lead</span>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; CSBS &bull; <strong>VIT Vellore</strong></p>
+
+                        <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
+                        <div class="tag-list">
+                            <span class="tag">SEO / SEM</span>
+                            <span class="tag">Content Engine</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">Analytics</span>
+                        </div>
+
+                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p style="font-size:0.88rem; text-align:left; width:100%;">
+                            Student Creator Network connecting college podcasters with brand sponsors.
+                        </p>
+
+                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                            &ldquo;Great engineering without distribution is just a private repository.&rdquo;
+                        </blockquote>
+
+                        <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HTML Lists Section: Ordered, Nested & Definition Lists (Unit 2, Slides 31-41) ===== -->
+        <section class="section section-alt" id="cohort-roadmap">
+            <div class="container">
+                <h2 class="section-title">Cohort Incubation Roadmap &amp; Skill Taxonomies</h2>
+                <p class="section-subtitle">
+                    Demonstrating Ordered Lists with <code>type="1"</code>, <code>type="A"</code>, 
+                    and <code>start="5"</code> (Unit 2, Slides 35-37), plus nested unordered lists.
+                </p>
+
+                <div class="grid-2">
+
+                    <!-- Ordered List: Milestone Phases -->
+                    <div class="card">
+                        <h3>&#128640; 5-Stage Founder Incubation Process</h3>
+                        <p>Founders advance through sequential verification milestones (Ordered List with <code>type="1"</code>):</p>
+                        <ol class="list-decimal" type="1" start="1">
+                            <li>
+                                <strong>Problem Discovery &amp; Validation:</strong>
+                                Conduct 30+ student user interviews to confirm genuine demand.
+                            </li>
+                            <li>
+                                <strong>MVP Prototyping:</strong>
+                                Build an initial proof-of-concept using pure HTML5, CSS3, and mock data.
+                            </li>
+                            <li>
+                                <strong>Peer Review &amp; Beta Testing:</strong>
+                                Deploy prototype to 100+ beta student users across campus hostels.
+                            </li>
+                            <li>
+                                <strong>Business Model Formulation:</strong>
+                                Calculate unit economics, server hosting costs, and gross margins.
+                            </li>
+                            <li>
+                                <strong>Demo Day &amp; Grant Pitching:</strong>
+                                Present before institutional angel networks and collegiate incubators.
+                            </li>
+                        </ol>
+
+                        <h4 style="margin-top:20px;">Secondary Track Evaluation (<code>type="A"</code>)</h4>
+                        <ol class="list-alpha" type="A">
+                            <li>Intellectual Property &amp; Trademark Clearance</li>
+                            <li>Privacy Compliance (GDPR &amp; India Digital Personal Data Act)</li>
+                            <li>Venture Incorporation &amp; Founder Vesting Agreements</li>
+                        </ol>
+                    </div>
+
+                    <!-- Nested Lists: Technical Skill Taxonomy -->
+                    <div class="card" id="skill-taxonomy">
+                        <h3>&#129504; Comprehensive Founder Skill Taxonomy</h3>
+                        <p>Categorized skill tree demonstrating nested <code>&lt;ul&gt;</code> structures with customized bullet markers:</p>
+                        <ul class="list-disc">
+                            <li>
+                                <strong>Frontend Engineering</strong>
+                                <ul class="list-circle">
+                                    <li>HTML5 Semantic Structure (header, nav, main, section, footer)</li>
+                                    <li>CSS3 Box Model (Content, Padding, Border, Margin)</li>
+                                    <li>CSS Responsive Layouts (Flexbox &amp; CSS Grid)</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <strong>Backend &amp; Cloud Infrastructure</strong>
+                                <ul class="list-circle">
+                                    <li>Node.js &amp; Python REST APIs</li>
+                                    <li>Relational DBs (PostgreSQL) &amp; Document Stores (MongoDB)</li>
+                                    <li>HTTP Methods (GET, POST, PUT, DELETE) &amp; Status Codes (200, 404, 500)</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <strong>Startup Strategy &amp; Growth</strong>
+                                <ul class="list-circle">
+                                    <li>User Acquisition &amp; SEO Best Practices</li>
+                                    <li>Pitch Deck Financial Modeling</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Definition List: Startup Terminology (Unit 2, Slide 39) -->
+                <div class="founder-aside" id="founder-glossary">
+                    <h3 style="color:var(--primary); margin-bottom:8px;">&#128218; Essential Startup Terminology (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)</h3>
+                    <p style="margin-bottom:16px;">
+                        As taught in Unit 2 Slide 39, Definition Lists present pairs of terms and their corresponding descriptions:
+                    </p>
+                    <dl class="def-list">
+                        <dt>MVP (Minimum Viable Product)</dt>
+                        <dd>The simplest version of a deployable product created to test hypotheses and collect validated customer learning with least effort.</dd>
+
+                        <dt>Product-Market Fit (PMF)</dt>
+                        <dd>The milestone where a startup's product satisfies strong market demand and customers spontaneously recommend it to peers.</dd>
+
+                        <dt>Bootstrapping</dt>
+                        <dd>Building and scaling a venture entirely using personal savings and early customer revenue without external venture capital.</dd>
+
+                        <dt>Cap Table (Capitalization Table)</dt>
+                        <dd>A legal spreadsheet tracking equity ownership percentages, dilution, and liquidation preferences across founders and investors.</dd>
+                    </dl>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Semantic Aside: Founder of the Month (Unit 2, Slide 15) ===== -->
+        <section class="section">
+            <div class="container">
+                <aside style="background:linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color:#ffffff; padding:36px; border-radius:var(--radius); box-shadow:var(--shadow);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+                        <div>
+                            <span style="background:var(--accent); color:#ffffff; font-size:0.78rem; font-weight:800; padding:4px 10px; border-radius:4px; text-transform:uppercase;">
+                                Featured &bull; Founder of the Month
+                            </span>
+                            <h2 style="color:#ffffff; margin-top:12px; margin-bottom:8px;">Aarav Kumar (AI Peer Tutoring Engine)</h2>
+                            <p style="color:#bfdbfe; max-width:650px; margin-bottom:0;">
+                                Selected for exceptional implementation of semantic web architectures, peer-to-peer tutoring algorithms, 
+                                and securing second place at the National Smart India Hackathon.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="founder-profile.html" class="btn btn-white">Read Aarav's Case Study &rarr;</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        B.Tech Web Development academic website showcasing HTML5 Semantic elements, 
+                        CSS3 layouts, and web architecture fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course Highlights</h4>
+                    <ul>
+                        <li><a href="#cohort-roadmap">Ordered Lists (type="1", "A")</a></li>
+                        <li><a href="#skill-taxonomy">Nested Lists</a></li>
+                        <li><a href="#founder-glossary">Definition Lists (&lt;dl&gt;)</a></li>
+                        <li><a href="founder-profile.html#css-precedence">CSS Precedence Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact &amp; Help</h4>
+                    <ul>
+                        <li><a href="contact.html">Connect Form</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com">Email Inquiries</a></li>
+                        <li><a href="#founders-list">&#8593; Back to Top</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Fully Compliant with Unit 2 Lists, Semantics &amp; Formatting Guidelines</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

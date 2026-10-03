@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover hackathons, student grant programs, incubation cohorts, and pitch competitions on FounderHub." />
+    <title>Entrepreneurship Opportunities – FounderHub</title>
+    
+    <!-- External CSS (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ===== Navigation Bar (Unit 2 Semantic <header> & <nav>) ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html" class="active">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Internal Quick-Jump Navigation Links (Unit 2, Slides 68 & 70) ===== -->
+    <div class="quick-jump-bar">
+        <div class="container">
+            <ul class="quick-jump-links">
+                <li><a href="#opp-table">&#128202; Master Schedule Table</a></li>
+                <li><a href="#hackathons">&#128187; Hackathons</a></li>
+                <li><a href="#incubators">&#127979; Incubation Programs</a></li>
+                <li><a href="#application-guide">&#128203; Application Checklist</a></li>
+                <li><a href="#embedded-guidelines">&#128196; Grant PDF Document</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== Page Header ===== -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Collegiate Entrepreneurship Opportunities</h1>
+                <p>
+                    Discover nationwide hackathons, equity-free grants, campus incubators, and demo day competitions. 
+                    Includes an exhaustive HTML master schedule table and embedded PDF guidelines.
+                </p>
+            </div>
+        </div>
+
+        <!-- ===== Master Opportunities Schedule Table (Unit 2, Slides 55-67) ===== -->
+        <section class="section" id="opp-table">
+            <div class="container">
+                <h2 class="section-title">National Opportunities Master Schedule</h2>
+                <p class="section-subtitle">
+                    A comprehensive overview of upcoming hackathons, innovation grants, and incubation tracks. 
+                    Styled with <code>border-collapse: collapse;</code>, zebra rows, and cell merges.
+                </p>
+
+                <div class="table-responsive">
+                    <table>
+                        <caption>Table 5: 2026 Student Entrepreneurship Competitions &amp; Seed Grants</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Opportunity Track</th>
+                                <th scope="col">Program / Challenge</th>
+                                <th scope="col">Host Institution</th>
+                                <th scope="col">Grant / Prize Pool</th>
+                                <th scope="col">Application Deadline</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Category 1: Hackathons (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#f3e8ff; vertical-align:middle; text-align:center;">
+                                    <strong>National Hackathons</strong>
+                                </th>
+                                <td>
+                                    <strong>Smart India Hackathon (SIH) 2026</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">Hardware &amp; Software problem statements by GoI ministries.</span>
+                                </td>
+                                <td>Ministry of Education &amp; AICTE</td>
+                                <td>&#8377;1,00,000 / Team</td>
+                                <td>November 15, 2026</td>
+                                <td><span class="badge-table badge-green">Open Now</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>HackIITD Flagship 2026</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">36-Hour continuous build sprint across AI and EdTech tracks.</span>
+                                </td>
+                                <td>IIT Delhi e-Cell</td>
+                                <td>&#8377;3,50,000 Total</td>
+                                <td>December 01, 2026</td>
+                                <td><span class="badge-table badge-blue">Upcoming</span></td>
+                            </tr>
+
+                            <!-- Category 2: Institutional Grants (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#fffbeb; vertical-align:middle; text-align:center;">
+                                    <strong>Equity-Free Grants</strong>
+                                </th>
+                                <td>
+                                    <strong>NIDHI-PRAYAS Student Seed Grant</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">Support for student hardware prototypes and proof-of-concepts.</span>
+                                </td>
+                                <td>DST (Dept. of Science &amp; Technology)</td>
+                                <td>Up to &#8377;10,00,000</td>
+                                <td>Rolling Quarterly</td>
+                                <td><span class="badge-table badge-green">Accepting</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>Campus CleanTech Innovation Fund</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">For student projects reducing carbon footprint or water waste.</span>
+                                </td>
+                                <td>FounderHub Academic Council</td>
+                                <td>&#8377;2,00,000</td>
+                                <td>December 20, 2026</td>
+                                <td><span class="badge-table badge-amber">Closing Soon</span></td>
+                            </tr>
+
+                            <!-- Category 3: Campus Incubators (demonstrates rowspan="2") -->
+                            <tr>
+                                <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
+                                    <strong>Incubation Cohorts</strong>
+                                </th>
+                                <td>
+                                    <strong>SINE IIT Bombay Winter Cohort</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">6-month co-working space, legal guidance &amp; angel investor network.</span>
+                                </td>
+                                <td>IIT Bombay</td>
+                                <td>Co-working + &#8377;5 Lakhs Seed</td>
+                                <td>January 10, 2027</td>
+                                <td><span class="badge-table badge-purple">Registrations Open</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <strong>BITS Pilani Conquest Accelerator</strong><br />
+                                    <span style="font-size:0.82rem; color:var(--text-light);">India's premier student-run startup accelerator program.</span>
+                                </td>
+                                <td>BITS Pilani Centre for Entrepreneurship</td>
+                                <td>Mentorship + Demo Day Access</td>
+                                <td>February 05, 2027</td>
+                                <td><span class="badge-table badge-blue">Opening Soon</span></td>
+                            </tr>
+
+                            <!-- Multi-column merged row: colspan="6" -->
+                            <tr>
+                                <td colspan="6" style="background:#f8fafc; text-align:center; font-weight:600; color:var(--primary);">
+                                    &#128073; Direct applicant assistance available via the FounderHub Advisory Desk.
+                                </td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="6">
+                                    <em>Source: Official Ministry, AICTE, and University Incubation Circulars (2026 Academic Year).</em>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Opportunities Categories Breakdown (Unit 2 Semantic <article>) ===== -->
+        <section class="section section-alt" id="hackathons">
+            <div class="container">
+                <h2 class="section-title">Featured Opportunities Deep-Dive</h2>
+                <p class="section-subtitle">
+                    Detailed profiles of top nationwide initiatives with external official registration links.
+                </p>
+
+                <div class="grid-2">
+
+                    <!-- Hackathon Card 1 -->
+                    <article class="opportunity-card" style="border-left-color: #7c3aed;">
+                        <span class="opp-category hackathon">&#128187; National Hackathon</span>
+                        <h3>Smart India Hackathon (SIH) 2026</h3>
+                        <p>
+                            Initiated by the Ministry of Education, SIH is the world's biggest open-innovation model 
+                            where undergraduate engineering teams tackle pressing civic challenges submitted by 50+ central ministries.
+                        </p>
+                        <div class="opp-meta">
+                            <span>&#128197; <strong>Date:</strong> Nov 2026</span>
+                            <span>&#127891; <strong>Eligibility:</strong> UG/PG B.Tech Teams of 6</span>
+                            <span>&#127942; <strong>Prize:</strong> &#8377;1 Lakh per Statement</span>
+                        </div>
+                        <div style="margin-top: 16px;">
+                            <a href="https://www.sih.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Visit Official SIH Portal (External Link)">
+                                Official Portal &#8599;
+                            </a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Find Teammates</a>
+                        </div>
+                    </article>
+
+                    <!-- Hackathon Card 2 -->
+                    <article class="opportunity-card" style="border-left-color: #059669;" id="incubators">
+                        <span class="opp-category incubator">&#127979; University Incubator</span>
+                        <h3>SINE IIT Bombay Winter Cohort 2027</h3>
+                        <p>
+                            Society for Innovation and Entrepreneurship (SINE) provides structured pre-seed incubation, 
+                            intellectual property filing support, physical fabrication labs, and direct access to venture funds.
+                        </p>
+                        <div class="opp-meta">
+                            <span>&#128197; <strong>Date:</strong> Jan 2027</span>
+                            <span>&#127891; <strong>Eligibility:</strong> Student Founders with Prototype</span>
+                            <span>&#128188; <strong>Offering:</strong> Desk Space + Seed Funds</span>
+                        </div>
+                        <div style="margin-top: 16px;">
+                            <a href="https://sineiitb.org" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Visit Official SINE Portal (External Link)">
+                                Official Portal &#8599;
+                            </a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Get Vetted</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Application Checklist & Multi-Type Lists (Unit 2, Slides 31-41) ===== -->
+        <section class="section" id="application-guide">
+            <div class="container">
+                <h2 class="section-title">Application Guidelines &amp; Submission Workflow</h2>
+                <p class="section-subtitle">
+                    Demonstrating Ordered Lists with <code>type="I"</code> and <code>type="A"</code>, 
+                    plus square-bullet checklist formatting (Unit 2, Slides 35-37).
+                </p>
+
+                <div class="grid-2">
+
+                    <!-- Roman Ordered List (type="I") -->
+                    <div class="card">
+                        <h3>&#128221; 4-Phase Application Submission Guide</h3>
+                        <p>Sequential protocol required for institutional grant disbursement (<code>type="I"</code>):</p>
+                        <ol class="list-roman" type="I">
+                            <li>
+                                <strong>Team Formation &amp; Consent:</strong>
+                                Register team roster with at least one female team member (per SIH norms).
+                            </li>
+                            <li>
+                                <strong>Problem Statement Abstract Submission:</strong>
+                                Draft a 2-page technical architecture doc outlining proposed tech stack and wireframes.
+                            </li>
+                            <li>
+                                <strong>Prototype Video Upload:</strong>
+                                Record a 3-minute Loom or MP4 video demonstrating functional code.
+                            </li>
+                            <li>
+                                <strong>Faculty Recommendation Endorsement:</strong>
+                                Obtain authorized signature from the Head of Department (HOD) or Dean of R&amp;D.
+                            </li>
+                        </ol>
+                    </div>
+
+                    <!-- Checklist Unordered List (square) -->
+                    <div class="card">
+                        <h3>&#9989; Mandatory Pre-Submission Checklist</h3>
+                        <p>Verify all required documents prior to closing dates (<code>list-style-type: square;</code>):</p>
+                        <ul class="list-square">
+                            <li>Student ID cards for all 6 team members</li>
+                            <li>GitHub repository link with MIT or Apache 2.0 open-source license</li>
+                            <li>Valid college Bonafide Certificate in PDF format</li>
+                            <li>Budget breakdown sheet detailing server and component costs</li>
+                            <li>Preliminary Intellectual Property non-infringement declaration</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Embedded PDF Guidelines Document (Unit 2, Slides 50-51) ===== -->
+        <section class="section section-alt" id="embedded-guidelines">
+            <div class="container">
+                <h2 class="section-title">Official Grant Guidelines Document</h2>
+                <p class="section-subtitle">
+                    Displaying embedded PDF pitch deck guidelines directly in the webpage using 
+                    HTML5 <code>&lt;embed&gt;</code> and <code>&lt;object&gt;</code> (Unit 2, Slides 50-51).
+                </p>
+
+                <div class="media-container" style="max-width:850px; margin:0 auto;">
+                    <div class="embed-container" style="height: 440px;">
+                        <object data="images/sample-pitch-deck.pdf" type="application/pdf" width="100%" height="100%">
+                            <embed src="images/sample-pitch-deck.pdf" type="application/pdf" />
+                            <p>
+                                Your browser does not support inline PDF viewing. 
+                                <a href="images/sample-pitch-deck.pdf" download="FounderHub_Guidelines.pdf">Download Guidelines PDF</a>.
+                            </p>
+                        </object>
+                    </div>
+                    <p style="font-size:0.85rem; color:var(--text-light); text-align:center; margin-top:12px;">
+                        <em>Document includes evaluation rubrics, financial milestone disbursement schedules, and eligibility rules.</em>
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== Call to Action ===== -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Need Teammates to Apply for These Hackathons?</h2>
+                <p>Browse student profiles on FounderHub, find complementary skill sets, and submit your team application together.</p>
+                <div class="cta-btns">
+                    <a href="founders.html" class="btn btn-white">Browse Student Founders &rarr;</a>
+                    <a href="contact.html" class="btn btn-outline-white">Post Teammate Opening</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Semantic Footer (Unit 2, Slide 14) ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        B.Tech Web Development academic website showcasing HTML5 Semantic elements, 
+                        CSS3 styling techniques, and web architecture fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders Directory</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Course References</h4>
+                    <ul>
+                        <li><a href="#opp-table">Table Cells with Rowspan</a></li>
+                        <li><a href="#application-guide">Ordered Lists (type="I")</a></li>
+                        <li><a href="#embedded-guidelines">PDF Embedding (&lt;embed&gt;)</a></li>
+                        <li><a href="about.html">Web Standards (W3C)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help &amp; Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Form</a></li>
+                        <li><a href="mailto:founderhub.academic@gmail.com">Email Us</a></li>
+                        <li><a href="#opp-table">&#8593; Back to Schedule</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Compliant with Unit 2 Tables, Lists, Iframes &amp; Embed Specifications</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
