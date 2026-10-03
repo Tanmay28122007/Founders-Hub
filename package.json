@@ -1,0 +1,23 @@
+{
+  "name": "founders-hub",
+  "version": "1.0.0",
+  "description": "FounderHub – Academic Student Entrepreneurship & Co-Founder Platform (HTML5, CSS3, Web Fundamentals)",
+  "main": "FounderHub/index.html",
+  "scripts": {
+    "dev": "serve FounderHub -l 3000",
+    "start": "serve FounderHub -l 3000",
+    "build": "echo \"Pure static website - no build step required.\" && exit 0"
+  },
+  "keywords": [
+    "founderhub",
+    "html5",
+    "css3",
+    "web-fundamentals",
+    "student-startups"
+  ],
+  "author": "Tanmay Anand <tanmay.anand30@nmims.in>",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
