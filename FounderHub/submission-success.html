@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Application successfully submitted to FounderHub." />
+    <title>Application Submitted – FounderHub</title>
+    
+    <!-- External CSS (Unit 3, Slides 16-28) -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <style>
+        .success-card {
+            background: #ffffff;
+            border-radius: var(--radius);
+            padding: 48px 36px;
+            text-align: center;
+            box-shadow: var(--shadow-hover);
+            border: 1px solid var(--border);
+            max-width: 680px;
+            margin: 40px auto;
+        }
+
+        .success-icon {
+            font-size: 3.5rem;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            background: #dcfce7;
+            color: #16a34a;
+            margin: 0 auto 20px;
+            display: inline-block;
+        }
+
+        .success-details {
+            background: var(--light-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            text-align: left;
+            margin: 24px 0;
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== Navigation Bar ===== -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container nav-inner">
+                <a href="index.html" class="nav-brand" title="FounderHub Home">
+                    <span>&#128640;</span> Founder<span>Hub</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="founders.html">Founders</a></li>
+                    <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container" style="padding: 40px 0 60px;">
+            <div class="success-card">
+                <div class="success-icon">&#10004;</div>
+                <h1 style="font-size: 2.2rem; color: #15803d; margin-bottom: 12px;">Application Submitted!</h1>
+                <p style="font-size: 1.1rem; color: var(--text-mid);">
+                    Thank you for submitting your founder profile and startup concept to <strong>FounderHub</strong>.
+                </p>
+
+                <div class="success-details">
+                    <h4 style="color: var(--primary); margin-bottom: 10px;">&#128221; Next Steps in the Review Process</h4>
+                    <ul class="list-disc" style="padding-left: 20px; margin-bottom: 0;">
+                        <li><strong>Peer Review Verification:</strong> Your submission has been queued for validation by the academic committee.</li>
+                        <li><strong>Co-Founder Matching:</strong> Based on your selected technical proficiencies, compatible founders will be suggested.</li>
+                        <li><strong>SIH 2026 Team Slotting:</strong> Eligible candidates will receive invitation links to upcoming hackathon teams.</li>
+                    </ul>
+                </div>
+
+                <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 28px;">
+                    <a href="index.html" class="btn btn-primary">&#128640; Return to Home</a>
+                    <a href="founders.html" class="btn btn-secondary">Browse Founders</a>
+                    <a href="contact.html" class="btn btn-accent">&#8635; Submit Another Response</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== Semantic Footer ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <div class="footer-brand">Founder<span>Hub</span></div>
+                    <p>
+                        Academic Web Development project demonstrating HTML5 Semantic Elements, 
+                        CSS3 styling techniques, and web architecture fundamentals.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="founders.html">Founders</a></li>
+                        <li><a href="startup-ideas.html">Startup Ideas</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Academic References</h4>
+                    <ul>
+                        <li><a href="about.html">Curriculum Mapping</a></li>
+                        <li><a href="contact.html">HTTP Form Controls</a></li>
+                        <li><a href="index.html#architecture">3-Tier Web Architecture</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Direct Contact</h4>
+                    <ul>
+                        <li><a href="mailto:founderhub.academic@gmail.com">founderhub.academic@gmail.com</a></li>
+                        <li><a href="contact.html">Support Form</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project.</p>
+                <p>Pure HTML5 &amp; CSS3 &bull; W3C Standards Compliant</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
