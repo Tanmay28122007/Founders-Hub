@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fhLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274c3d" />
+      <stop offset="100%" stop-color="#bc5438" />
+    </linearGradient>
+    <filter id="fhShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#274c3d" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Logo Mark (Squircle Gradient) -->
+  <rect x="10" y="16" width="68" height="68" rx="20" ry="20" fill="url(#fhLogoGrad)" filter="url(#fhShadow)" />
+
+  <!-- Typography -->
+  <g font-family="'Playfair Display', 'Georgia', serif" font-weight="700" font-size="54" letter-spacing="-0.02em">
+    <text x="96" y="66" fill="#274c3d">Founder</text>
+    <text x="306" y="66" fill="#bc5438">Hub</text>
+  </g>
+</svg>
