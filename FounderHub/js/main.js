@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initStartupsFilter();
     initOpportunitiesTabs();
     initModalSystem();
+    initApplicationFormSubmission();
 });
 
 /* ==========================================================================
@@ -352,3 +353,58 @@ function showToast(message) {
         setTimeout(() => toast.remove(), 300);
     }, 4000);
 }
+
+/* ==========================================================================
+   6. Founder Application Submission Popup Modal
+   ========================================================================== */
+function initApplicationFormSubmission() {
+    const appForm = document.getElementById('founder-application-form');
+    const celebrationModal = document.getElementById('fh-celebration-modal');
+    const celebrationClose = document.getElementById('fh-celebration-close');
+    const celebrationDoneBtn = document.getElementById('btn-celebration-done');
+
+    if (!appForm || !celebrationModal) return;
+
+    function closeCelebration() {
+        celebrationModal.classList.remove('active');
+        document.body.style.overflow = '';
+        appForm.reset();
+    }
+
+    if (celebrationClose) {
+        celebrationClose.addEventListener('click', closeCelebration);
+    }
+
+    if (celebrationDoneBtn) {
+        celebrationDoneBtn.addEventListener('click', closeCelebration);
+    }
+
+    celebrationModal.addEventListener('click', (e) => {
+        if (e.target === celebrationModal) {
+            closeCelebration();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && celebrationModal.classList.contains('active')) {
+            closeCelebration();
+        }
+    });
+
+    appForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // Validate form controls
+        if (!appForm.checkValidity()) {
+            appForm.reportValidity();
+            return;
+        }
+
+        // Display the celebratory congratulations popup
+        celebrationModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+
+        showToast('Congratulations! Your application has been registered.');
+    });
+}
+

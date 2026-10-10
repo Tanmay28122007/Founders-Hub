@@ -47,54 +47,65 @@
         <div class="container">
             <div class="contact-wrapper">
 
-                <!-- ===== Left Aside: HTTP Protocol & Web Architecture Reference (Web Fundamentals Slides 14, 16) ===== -->
+                <!-- ===== Left Aside: Welcome to FounderHub & Platform Values ===== -->
                 <aside class="contact-info">
-                    <h2>HTTP &amp; Form Architecture</h2>
+                    <h2>Welcome to FounderHub</h2>
+                    <p style="font-weight:600; color:#ffffff; margin-bottom:8px;">Every Great Startup Begins with an Idea</p>
                     <p>
-                        This form demonstrates standard client-to-server data submission over <strong>HTTP/HTTPS</strong> 
-                        as taught in the Web Fundamentals curriculum.
+                        Welcome to FounderHub, a community built for aspiring entrepreneurs, ambitious innovators, and future industry leaders. Whether you are exploring your first startup idea or already building a product, this is your space to turn ambition into action.
                     </p>
 
-                    <!-- Request Cycle Details -->
+                    <h3 style="color:#ffffff; font-size:1.02rem; margin-top:20px; margin-bottom:14px; text-transform:uppercase; letter-spacing:0.04em; font-family:var(--font-heading);">Your Journey Starts Here</h3>
+
+                    <!-- Key Pillars -->
                     <div class="contact-detail">
 
                         <div class="contact-item">
-                            <span class="contact-item-icon"></span>
+                            <span class="contact-item-icon">&#129309;</span>
                             <div>
-                                <h4>HTTP Request-Response Cycle</h4>
-                                <p>1. Client initiates <code>POST</code> request with multipart payload.</p>
-                                <p>2. Server listens on port 443, authenticates &amp; validates.</p>
-                                <p>3. Database stores record; server responds with <code>200 OK</code>.</p>
+                                <h4>Discover Co-Founders</h4>
+                                <p>Connect with like-minded individuals who share your vision, complement your skills, and are ready to build something meaningful together.</p>
                             </div>
                         </div>
 
                         <div class="contact-item">
-                            <span class="contact-item-icon"></span>
+                            <span class="contact-item-icon">&#128161;</span>
                             <div>
-                                <h4>GET vs. POST HTTP Methods</h4>
-                                <p><strong>GET:</strong> Appends parameters to the URL query string (read-only, idempotent).</p>
-                                <p><strong>POST:</strong> Encapsulates payload in the request body (secure, handles file uploads).</p>
+                                <h4>Explore Startup Ideas</h4>
+                                <p>Discover innovative concepts, explore emerging opportunities, and find inspiration to transform your ideas into practical solutions.</p>
                             </div>
                         </div>
 
                         <div class="contact-item">
-                            <span class="contact-item-icon"></span>
+                            <span class="contact-item-icon">&#128640;</span>
                             <div>
-                                <h4>Key HTTP Status Codes</h4>
-                                <p><strong>200 OK:</strong> Request succeeded.</p>
-                                <p><strong>404 Not Found:</strong> Resource missing on server.</p>
-                                <p><strong>500 Internal Error:</strong> Server-side logic failure.</p>
+                                <h4>Showcase Your Vision</h4>
+                                <p>Share your startup concept, highlight your expertise, and let potential collaborators understand what you want to build.</p>
                             </div>
                         </div>
 
                         <div class="contact-item">
-                            <span class="contact-item-icon"></span>
+                            <span class="contact-item-icon">&#128279;</span>
                             <div>
-                                <h4>Dual-Tier Validation</h4>
-                                <p>Client-side HTML5 validation provides instant UI feedback; server-side sanitizes inputs to prevent XSS &amp; SQL injection.</p>
+                                <h4>Build Meaningful Connections</h4>
+                                <p>Meet aspiring developers, designers, researchers, and business strategists who can become valuable partners on your entrepreneurial journey.</p>
                             </div>
                         </div>
 
+                    </div>
+
+                    <!-- Inspiring Summary Box -->
+                    <div style="margin-top:22px; padding-top:16px; border-top:1px solid rgba(255,255,255,0.18);">
+                        <p style="font-weight:700; color:#ffffff; margin-bottom:6px; font-size:0.95rem;">Your Idea. Your Team. Your Future.</p>
+                        <p style="font-size:0.84rem; line-height:1.55; margin-bottom:10px;">
+                            You don’t need to have everything figured out to get started. All you need is an idea, the willingness to learn, and the courage to take the first step.
+                        </p>
+                        <p style="font-size:0.84rem; color:#f0f7f3; font-weight:600; margin-bottom:10px;">
+                            Your next co-founder could be one connection away.
+                        </p>
+                        <p style="font-size:0.82rem; font-style:italic; color:#d1ded6; margin-bottom:0;">
+                            Welcome to FounderHub &mdash; where ideas meet people, and people build possibilities.
+                        </p>
                     </div>
                 </aside>
 
@@ -102,13 +113,11 @@
                 <div class="contact-form-box">
                     <h3>Founder Registration &amp; Pitch Form</h3>
                     <p class="form-desc">
-                        Demonstrating all standard HTML5 form controls: text, email, password, radio buttons, 
-                        checkboxes, single &amp; multiple select dropdowns, file uploads, textareas, hidden inputs, 
-                        and submit/reset actions.
+                        Create your founder profile to showcase your entrepreneurial interests, highlight your skills, and connect with potential co-founders. Complete the registration form to share your background, startup interests, and collaboration preferences.
                     </p>
 
                     <!-- Form Container submitting to local confirmation page -->
-                    <form action="submission-success.html" method="GET">
+                    <form id="founder-application-form" action="submission-success.html" method="GET">
 
                         <!-- Hidden Field (Unit 2, Slide 86) -->
                         <input type="hidden" name="form_origin" value="founderhub_v2_academic_submission" />
@@ -347,6 +356,29 @@
             </div>
         </div>
     </footer>
+
+    <!-- ===== Celebration Popup Modal ===== -->
+    <div id="fh-celebration-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="celebration-title">
+        <div class="fh-modal-container fh-modal-celebration">
+            <button type="button" class="celebration-close-btn" id="fh-celebration-close" aria-label="Close dialog">&times;</button>
+            <div style="padding: 0; position: relative;">
+                <img 
+                    src="images/congratulations-founder.png" 
+                    alt="Congratulations for joining as a founder" 
+                    id="celebration-title"
+                    style="width: 100%; height: auto; display: block;"
+                />
+                <div style="padding: 22px 28px; background: #ffffff; border-top: 1px solid var(--border); display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+                    <a href="index.html" class="btn btn-primary">Return to Home &rarr;</a>
+                    <a href="founders.html" class="btn btn-secondary">Browse Founders</a>
+                    <button type="button" class="btn btn-accent" id="btn-celebration-done">Close &amp; Continue</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Client-Side Discovery & Modal JavaScript Engine -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>
