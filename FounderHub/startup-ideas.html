@@ -47,17 +47,7 @@
         </nav>
     </header>
 
-    <!-- ===== Internal Quick-Jump Navigation Links (Unit 2, Slides 68 & 70) ===== -->
-    <div class="quick-jump-bar">
-        <div class="container">
-            <ul class="quick-jump-links">
-                <li><a href="#ideas-grid">All Startup Concepts</a></li>
-                <li><a href="#comparison-matrix">Domain Matrix (Table &amp; Rowspan)</a></li>
-                <li><a href="#xml-vs-json">XML vs JSON Comparison</a></li>
-                <li><a href="#data-schemas">Live Data Schemas</a></li>
-            </ul>
-        </div>
-    </div>
+
 
     <main>
 
@@ -66,8 +56,7 @@
             <div class="container">
                 <h1>Student Startup Ideas Directory</h1>
                 <p>
-                    Explore verified concepts submitted by student founders. Features an in-depth domain matrix with 
-                    HTML table cell merges (<code>rowspan</code> &amp; <code>colspan</code>) and data format comparisons.
+                    Explore verified startup concepts submitted by student founders. Connect with innovators, join active ventures, and collaborate across campus cohorts.
                 </p>
             </div>
         </div>
@@ -75,447 +64,413 @@
         <!-- ===== Startup Ideas Grid ===== -->
         <section class="section" id="ideas-grid">
             <div class="container">
-                <h2 class="section-title">Verified Student Concepts (9 Domains)</h2>
+                <h2 class="section-title">Verified Student Concepts &amp; Active Startups</h2>
                 <p class="section-subtitle">
-                    Each concept addresses a concrete market pain point. Connect with the creators through the 
-                    <a href="contact.html">Contact &amp; Matching Form</a>.
+                    Explore ongoing student startup projects across varying maturity stages. Filter by stage, domain, or required roles, and apply to join founding teams.
                 </p>
+
+                <!-- Architecture Filter & Search Toolbar -->
+                <div class="filter-toolbar" role="search" aria-label="Startup Search and Filter">
+                    <div class="filter-group-left">
+                        <div class="search-input-wrap">
+                            <span class="search-icon">&#128269;</span>
+                            <input type="text" id="startup-search-input" placeholder="Search by project name, problem, or required skills..." aria-label="Search startups" />
+                        </div>
+                        <select id="startup-stage-select" class="filter-select" aria-label="Filter by Stage">
+                            <option value="">All Development Stages</option>
+                            <option value="Idea">Idea Stage</option>
+                            <option value="Research">Research &amp; Validation</option>
+                            <option value="MVP Development">MVP Development</option>
+                            <option value="Testing">Testing &amp; Beta</option>
+                            <option value="Launched">Launched &amp; Live</option>
+                        </select>
+                        <select id="startup-industry-select" class="filter-select" aria-label="Filter by Industry">
+                            <option value="">All Industries</option>
+                            <option value="EdTech">EdTech</option>
+                            <option value="HealthTech">HealthTech</option>
+                            <option value="AgriTech">AgriTech</option>
+                            <option value="FinTech">FinTech</option>
+                            <option value="CleanTech">CleanTech</option>
+                            <option value="Creator Economy">Creator Economy</option>
+                            <option value="GovTech">GovTech</option>
+                            <option value="LegalTech">LegalTech</option>
+                            <option value="FoodTech">FoodTech</option>
+                        </select>
+                    </div>
+                    <div class="filter-meta">
+                        <span id="startup-results-count" class="results-count">Showing 9 of 9 Projects</span>
+                        <button type="button" id="startup-clear-filters" class="btn-clear-filters">Reset</button>
+                    </div>
+                </div>
 
                 <div class="grid-3">
 
                     <!-- Idea 1: EdTech -->
-                    <article class="idea-card" id="edtech">
-                        <span class="idea-domain">EdTech</span>
-                        <h3>AI-Powered Peer Tutoring App</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Students preparing for competitive exams like JEE, GATE, and CAT struggle to find affordable, <u>on-demand peer tutors</u> in their regional languages.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>An algorithmic matching platform pairing junior students with verified seniors who scored in the top 1<sup>st</sup> percentile.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Python</span>
-                            <span class="tag">FastAPI</span>
-                            <span class="tag">HTML5/CSS3</span>
-                            <span class="tag">React</span>
+                    <article class="startup-project-card" id="edtech" data-stage="MVP Development" data-industry="EdTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">EdTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">PeerPrep AI</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-mvp">&#9679; MVP Development</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Peer tutoring improves retention by up to <strong>45%</strong> compared to static lectures.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founder-profile.html" style="color:var(--primary); font-weight:600;">Aarav Kumar (IIT Delhi)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Nov 2025</span> &bull; <span>Active: 5 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Non-metro aspirants lack affordable on-demand peer tutors in regional vernacular languages.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Micro-tutoring whiteboard matching students with top 1st percentile seniors at ₹49/session.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> College aspirants preparing for JEE, GATE, and CAT across Tier-2/3 institutes.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Growth Lead</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">Campus Outreach</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Offering 20&ndash;30% equity for technical co-founder.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PeerPrep AI" data-startup-roles="Growth Lead, FastAPI Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 2: HealthTech -->
-                    <article class="idea-card" id="healthtech">
-                        <span class="idea-domain">HealthTech</span>
-                        <h3>Campus Mental Wellness Tracker</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Rising stress and burnout in university hostels with severe shortage of licensed counselors and <mark>social stigma</mark> around seeking help.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A completely anonymous daily mood journal that delivers personalized micro-wellness routines and emergency campus helpline routing.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Flutter</span>
-                            <span class="tag">Firebase</span>
-                            <span class="tag">UI/UX</span>
-                            <span class="tag">Healthcare Ethics</span>
+                    <article class="startup-project-card" id="healthtech" data-stage="Testing" data-industry="HealthTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">HealthTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">MindEase Campus</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-testing">&#9679; Testing</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Mental health is health. Zero personal data collected &mdash; 100% anonymous.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founders.html#founder-priya" style="color:var(--primary); font-weight:600;">Priya Sharma (NIT Trichy)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Aug 2025</span> &bull; <span>Active: 8 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Severe student hostel burnout with social stigma preventing clinic visits.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Completely anonymous peer counseling portal with zero personal data collection.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Engineering and medical college hostel residents experiencing academic stress.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Backend Architect</span>
+                                <span class="tag">WebSockets</span>
+                                <span class="tag">HIPAA Security</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Encrypted chat infrastructure lead wanted.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="MindEase Campus" data-startup-roles="Backend Architect, WebSockets Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 3: AgriTech -->
-                    <article class="idea-card" id="agritech">
-                        <span class="idea-domain">AgriTech</span>
-                        <h3>Smart Crop Advisory System</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Smallholder farmers lose up to 35% of crops due to unpredictable weather, improper pest control, and lack of localized H<sub>2</sub>O moisture data.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A multimodal WhatsApp chatbot connected to low-cost soil IoT sensors, providing alerts in 8 regional languages.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">IoT / ESP32</span>
-                            <span class="tag">NLP</span>
-                            <span class="tag">WhatsApp API</span>
-                            <span class="tag">Agronomy</span>
+                    <article class="startup-project-card" id="agritech" data-stage="MVP Development" data-industry="AgriTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">AgriTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">AgriSense Telemetry</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-mvp">&#9679; MVP Development</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Helping farmers optimize water usage by <strong>30%</strong> via sensor telemetry.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founders.html#founder-rohit" style="color:var(--primary); font-weight:600;">Rohit Verma (BITS Pilani)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Oct 2025</span> &bull; <span>Active: 6 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Smallholder farmers lose up to 35% of crops due to inaccurate moisture telemetry.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Sub-₹500 soil sensors feeding live crop advisory via regional WhatsApp voice bots.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Rural smallholder farmers in arid and semi-arid agro-climatic zones.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Mobile Web Lead</span>
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Voice UI</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Grant funding secured; hardware prototype ready.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="AgriSense Telemetry" data-startup-roles="Mobile Web Lead, Flutter Developer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 4: FinTech -->
-                    <article class="idea-card" id="fintech">
-                        <span class="idea-domain">FinTech</span>
-                        <h3>Student UPI Expense &amp; Split Tracker</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>College students living away from home struggle with budget management, roommate expense splitting, and impulsive monthly spend.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>Gamified expense tracking with automated SMS/UPI parse, round-up micro-savings, and roommate balance reconciliation.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">React Native</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">Data Visualisation</span>
-                            <span class="tag">FinTech</span>
+                    <article class="startup-project-card" id="fintech" data-stage="Testing" data-industry="FinTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">FinTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">PocketSplit</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-testing">&#9679; Testing</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Teaching foundational financial literacy through daily habit gamification.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founders.html#founder-sneha" style="color:var(--primary); font-weight:600;">Sneha Patel (NMIMS Mumbai)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Dec 2025</span> &bull; <span>Active: 4 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Awkward roommate debt collection and poor student budgeting habits.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Automated SMS UPI parser with one-tap balance settlement and round-up savings.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Undergraduate hostelers and shared apartment collegiate tenants.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">FinTech Legal</span>
+                                <span class="tag">UPI SDKs</span>
+                                <span class="tag">React Native</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Partnering with student banks for pilot rollout.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PocketSplit" data-startup-roles="FinTech Legal Lead, React Native Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 5: CleanTech -->
-                    <article class="idea-card" id="cleantech">
-                        <span class="idea-domain">CleanTech</span>
-                        <h3>Hostel Energy &amp; CO<sub>2</sub> Dashboard</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>College hostels and academic blocks waste thousands of kilowatt-hours annually due to unmonitored air conditioning and lighting.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>Smart sub-metering devices with a public dormitory energy leaderboard, reducing carbon footprint (CO<sub>2</sub>) through friendly gamification.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">IoT Hardware</span>
-                            <span class="tag">MQTT</span>
-                            <span class="tag">Web Dashboard</span>
-                            <span class="tag">CleanTech</span>
+                    <article class="startup-project-card" id="cleantech" data-stage="Research" data-industry="CleanTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">CleanTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">EcoDorm Telemetry</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-research">&#9679; Research</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Targeting <strong>20 Metric Tons</strong> of CO<sub>2</sub> avoidance across campus buildings.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founders.html#founder-vikram" style="color:var(--primary); font-weight:600;">Vikram Malhotra (IIT Bombay)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Jan 2026</span> &bull; <span>Active: 3 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Dormitories consume up to 40% excessive power with unmanaged HVAC.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Smart meter telemetry and wing-vs-wing conservation leaderboards.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> University facility directors and sustainable campus green councils.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Cloud Architect</span>
+                                <span class="tag">AWS IoT</span>
+                                <span class="tag">Next.js</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Hardware sensors built; cloud architect wanted.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="EcoDorm Telemetry" data-startup-roles="Cloud Architect, AWS IoT Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 6: Creator Economy -->
-                    <article class="idea-card">
-                        <span class="idea-domain">Creator Economy</span>
-                        <h3>Student Creator Collaboration Network</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Student YouTubers, podcasters, and designers have no dedicated professional directory to assemble production crews or pitch brand sponsors.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A portfolio showcase where campus creators collaborate on cross-promotions, share production gear, and split ad revenues.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Next.js</span>
-                            <span class="tag">CSS Grid</span>
-                            <span class="tag">Community</span>
-                            <span class="tag">Video Editing</span>
+                    <article class="startup-project-card" data-stage="Launched" data-industry="Creator Economy">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">Creator</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">PodCastle</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-launched">&#9679; Launched</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;From dorm room studios to mainstream digital media companies.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founder:</strong> <a href="founders.html#founder-ananya" style="color:var(--primary); font-weight:600;">Ananya Iyer (VIT Vellore)</a>
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Jun 2025</span> &bull; <span>Active: 10 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Collegiate podcasters cannot secure brand sponsors or production crew.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Micro-creator agency pooling campus audio audiences for bulk sponsorship.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Student podcasters, YouTube creators, and collegiate editorial boards.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Audio AI DSP</span>
+                                <span class="tag">Whisper API</span>
+                                <span class="tag">Video Editor</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Currently generating monthly sponsor revenue.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PodCastle" data-startup-roles="Audio AI DSP Engineer, Video Editor" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 7: GovTech -->
-                    <article class="idea-card">
-                        <span class="idea-domain">GovTech</span>
-                        <h3>Civic Grievance Transparency Tracker</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Citizens submitting municipal complaints about potholes, water leaks, or streetlights face opaque turnaround times and lack of accountability.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A public civic tracker that aggregates municipal portals, automatically pings designated ward officers, and publishes resolution SLA stats.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Open Data APIs</span>
-                            <span class="tag">Web Scraping</span>
-                            <span class="tag">Civic Tech</span>
+                    <article class="startup-project-card" data-stage="Research" data-industry="GovTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">GovTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">CivicPulse</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-research">&#9679; Research</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Fostering transparency in municipal governance through open web technology.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founding Team:</strong> Civic Innovators Club (IIT Madras)
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Feb 2026</span> &bull; <span>Active: 2 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Municipal pothole and sanitation grievances vanish into bureaucratic black holes.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Public ward dashboard measuring resolution times against statutory citizen charters.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Urban residents and resident welfare associations (RWAs).
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Open Data APIs</span>
+                                <span class="tag">GIS Mapping</span>
+                                <span class="tag">Civic Policy</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Seeking policy researchers and geocoding devs.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="CivicPulse" data-startup-roles="Open Data Engineer, GIS Mapping Lead" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 8: LegalTech -->
-                    <article class="idea-card">
-                        <span class="idea-domain">LegalTech</span>
-                        <h3>Automated Student NDA &amp; IP Generator</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Student builders often hesitate to share ideas without legal safeguards, yet cannot afford corporate attorney drafting fees.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A dynamic questionnaire generating legally compliant non-disclosure agreements, founder vest schedules, and IP assignment contracts in PDF format.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Contract Law</span>
-                            <span class="tag">PDF Generation</span>
-                            <span class="tag">TypeScript</span>
+                    <article class="startup-project-card" data-stage="Idea" data-industry="LegalTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">LegalTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">LexStudent IP</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-idea">&#9679; Idea Stage</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Safeguarding student IP rights before the first line of code is written.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founding Team:</strong> Symbiosis Law &amp; Tech Circle
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Mar 2026</span> &bull; <span>Active: 1 Month</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Student builders surrender valuable IP to fests or lack basic NDA contracts.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Automated contract generator creating founder vest schedules and non-disclosure PDFs.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Student hackathon participants and collegiate pre-incubator cohorts.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Full-Stack Dev</span>
+                                <span class="tag">PDF Generators</span>
+                                <span class="tag">Contract Law</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">Need a technical co-founder to build web form wizard.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="LexStudent IP" data-startup-roles="Full-Stack Web Architect" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
                     <!-- Idea 9: FoodTech -->
-                    <article class="idea-card">
-                        <span class="idea-domain">FoodTech</span>
-                        <h3>Hostel Meal Delivery Network</h3>
-                        
-                        <p class="idea-label">Target Problem</p>
-                        <p>Students in college towns grow tired of mess food, while hundreds of talented neighborhood home cooks have no delivery distribution.</p>
-
-                        <p class="idea-label">Proposed Solution</p>
-                        <p>A scheduled subscription tiffin marketplace connecting certified home chefs with hungry hostelers for nutritious, home-style meals.</p>
-
-                        <p class="idea-label">Required Skills</p>
-                        <div class="tag-list">
-                            <span class="tag">Hyperlocal Logistics</span>
-                            <span class="tag">Mobile Web</span>
-                            <span class="tag">Operations</span>
+                    <article class="startup-project-card" data-stage="MVP Development" data-industry="FoodTech">
+                        <div class="startup-card-top">
+                            <div>
+                                <span class="tag" style="background:rgba(99, 102, 241, 0.16); color:#818cf8; font-weight:700; border:1px solid rgba(99, 102, 241, 0.3);">FoodTech</span>
+                                <h3 style="margin-top:6px; font-size:1.15rem;">CampusTiffin</h3>
+                            </div>
+                            <span class="badge-stage badge-stage-mvp">&#9679; MVP Development</span>
                         </div>
 
-                        <blockquote style="margin: 8px 0; font-size: 0.85rem;">
-                            &ldquo;Empowering culinary micro-entrepreneurs while feeding campus hostels.&rdquo;
-                        </blockquote>
-                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join this Team &rarr;</a>
+                        <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
+                            <strong>Founding Team:</strong> Manipal Entrepreneurship Cell
+                        </p>
+                        <div class="startup-meta-duration">
+                            <span>&#128197; Initiated: Nov 2025</span> &bull; <span>Active: 5 Months</span>
+                        </div>
+                        
+                        <div class="startup-problem-solution">
+                            <p style="margin-bottom:6px;"><strong>Problem:</strong> Hostel students tire of mess menus; local home chefs lack delivery tech.</p>
+                            <p style="margin:0;"><strong>Solution:</strong> Batch subscription tiffin delivery connecting verified home chefs with students.</p>
+                        </div>
+
+                        <p style="font-size:0.82rem; color:var(--text-light); margin-bottom:8px;">
+                            <strong>Target Audience:</strong> Outstation college students living in off-campus housing and hostels.
+                        </p>
+
+                        <div class="needed-resources-block">
+                            <strong style="color:#b45309; display:block; margin-bottom:4px;">&#128276; Open Roles &amp; Skills Needed:</strong>
+                            <div class="tag-list" style="margin-bottom:4px;">
+                                <span class="tag">Logistics Ops</span>
+                                <span class="tag">Progressive Web App</span>
+                                <span class="tag">FSSAI Compliance</span>
+                            </div>
+                            <span style="font-size:0.78rem; color:#92400e;">30 daily meal subscriptions active in pilot hostel.</span>
+                        </div>
+
+                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="CampusTiffin" data-startup-roles="Logistics Ops Lead, PWA Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
                     </article>
 
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Domain Evaluation Matrix Table with Rowspan & Colspan (Unit 2, Slides 55-67) ===== -->
-        <section class="section section-alt" id="comparison-matrix">
-            <div class="container">
-                <h2 class="section-title">Startup Domain Evaluation Matrix</h2>
-                <p class="section-subtitle">
-                    Demonstrating advanced HTML table structure with <code>colspan</code> (horizontal merge), 
-                    <code>rowspan</code> (vertical merge), <code>&lt;caption&gt;</code>, and accessibility scopes (Unit 2, Slides 60-61).
-                </p>
-
-                <div class="table-responsive">
-                    <table>
-                        <caption>Table 2: Sector Complexity, Market Readiness, and Resource Allocation Matrix</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Domain Sector</th>
-                                <th scope="col">Venture Concept</th>
-                                <th scope="col">Target Audience</th>
-                                <th scope="col">Development Complexity</th>
-                                <th scope="col">Regulatory Compliance</th>
-                                <th scope="col">Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <!-- Category 1: Education & Wellness (demonstrates rowspan="2") -->
-                            <tr>
-                                <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
-                                    <strong>Education &amp; Student Wellness</strong>
-                                </th>
-                                <td>AI Peer Tutoring Engine</td>
-                                <td>Competitive Exam Aspirants</td>
-                                <td>Medium (ML matching)</td>
-                                <td>Low (Standard UGC)</td>
-                                <td><span class="badge-table badge-green">In Prototype</span></td>
-                            </tr>
-                            <tr>
-                                <td>Campus Mental Wellness App</td>
-                                <td>Hostel Residents &amp; Counselors</td>
-                                <td>High (Data Privacy)</td>
-                                <td>High (Medical Disclaimers)</td>
-                                <td><span class="badge-table badge-amber">Idea Stage</span></td>
-                            </tr>
-
-                            <!-- Category 2: Engineering & DeepTech (demonstrates rowspan="2") -->
-                            <tr>
-                                <th scope="row" rowspan="2" style="background:#f0fdf4; vertical-align:middle; text-align:center;">
-                                    <strong>Engineering &amp; Sustainability</strong>
-                                </th>
-                                <td>Smart Crop Advisory (IoT)</td>
-                                <td>Small &amp; Marginal Farmers</td>
-                                <td>High (Hardware + Cloud)</td>
-                                <td>Medium (Agri Norms)</td>
-                                <td><span class="badge-table badge-blue">Field Tested</span></td>
-                            </tr>
-                            <tr>
-                                <td>Campus CO<sub>2</sub> Energy Monitor</td>
-                                <td>University Infrastructure Teams</td>
-                                <td>Medium (Embedded Sensors)</td>
-                                <td>Low (Campus Internal)</td>
-                                <td><span class="badge-table badge-green">In Prototype</span></td>
-                            </tr>
-
-                            <!-- Category 3: Commerce & Governance (demonstrates rowspan="2") -->
-                            <tr>
-                                <th scope="row" rowspan="2" style="background:#faf5ff; vertical-align:middle; text-align:center;">
-                                    <strong>Finances &amp; Civic Governance</strong>
-                                </th>
-                                <td>Student Budget &amp; Splitter</td>
-                                <td>Undergraduates / Roommates</td>
-                                <td>Medium (UPI Integration)</td>
-                                <td>Medium (RBI / NPCI Rules)</td>
-                                <td><span class="badge-table badge-green">In Beta</span></td>
-                            </tr>
-                            <tr>
-                                <td>Civic Grievance Redressal</td>
-                                <td>Citizens &amp; Municipal Staff</td>
-                                <td>High (Government Portals)</td>
-                                <td>High (Data Protection)</td>
-                                <td><span class="badge-table badge-amber">Researching</span></td>
-                            </tr>
-
-                            <!-- Multi-column merged row (demonstrates colspan="6") -->
-                            <tr>
-                                <td colspan="6" style="background:#f8fafc; text-align:center; font-weight:600; color:var(--primary);">
-                                    All listed student ventures are eligible for campus incubation grants up to &#8377;2,50,000.
-                                </td>
-                            </tr>
-                        </tbody>
-                        <tfoot>
-                            <tr>
-                                <td colspan="6">
-                                    <em>Source: FounderHub Academic Review Panel &bull; Evaluation criteria aligned with Web Development Curriculum.</em>
-                                </td>
-                            </tr>
-                        </tfoot>
-                    </table>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Web Fundamentals: XML vs. JSON Comparison (Web Fundamentals, Slides 10-12) ===== -->
-        <section class="section" id="xml-vs-json">
-            <div class="container">
-                <h2 class="section-title">Data Exchange Formats: XML vs. JSON</h2>
-                <p class="section-subtitle">
-                    A core Web Fundamentals topic (Slides 10-12): Comparing eXtensible Markup Language (XML) 
-                    and JavaScript Object Notation (JSON) for modern web APIs.
-                </p>
-
-                <div class="table-responsive">
-                    <table>
-                        <caption>Table 3: Architectural Comparison Between XML and JSON Data Formats</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Comparison Metric</th>
-                                <th scope="col">XML (eXtensible Markup Language)</th>
-                                <th scope="col">JSON (JavaScript Object Notation)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">Syntax Structure</th>
-                                <td>Tags with opening &amp; closing pairs: <code>&lt;item&gt;...&lt;/item&gt;</code></td>
-                                <td>Key-value pairs using curly braces: <code>{"key": "value"}</code></td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Payload Size &amp; Overhead</th>
-                                <td>Larger size due to repeated closing tags (verbose)</td>
-                                <td>Significantly smaller size (concise, minimal overhead)</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Parsing Speed</th>
-                                <td>Slower; requires dedicated DOM/SAX XML parsers</td>
-                                <td>Instant native parsing via <code>JSON.parse()</code> in JavaScript</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Data Types Supported</th>
-                                <td>Text strings only (attributes define typing)</td>
-                                <td>Native Strings, Numbers, Booleans, Arrays, Objects, Null</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Primary Use Cases</th>
-                                <td>Enterprise SOAP services, banking, configuration files</td>
-                                <td>Modern REST APIs, GraphQL, NoSQL documents, Web Apps</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Real-World Examples</th>
-                                <td>Financial SWIFT feeds, insurance databases, Android XML</td>
-                                <td>GitHub API, Twitter/X API, FounderHub REST Endpoints</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Live Data Schema Examples (Slide 10 vs Slide 11) -->
-                <div id="data-schemas" style="margin-top: 36px;">
-                    <h3>Live Startup Idea Payload Example in Both Formats</h3>
-                    <p>Notice the syntactic difference when transmitting the &ldquo;AI Peer Tutoring&rdquo; startup concept:</p>
-
-                    <div class="schema-container">
-
-                        <!-- XML Example -->
-                        <div>
-                            <h4 style="color:#d97706;">XML Representation (eXtensible Markup Language)</h4>
-                            <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-&lt;startupIdea id="001"&gt;
-    &lt;title&gt;AI-Powered Peer Tutoring&lt;/title&gt;
-    &lt;domain&gt;EdTech&lt;/domain&gt;
-    &lt;founder&gt;Aarav Kumar&lt;/founder&gt;
-    &lt;status&gt;Active&lt;/status&gt;
-    &lt;techStack&gt;
-        &lt;skill&gt;HTML5&lt;/skill&gt;
-        &lt;skill&gt;CSS3&lt;/skill&gt;
-        &lt;skill&gt;Python&lt;/skill&gt;
-        &lt;skill&gt;Node.js&lt;/skill&gt;
-    &lt;/techStack&gt;
-    &lt;fundingGoal currency="INR"&gt;250000&lt;/fundingGoal&gt;
-&lt;/startupIdea&gt;</code></pre>
-                            <p style="font-size:0.85rem; color:var(--text-light);">
-                                Self-descriptive tag tree, custom tags, platform independent (Slide 10).
-                            </p>
-                        </div>
-
-                        <!-- JSON Example -->
-                        <div>
-                            <h4 style="color:#2563eb;">JSON Representation (JavaScript Object Notation)</h4>
-                            <pre><code>{
-  "startupIdea": {
-    "id": 1,
-    "title": "AI-Powered Peer Tutoring",
-    "domain": "EdTech",
-    "founder": "Aarav Kumar",
-    "status": "Active",
-    "skills": ["HTML5", "CSS3", "Python", "Node.js"],
-    "fundingGoal": 250000,
-    "verified": true
-  }
-}</code></pre>
-                            <p style="font-size:0.85rem; color:var(--text-light);">
-                                Lightweight key-value format, native array support, fast JSON parsing (Slide 11).
-                            </p>
-                        </div>
-
+                    <!-- Empty State Fallback -->
+                    <div id="startup-empty-state" class="empty-state">
+                        <div class="empty-state-icon">&#128640;</div>
+                        <h3 class="empty-state-title">No Startup Concepts Found</h3>
+                        <p class="empty-state-desc">We couldn't find any startup projects matching your filter criteria. Try selecting "All Stages" or clearing the search box.</p>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('startup-clear-filters').click()">Clear All Filters</button>
                     </div>
-                </div>
 
+                </div>
             </div>
         </section>
+
+
+
+
 
         <!-- ===== Call to Action ===== -->
         <section class="cta-section">
@@ -554,9 +509,8 @@
                 <div class="footer-col">
                     <h4>Academic References</h4>
                     <ul>
-                        <li><a href="about.html#html5-syllabus">Unit 2: HTML Tables &amp; Forms</a></li>
-                        <li><a href="about.html#css3-syllabus">Unit 3: CSS Box Model</a></li>
-                        <li><a href="#xml-vs-json">Web Fundamentals: XML vs JSON</a></li>
+                        <li><a href="about.html#creators">Project Creators</a></li>
+                        <li><a href="about.html#overview">Project Overview</a></li>
                         <li><a href="contact.html">HTTP Form Submission</a></li>
                     </ul>
                 </div>
@@ -572,10 +526,26 @@
 
             <div class="footer-bottom">
                 <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Course Project.</p>
-                <p>Demonstrating Semantic Tables, Rowspan/Colspan &amp; Web Data Protocols</p>
+                <p>Student Innovation &amp; Co-Founder Network</p>
             </div>
         </div>
     </footer>
+
+    <!-- ===== Universal Collaboration & Registration Modal ===== -->
+    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
+        <div class="fh-modal-container">
+            <div class="fh-modal-header">
+                <h3 id="fh-modal-title" class="fh-modal-title">Join Startup Team</h3>
+                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div id="fh-modal-body" class="fh-modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Client-Side Discovery & Modal JavaScript Engine -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>

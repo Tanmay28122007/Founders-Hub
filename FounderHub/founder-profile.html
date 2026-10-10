@@ -4,7 +4,7 @@
     <!-- Document Metadata & Viewport (Unit 2, Slides 4-5) -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="In-depth student founder profile of Aarav Kumar on FounderHub – featuring credentials, project media, and CSS precedence demonstration." />
+    <meta name="description" content="In-depth student founder profile of Aarav Kumar on FounderHub – featuring credentials, skills, and background." />
     <title>Aarav Kumar Profile – FounderHub</title>
     
     <!-- External CSS Stylesheet (Unit 3, Slides 16-28) -->
@@ -12,11 +12,6 @@
 
     <!-- Internal CSS Stylesheet Demonstrator (Unit 3, Slides 29-38) -->
     <style>
-        /* 
-           Internal CSS rules defined inside <style> tag in <head>.
-           According to Unit 3 Slide 36:
-           Precedence Order: Inline CSS > Internal CSS > External CSS
-        */
         .profile-banner-bg {
             background-image: url('images/founder-banner.svg');
             background-size: cover;
@@ -27,11 +22,6 @@
             margin-bottom: 24px;
             border: 2px solid var(--border);
             position: relative;
-        }
-
-        .precedence-internal {
-            color: #15803d; /* Forest Green applied via Internal CSS */
-            font-weight: 600;
         }
     </style>
 </head>
@@ -61,9 +51,7 @@
         <div class="container">
             <ul class="quick-jump-links">
                 <li><a href="#about-aarav">About Aarav</a></li>
-                <li><a href="#credentials">&#127891; Academic Credentials (Table)</a></li>
-                <li><a href="#multimedia-pitch">&#127916; Voice &amp; Video Pitch</a></li>
-                <li><a href="#css-precedence">CSS Precedence Demonstrator</a></li>
+                <li><a href="#credentials">&#127891; Academic Credentials</a></li>
             </ul>
         </div>
     </div>
@@ -114,9 +102,9 @@
                 <!-- ===== Main Profile Details ===== -->
                 <article class="profile-details">
 
-                    <!-- Section 1: About Bio -->
+                    <!-- 1, 2, 7: Founder Introduction & Vision -->
                     <section class="card" id="about-aarav" style="margin-bottom: 24px;">
-                        <h3 style="color:var(--primary); margin-bottom:12px;">Founder Biography &amp; Vision</h3>
+                        <h3 style="color:var(--primary); margin-bottom:12px;">Founder Introduction &amp; Long-Term Vision</h3>
                         <p>
                             Hello! I'm <strong>Aarav Kumar</strong>, an undergraduate software engineer passionate about 
                             democratizing competitive examination coaching across India. Growing up in a Tier-2 town, 
@@ -124,14 +112,120 @@
                             locking out bright rural students from quality guidance.
                         </p>
                         <p>
-                            At IIT Delhi, I conceived the <em>AI Peer Tutoring Engine</em> &mdash; an algorithm-backed platform 
-                            that connects college aspirants with verified peer tutors who recently cracked the exams. 
-                            Our mission is to cut test prep expenses by <mark>over 75%</mark> while enabling collegiate seniors 
-                            to earn respectable stipends while teaching.
+                            <strong>Vision &amp; Long-Term Goals:</strong> By 2028, we aim to bridge the educational disparity divide for over 1,000,000 collegiate aspirants across Tier-2 and Tier-3 Indian cities by building high-reliability, low-bandwidth AI learning companions and verified peer tutoring networks that cut coaching expenses by over 75%.
                         </p>
                         <blockquote>
                             &ldquo;True innovation in education does not replace teachers with machines; it connects students with the right human mentors faster.&rdquo;
                         </blockquote>
+                    </section>
+
+                    <!-- 4, 6: Current Startup Venture: Problem Statement & Proposed Solution -->
+                    <section class="card" id="current-startup" style="margin-bottom: 24px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+                            <h3 style="color:var(--primary); margin:0;">Current Startup Project: PeerPrep AI</h3>
+                            <span class="badge-stage badge-stage-mvp">&#9679; MVP Development</span>
+                        </div>
+                        <p style="font-size:0.92rem; color:var(--text-mid); margin-bottom:16px;">
+                            An algorithm-backed vernacular peer tutoring and doubt-clearing platform connecting college entrance examinees with top-percentile student mentors.
+                        </p>
+
+                        <div class="grid-2" style="gap:16px; margin-bottom:16px;">
+                            <div style="background:rgba(239, 68, 68, 0.1); border:1px solid rgba(239, 68, 68, 0.25); border-radius:var(--radius-sm); padding:16px;">
+                                <h4 style="color:#f87171; font-size:0.95rem; margin-bottom:6px;">&#9888; Problem We Are Solving</h4>
+                                <p style="font-size:0.86rem; color:#fca5a5; line-height:1.5;">
+                                    Over 82% of aspirants in non-metro engineering colleges struggle with foundational GATE and DSA concepts because private tuitions are prohibitively expensive and generic video playlists lack personalized doubt resolution.
+                                </p>
+                            </div>
+
+                            <div style="background:rgba(16, 185, 129, 0.1); border:1px solid rgba(16, 185, 129, 0.25); border-radius:var(--radius-sm); padding:16px;">
+                                <h4 style="color:#34d399; font-size:0.95rem; margin-bottom:6px;">&#10004; Our Proposed Solution</h4>
+                                <p style="font-size:0.86rem; color:#6ee7b7; line-height:1.5;">
+                                    A lightweight micro-tutoring engine with audio notes and synchronized whiteboard that matches struggling students with verified high-CGPA seniors on-demand at ₹49/session, cutting learning costs by 75%.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div style="background:#0b111e; border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px;">
+                            <p style="font-size:0.85rem; color:var(--text-mid); margin:0;">
+                                <strong>Active Milestones:</strong> Completed Alpha test at IIT Delhi with 240 peer tutoring sessions logged; currently integrating Whisper audio transcription and UPI micro-escrow.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- 8, 9, 10: Type of Co-Founder Seeking & Expected Contributions -->
+                    <section class="card" id="cofounder-seeking" style="margin-bottom: 24px; border:1px solid rgba(99, 102, 241, 0.35); background:linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 27, 75, 0.4) 100%);">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px;">
+                            <div>
+                                <span class="cohort-badge" style="background:#6366f1; color:#ffffff; margin-bottom:6px; display:inline-block;">Priority Opening</span>
+                                <h3 style="color:#c4b5fd; margin:0;">Type of Co-Founder Seeking</h3>
+                            </div>
+                            <span class="cohort-badge" style="background:rgba(99, 102, 241, 0.15); color:#a5b4fc; border:1px solid rgba(99, 102, 241, 0.3);">15&ndash;20 hrs / week</span>
+                        </div>
+
+                        <div style="margin: 12px 0;">
+                            <h4 style="font-size:1.15rem; color:#ffffff; margin-bottom:4px;">Growth, Operations &amp; Campus Partnerships Lead (Co-Founder)</h4>
+                            <p style="font-size:0.9rem; color:var(--text-mid);">
+                                Looking for an entrepreneurial, high-agency peer to take complete ownership of university expansion, community growth, and mentor acquisition while I lead engineering.
+                            </p>
+                        </div>
+
+                        <div class="grid-2" style="gap:16px; margin: 16px 0;">
+                            <div style="background:#0b111e; border:1px solid rgba(99, 102, 241, 0.25); border-radius:var(--radius-sm); padding:14px;">
+                                <h5 style="color:#a5b4fc; margin-bottom:6px; font-size:0.88rem;">&#128736; Required Skills &amp; Background</h5>
+                                <ul style="font-size:0.84rem; color:var(--text-mid); padding-left:18px; line-height:1.5;">
+                                    <li>Proven track record running student clubs, fest committees, or communities</li>
+                                    <li>Strong communication, negotiation, and campus partnership skills</li>
+                                    <li>Familiarity with EdTech regulatory standards and college onboarding</li>
+                                    <li>Comfortable with data-driven social media growth (LinkedIn, YouTube, X)</li>
+                                </ul>
+                            </div>
+
+                            <div style="background:#0b111e; border:1px solid rgba(99, 102, 241, 0.25); border-radius:var(--radius-sm); padding:14px;">
+                                <h5 style="color:#a5b4fc; margin-bottom:6px; font-size:0.88rem;">&#128188; Expected Contributions &amp; Equity</h5>
+                                <ul style="font-size:0.84rem; color:var(--text-mid); padding-left:18px; line-height:1.5;">
+                                    <li>Build campus ambassador network across 15 engineering colleges</li>
+                                    <li>Organize demo days and onboarding drives for verified student tutors</li>
+                                    <li>Prepare pitching decks for upcoming SIH and NIDHI seed grant applications</li>
+                                    <li>Equal founding equity split (20&ndash;30%) on formal incorporation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 10. Prominent Express Interest Button -->
+                        <div style="background:rgba(99, 102, 241, 0.12); border:1px solid rgba(99, 102, 241, 0.25); border-radius:var(--radius-sm); padding:16px; text-align:center; margin-top:12px;">
+                            <p style="font-size:0.92rem; color:#cbd5e1; margin-bottom:12px; font-weight:600;">
+                                Interested in teaming up with Aarav to disrupt collegiate education?
+                            </p>
+                            <button type="button" class="btn btn-primary btn-express-interest" data-founder-name="Aarav Kumar" data-founder-role="Growth, Operations &amp; Campus Partnerships Lead" style="padding:12px 28px; font-size:1rem;">
+                                &#129309; Express Interest in Collaborating &rarr;
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- 5. Previously Completed Projects -->
+                    <section class="card" id="past-projects" style="margin-bottom: 24px;">
+                        <h3 style="color:var(--primary-hover); margin-bottom:12px;">Previously Completed Projects &amp; Track Record</h3>
+                        <p style="font-size:0.9rem; color:var(--text-mid); margin-bottom:16px;">
+                            Demonstrating past execution capability and technical rigor:
+                        </p>
+
+                        <div class="grid-2" style="gap:16px;">
+                            <div style="background:#0b111e; border:1px solid var(--border); border-radius:var(--radius-sm); padding:16px;">
+                                <h4 style="font-size:0.98rem; margin-bottom:4px;">CampusBazaar P2P Exchange</h4>
+                                <span class="badge-stage badge-stage-launched" style="margin-bottom:8px;">Live Deployed</span>
+                                <p style="font-size:0.84rem; color:var(--text-mid); line-height:1.45;">
+                                    Hyperlocal peer-to-peer textbook and lab gadget swap platform for IIT Delhi students. Scaled to 1,200 active student users with 450+ successful exchanges.
+                                </p>
+                            </div>
+
+                            <div style="background:#0b111e; border:1px solid var(--border); border-radius:var(--radius-sm); padding:16px;">
+                                <h4 style="font-size:0.98rem; margin-bottom:4px;">FastAPI Query Cache Engine</h4>
+                                <span class="badge-stage badge-stage-testing" style="margin-bottom:8px;">Open Source</span>
+                                <p style="font-size:0.84rem; color:var(--text-mid); line-height:1.45;">
+                                    Lightweight Redis caching middleware for FastAPI microservices. Featured on GitHub trending Python packages with 380+ stars.
+                                </p>
+                            </div>
+                        </div>
                     </section>
 
                     <!-- Section 2: Academic & Hackathon Credentials Table (Unit 2, Slides 55-67) -->
@@ -155,7 +249,7 @@
                                 <tbody>
                                     <!-- Merged row example: 2024-2025 demonstrates rowspan="2" -->
                                     <tr>
-                                        <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
+                                        <th scope="row" rowspan="2" style="background:#0b111e; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                             <strong>2024 &ndash; 2025</strong>
                                         </th>
                                         <td>B.Tech Computer Science &amp; Engg.</td>
@@ -168,14 +262,14 @@
                                         <td><span class="badge-table badge-green">2<sup>nd</sup> Place National</span></td>
                                     </tr>
                                     <tr>
-                                        <th scope="row" style="background:#eff6ff; text-align:center;"><strong>2023</strong></th>
+                                        <th scope="row" style="background:#0b111e; color:var(--text-dark); text-align:center;"><strong>2023</strong></th>
                                         <td>Full-Stack Engineering Internship</td>
                                         <td>ZetaCloud Technologies (Bengaluru)</td>
                                         <td>REST API Performance Optimization</td>
                                     </tr>
                                     <!-- Merged column example: colspan="4" -->
                                     <tr>
-                                        <td colspan="4" style="background:#f8fafc; text-align:center; font-size:0.85rem; color:var(--text-mid);">
+                                        <td colspan="4" style="background:#0b111e; text-align:center; font-size:0.85rem; color:var(--text-mid);">
                                             <em>Certified in HTML5, CSS3, Data Structures &amp; Algorithms by NPTEL (Elite Gold Certification).</em>
                                         </td>
                                     </tr>
@@ -184,86 +278,7 @@
                         </div>
                     </section>
 
-                    <!-- Section 3: Native Multimedia Pitch (Unit 2, Slides 42-48) -->
-                    <section class="card" id="multimedia-pitch" style="margin-bottom: 24px;">
-                        <h3 style="color:var(--primary); margin-bottom:12px;">&#127916; Pitch Presentation &amp; Voice Note</h3>
-                        <p style="font-size:0.9rem;">
-                            Hear Aarav's 60-second elevator pitch recorded natively in HTML5 <code>&lt;audio&gt;</code>:
-                        </p>
 
-                        <audio controls style="width:100%; margin: 8px 0 16px;">
-                            <source src="images/sample-pitch.mp3" type="audio/mpeg" />
-                            Your browser does not support the audio element.
-                        </audio>
-
-                        <p style="font-size:0.9rem; margin-top:14px;">
-                            Watch the prototype architectural demonstration in native HTML5 <code>&lt;video&gt;</code> with custom poster:
-                        </p>
-
-                        <video controls poster="images/founder-banner.svg" style="width:100%; border-radius:8px;">
-                            <source src="images/sample-pitch.mp3" type="video/mp4" />
-                            Your browser does not support the video tag.
-                        </video>
-                    </section>
-
-                    <!-- Section 4: Live CSS Precedence Demonstrator (Unit 3, Slides 36-38, 48) -->
-                    <section class="card" id="css-precedence">
-                        <h3 style="color:var(--primary); margin-bottom:8px;">CSS Cascading Precedence Demonstration</h3>
-                        <p style="font-size:0.9rem;">
-                            As taught in <strong>Unit 3 Slides 36-38</strong>: When styles conflict, the browser evaluates 
-                            the CSS cascade according to strict precedence rules:
-                        </p>
-
-                        <div class="precedence-card">
-                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px;">1. External CSS Rule (from <code>css/style.css</code>):</p>
-                            <p class="precedence-external">
-                                &bull; This text is blue because it is styled via the external stylesheet <code>style.css</code>.
-                            </p>
-
-                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px; margin-top:14px;">2. Internal CSS Rule (from <code>&lt;style&gt;</code> in <code>&lt;head&gt;</code>):</p>
-                            <p class="precedence-internal">
-                                &bull; This text is green because the internal stylesheet overrides external definitions.
-                            </p>
-
-                            <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:4px; margin-top:14px;">3. Inline Style (from <code>style="..."</code> attribute):</p>
-                            <p style="color: #dc2626; font-weight: 700; font-size: 1.05rem;">
-                                &bull; This text is red because inline styles hold the HIGHEST precedence over internal and external rules!
-                            </p>
-                        </div>
-
-                        <div class="table-responsive" style="margin-top: 16px;">
-                            <table style="font-size:0.88rem;">
-                                <thead>
-                                    <tr>
-                                        <th scope="col">Cascade Priority</th>
-                                        <th scope="col">CSS Type</th>
-                                        <th scope="col">Where It Is Defined</th>
-                                        <th scope="col">Overriding Behavior</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr style="background:#fee2e2;">
-                                        <td><strong>1 (Highest)</strong></td>
-                                        <td><strong>Inline Style</strong></td>
-                                        <td>Inside the HTML tag: <code>&lt;p style="..."&gt;</code></td>
-                                        <td>Overrides all internal and external declarations</td>
-                                    </tr>
-                                    <tr style="background:#dcfce7;">
-                                        <td><strong>2 (Medium)</strong></td>
-                                        <td><strong>Internal Style</strong></td>
-                                        <td>Inside the <code>&lt;style&gt;</code> tag in <code>&lt;head&gt;</code></td>
-                                        <td>Overrides external stylesheet rules</td>
-                                    </tr>
-                                    <tr style="background:#dbeafe;">
-                                        <td><strong>3 (Base)</strong></td>
-                                        <td><strong>External CSS</strong></td>
-                                        <td>Separate <code>style.css</code> linked via <code>&lt;link&gt;</code></td>
-                                        <td>Applies site-wide baseline presentation</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </section>
 
                 </article>
 
@@ -280,7 +295,7 @@
                 <div class="footer-col">
                     <div class="footer-brand">Founder<span>Hub</span></div>
                     <p>
-                        Demonstrating HTML5 semantic layouts, native multimedia players, and CSS cascading precedence rules.
+                        Student innovation &amp; co-founder network connecting collegiate entrepreneurs.
                     </p>
                 </div>
                 <div class="footer-col">
@@ -293,12 +308,11 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Course Concepts</h4>
+                    <h4>Profile Links</h4>
                     <ul>
-                        <li><a href="#css-precedence">CSS Precedence (Slide 36)</a></li>
-                        <li><a href="#credentials">HTML Tables with Rowspan</a></li>
-                        <li><a href="#multimedia-pitch">Native HTML5 Multimedia</a></li>
-                        <li><a href="about.html#box-model">CSS Box Model</a></li>
+                        <li><a href="#about-aarav">Founder Bio &amp; Skills</a></li>
+                        <li><a href="#credentials">Academic Credentials</a></li>
+                        <li><a href="about.html">About Platform</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -317,6 +331,22 @@
             </div>
         </div>
     </footer>
+
+    <!-- ===== Universal Collaboration & Registration Modal ===== -->
+    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
+        <div class="fh-modal-container">
+            <div class="fh-modal-header">
+                <h3 id="fh-modal-title" class="fh-modal-title">Express Interest in Collaborating</h3>
+                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div id="fh-modal-body" class="fh-modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Client-Side Discovery & Modal JavaScript Engine -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>

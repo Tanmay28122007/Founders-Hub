@@ -82,7 +82,7 @@
                         <tbody>
                             <!-- Category 1: Hackathons (demonstrates rowspan="2") -->
                             <tr>
-                                <th scope="row" rowspan="2" style="background:#f3e8ff; vertical-align:middle; text-align:center;">
+                                <th scope="row" rowspan="2" style="background:#0b111e; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                     <strong>National Hackathons</strong>
                                 </th>
                                 <td>
@@ -107,7 +107,7 @@
 
                             <!-- Category 2: Institutional Grants (demonstrates rowspan="2") -->
                             <tr>
-                                <th scope="row" rowspan="2" style="background:#fffbeb; vertical-align:middle; text-align:center;">
+                                <th scope="row" rowspan="2" style="background:#0b111e; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                     <strong>Equity-Free Grants</strong>
                                 </th>
                                 <td>
@@ -132,7 +132,7 @@
 
                             <!-- Category 3: Campus Incubators (demonstrates rowspan="2") -->
                             <tr>
-                                <th scope="row" rowspan="2" style="background:#eff6ff; vertical-align:middle; text-align:center;">
+                                <th scope="row" rowspan="2" style="background:#0b111e; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                     <strong>Incubation Cohorts</strong>
                                 </th>
                                 <td>
@@ -157,7 +157,7 @@
 
                             <!-- Multi-column merged row: colspan="6" -->
                             <tr>
-                                <td colspan="6" style="background:#f8fafc; text-align:center; font-weight:600; color:var(--primary);">
+                                <td colspan="6" style="background:#0b111e; text-align:center; font-weight:600; color:var(--primary-hover);">
                                     Direct applicant assistance available via the FounderHub Advisory Desk.
                                 </td>
                             </tr>
@@ -175,57 +175,264 @@
             </div>
         </section>
 
-        <!-- ===== Opportunities Categories Breakdown (Unit 2 Semantic <article>) ===== -->
-        <section class="section section-alt" id="hackathons">
+        <!-- ===== Interactive Opportunities Discovery Engine ===== -->
+        <section class="section section-alt" id="opportunities-explorer">
             <div class="container">
-                <h2 class="section-title">Featured Opportunities Deep-Dive</h2>
+                <h2 class="section-title">Discover Opportunities &amp; Competitions</h2>
                 <p class="section-subtitle">
-                    Detailed profiles of top nationwide initiatives with external official registration links.
+                    Explore active hackathons, upcoming startup pitch challenges, equity-free incubation grants, and past benchmark competitions.
                 </p>
 
-                <div class="grid-2">
+                <!-- Status Tab Switcher (Ongoing, Upcoming, Past) -->
+                <div class="opp-tabs-nav" role="tablist" aria-label="Opportunity Status Tabs">
+                    <button type="button" class="opp-tab-btn active" data-tab="ongoing" role="tab" aria-selected="true">&#9679; Ongoing (Active)</button>
+                    <button type="button" class="opp-tab-btn" data-tab="upcoming" role="tab" aria-selected="false">&#128197; Upcoming (Scheduled)</button>
+                    <button type="button" class="opp-tab-btn" data-tab="past" role="tab" aria-selected="false">&#128218; Past Opportunities (Reference)</button>
+                </div>
 
-                    <!-- Hackathon Card 1 -->
-                    <article class="opportunity-card" style="border-left-color: #7c3aed;">
-                        <span class="opp-category hackathon">National Hackathon</span>
-                        <h3>Smart India Hackathon (SIH) 2026</h3>
-                        <p>
-                            Initiated by the Ministry of Education, SIH is the world's biggest open-innovation model 
-                            where undergraduate engineering teams tackle pressing civic challenges submitted by 50+ central ministries.
-                        </p>
-                        <div class="opp-meta">
-                            <span><strong>Date:</strong> Nov 2026</span>
-                            <span>&#127891; <strong>Eligibility:</strong> UG/PG B.Tech Teams of 6</span>
-                            <span>&#127942; <strong>Prize:</strong> &#8377;1 Lakh per Statement</span>
+                <!-- Category Filter Toolbar -->
+                <div class="filter-toolbar" style="margin-bottom: 24px;">
+                    <div class="filter-group-left">
+                        <select id="opp-category-select" class="filter-select" aria-label="Filter by Category">
+                            <option value="">All Opportunity Categories</option>
+                            <option value="hackathon">Hackathons</option>
+                            <option value="startup competition">Startup Competitions</option>
+                            <option value="pitching">Pitching Events</option>
+                            <option value="incubation">Incubation Programs</option>
+                            <option value="grant">Innovation Challenges &amp; Grants</option>
+                        </select>
+                    </div>
+                    <div class="filter-meta">
+                        <span id="opp-results-count" class="results-count">Showing 3 Ongoing Opportunities</span>
+                    </div>
+                </div>
+
+                <div class="grid-3" id="opp-cards-grid">
+
+                    <!-- ================= ONGOING 1 ================= -->
+                    <article class="opportunity-card" data-status="ongoing" data-category="hackathon">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Hackathon</span>
+                            <span class="badge-stage badge-status-ongoing">&#9679; Open Now</span>
                         </div>
-                        <div style="margin-top: 16px;">
-                            <a href="https://www.sih.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Visit Official SIH Portal (External Link)">
-                                Official Portal &#8599;
-                            </a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Find Teammates</a>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">Smart India Hackathon (SIH) 2026</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Ministry of Education &amp; AICTE, Government of India
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            World's largest student open-innovation model where university teams tackle civic &amp; industrial problem statements across hardware and software tracks.
+                        </p>
+
+                        <div class="opp-prize-banner">
+                            <span>&#127942; Prize Pool:</span>
+                            <span>&#8377;1,00,000 / Problem Statement</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-mid); margin-bottom:14px; line-height:1.5;">
+                            <p>&#127760; <strong>Format:</strong> Hybrid (Online Regional + Offline Finals)</p>
+                            <p>&#128197; <strong>Registration Deadline:</strong> Nov 15, 2026</p>
+                            <p>&#128101; <strong>Eligibility:</strong> Regular UG/PG student teams of 6 (min. 1 female)</p>
+                            <p>&#127873; <strong>Perks:</strong> Direct AICTE Idea Lab incubation, national certificates, and angel investor networking.</p>
+                        </div>
+
+                        <div style="margin-top:auto; display:flex; gap:8px;">
+                            <a href="https://www.sih.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="flex:1;">Register Now &#8599;</a>
+                            <a href="founders.html" class="btn btn-secondary btn-sm">Find Teammates</a>
                         </div>
                     </article>
 
-                    <!-- Hackathon Card 2 -->
-                    <article class="opportunity-card" style="border-left-color: #059669;" id="incubators">
-                        <span class="opp-category incubator">&#127979; University Incubator</span>
-                        <h3>SINE IIT Bombay Winter Cohort 2027</h3>
-                        <p>
-                            Society for Innovation and Entrepreneurship (SINE) provides structured pre-seed incubation, 
-                            intellectual property filing support, physical fabrication labs, and direct access to venture funds.
-                        </p>
-                        <div class="opp-meta">
-                            <span><strong>Date:</strong> Jan 2027</span>
-                            <span>&#127891; <strong>Eligibility:</strong> Student Founders with Prototype</span>
-                            <span><strong>Offering:</strong> Desk Space + Seed Funds</span>
+                    <!-- ================= ONGOING 2 ================= -->
+                    <article class="opportunity-card" data-status="ongoing" data-category="grant">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Innovation Grant</span>
+                            <span class="badge-stage badge-status-ongoing">&#9679; Accepting</span>
                         </div>
-                        <div style="margin-top: 16px;">
-                            <a href="https://sineiitb.org" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" title="Visit Official SINE Portal (External Link)">
-                                Official Portal &#8599;
-                            </a>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">NIDHI-PRAYAS Student Seed Grant</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Department of Science &amp; Technology (DST, GoI)
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            Equity-free prototyping funding designed to help collegiate innovators translate innovative hardware concepts into tangible market-ready prototypes.
+                        </p>
+
+                        <div class="opp-prize-banner">
+                            <span>&#128181; Seed Support:</span>
+                            <span>Up to &#8377;10,00,000 Equity-Free</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-mid); margin-bottom:14px; line-height:1.5;">
+                            <p>&#127760; <strong>Format:</strong> Regional FabLab Center Incubators</p>
+                            <p>&#128197; <strong>Registration Deadline:</strong> Rolling Quarterly Cycle</p>
+                            <p>&#128101; <strong>Eligibility:</strong> Indian collegiate teams with proof-of-concept</p>
+                            <p>&#127873; <strong>Perks:</strong> FabLab access, CAD/CAM prototyping machines, legal IP guidance.</p>
+                        </div>
+
+                        <div style="margin-top:auto; display:flex; gap:8px;">
+                            <a href="https://www.nidhi-prayas.org" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="flex:1;">Apply on Portal &#8599;</a>
                             <a href="contact.html" class="btn btn-secondary btn-sm">Get Vetted</a>
                         </div>
                     </article>
+
+                    <!-- ================= ONGOING 3 ================= -->
+                    <article class="opportunity-card" data-status="ongoing" data-category="incubation">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Incubation Program</span>
+                            <span class="badge-stage badge-status-ongoing">&#9679; Open Now</span>
+                        </div>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">SINE IIT Bombay Winter Cohort</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Society for Innovation and Entrepreneurship (SINE)
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            6-month pre-seed incubation cohort offering dedicated desk space, university mentorship, prototype lab tools, and investor demo day presentations.
+                        </p>
+
+                        <div class="opp-prize-banner">
+                            <span>&#127979; Incubation Perks:</span>
+                            <span>Co-working + &#8377;5L Seed Capital</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-mid); margin-bottom:14px; line-height:1.5;">
+                            <p>&#127760; <strong>Format:</strong> In-Person (Powai Campus, Mumbai)</p>
+                            <p>&#128197; <strong>Registration Deadline:</strong> Dec 15, 2026</p>
+                            <p>&#128101; <strong>Eligibility:</strong> Student founders with functional MVP</p>
+                            <p>&#127873; <strong>Perks:</strong> Institutional Angel network, AWS cloud credits, company registration assistance.</p>
+                        </div>
+
+                        <div style="margin-top:auto; display:flex; gap:8px;">
+                            <a href="https://sineiitb.org" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="flex:1;">Register Now &#8599;</a>
+                            <a href="founders.html" class="btn btn-secondary btn-sm">Browse Founders</a>
+                        </div>
+                    </article>
+
+                    <!-- ================= UPCOMING 1 ================= -->
+                    <article class="opportunity-card" data-status="upcoming" data-category="hackathon" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Hackathon</span>
+                            <span class="badge-stage badge-status-upcoming">&#128197; Upcoming</span>
+                        </div>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">HackIITD Flagship Sprint 2026</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Entrepreneurship Cell, IIT Delhi
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            36-hour non-stop build marathon challenging collegiate teams across AI Agents, Web3 protocols, and vernacular EdTech solutions.
+                        </p>
+
+                        <div class="opp-prize-banner">
+                            <span>&#127942; Prize Pool:</span>
+                            <span>&#8377;3,50,000 Cash + Grants</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-mid); margin-bottom:14px; line-height:1.5;">
+                            <p>&#127760; <strong>Format:</strong> Offline (IIT Delhi Hauz Khas Campus)</p>
+                            <p>&#128197; <strong>Opens:</strong> Dec 01, 2026 | <strong>Event:</strong> Jan 10&ndash;12, 2027</p>
+                            <p>&#128101; <strong>Eligibility:</strong> Students from recognized Indian universities</p>
+                            <p>&#127873; <strong>Perks:</strong> Food &amp; stay provided, direct interviews with VC talent scouts.</p>
+                        </div>
+
+                        <div style="margin-top:auto; display:flex; gap:8px;">
+                            <a href="https://edc-iitd.org" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex:1;">View Event Details &#8599;</a>
+                        </div>
+                    </article>
+
+                    <!-- ================= UPCOMING 2 ================= -->
+                    <article class="opportunity-card" data-status="upcoming" data-category="startup competition" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Startup Competition</span>
+                            <span class="badge-stage badge-status-upcoming">&#128197; Upcoming</span>
+                        </div>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">BITS Conquest Student Accelerator</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Center for Entrepreneurial Leadership (CEL), BITS Pilani
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            Pan-India student startup launchpad connecting 10 selected student startups with high-profile VCs, structured 6-week mentorship, and demo day.
+                        </p>
+
+                        <div class="opp-prize-banner">
+                            <span>&#128181; Grand Prize:</span>
+                            <span>&#8377;20 Lakhs Equity-Free</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-mid); margin-bottom:14px; line-height:1.5;">
+                            <p>&#127760; <strong>Format:</strong> Hybrid (Online Mentorship + Bengaluru Finale)</p>
+                            <p>&#128197; <strong>Applications Open:</strong> Jan 15, 2027</p>
+                            <p>&#128101; <strong>Eligibility:</strong> Collegiate startups with alpha or beta prototype</p>
+                            <p>&#127873; <strong>Perks:</strong> 1:1 sessions with unicorn founders, media coverage.</p>
+                        </div>
+
+                        <div style="margin-top:auto; display:flex; gap:8px;">
+                            <a href="https://conquest.org.in" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="flex:1;">Register Interest &#8599;</a>
+                        </div>
+                    </article>
+
+                    <!-- ================= PAST 1 ================= -->
+                    <article class="opportunity-card" data-status="past" data-category="hackathon" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Hackathon</span>
+                            <span class="badge-stage badge-status-past">&#10004; Completed</span>
+                        </div>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">Smart India Hackathon 2025</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Ministry of Education &amp; AICTE
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            Historic nationwide hackathon edition where Aarav Kumar's team secured 2nd place for their vernacular AI tutoring solution.
+                        </p>
+
+                        <div class="opp-prize-banner" style="background:#111827; border-color:var(--border); color:#94a3b8;">
+                            <span>&#128218; Benchmark Result:</span>
+                            <span>₹1 Lakh Awarded to 180 Teams</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-light); margin-bottom:14px; line-height:1.5;">
+                            <p>&#128197; <strong>Dates:</strong> November 2025 (Concluded)</p>
+                            <p>&#127942; <strong>Winning Focus:</strong> AI vernacular search, offline-first IoT sensors.</p>
+                            <p>&#128161; <strong>Reference Value:</strong> Explore past winners' problem descriptions for inspiration.</p>
+                        </div>
+
+                        <div style="margin-top:auto;">
+                            <a href="founder-profile.html#credentials" class="btn btn-secondary btn-sm" style="width:100%;">View Aarav's Winning Profile &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- ================= PAST 2 ================= -->
+                    <article class="opportunity-card" data-status="past" data-category="grant" style="display:none;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
+                            <span class="badge-opp-category">Innovation Challenge</span>
+                            <span class="badge-stage badge-status-past">&#10004; Completed</span>
+                        </div>
+                        <h3 style="font-size:1.18rem; margin-bottom:4px;">National Clean Campus Challenge 2025</h3>
+                        <p style="font-size:0.84rem; color:var(--text-light); margin-bottom:10px;">
+                            <strong>Organizer:</strong> Ministry of Jal Shakti &amp; UGC
+                        </p>
+                        <p style="font-size:0.86rem; color:var(--text-mid); line-height:1.5;">
+                            Annual sustainability grant rewarding collegiate innovations that curtail greywater discharge and hostel electricity consumption.
+                        </p>
+
+                        <div class="opp-prize-banner" style="background:#111827; border-color:var(--border); color:#94a3b8;">
+                            <span>&#128218; Seed Grant Disbursed:</span>
+                            <span>₹5 Lakhs / Winning Team</span>
+                        </div>
+
+                        <div style="font-size:0.82rem; color:var(--text-light); margin-bottom:14px; line-height:1.5;">
+                            <p>&#128197; <strong>Dates:</strong> September 2025 (Concluded)</p>
+                            <p>&#128161; <strong>Benchmark Model:</strong> Inspired Vikram Malhotra's EcoDorm IoT sub-metering project.</p>
+                        </div>
+
+                        <div style="margin-top:auto;">
+                            <a href="startup-ideas.html#cleantech" class="btn btn-secondary btn-sm" style="width:100%;">View Resulting Startup Concept &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Empty State Fallback -->
+                    <div id="opp-empty-state" class="empty-state">
+                        <div class="empty-state-icon">&#127942;</div>
+                        <h3 class="empty-state-title">No Opportunities Found</h3>
+                        <p class="empty-state-desc">There are currently no events matching this category filter. Try selecting "All Categories" or checking another status tab.</p>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('opp-category-select').value=''; document.getElementById('opp-category-select').dispatchEvent(new Event('change'));">Show All Categories</button>
+                    </div>
 
                 </div>
             </div>
@@ -370,6 +577,22 @@
             </div>
         </div>
     </footer>
+
+    <!-- ===== Universal Collaboration & Registration Modal ===== -->
+    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
+        <div class="fh-modal-container">
+            <div class="fh-modal-header">
+                <h3 id="fh-modal-title" class="fh-modal-title">Opportunity Registration</h3>
+                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div id="fh-modal-body" class="fh-modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Client-Side Discovery & Modal JavaScript Engine -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>

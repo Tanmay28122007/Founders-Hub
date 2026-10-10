@@ -83,17 +83,48 @@
             <div class="container">
                 <h2 class="section-title">Active Student Founders (Cohort 2026)</h2>
                 <p class="section-subtitle">
-                    Each card showcases verified academic profiles, core technical proficiencies, and direct links to full bios.
+                    Discover entrepreneurs by location, industry domain, and required co-founder skills. Connect and build startups together.
                 </p>
+
+                <!-- Architecture Filter & Search Toolbar -->
+                <div class="filter-toolbar" role="search" aria-label="Founder Search and Filter">
+                    <div class="filter-group-left">
+                        <div class="search-input-wrap">
+                            <span class="search-icon">&#128269;</span>
+                            <input type="text" id="founder-search-input" placeholder="Search by name, skills, location, or vision..." aria-label="Search founders" />
+                        </div>
+                        <select id="founder-domain-select" class="filter-select" aria-label="Filter by Domain">
+                            <option value="">All Domains</option>
+                            <option value="EdTech">EdTech &amp; AI</option>
+                            <option value="Health">Mental Wellness &amp; Health</option>
+                            <option value="AgriTech">AgriTech &amp; IoT</option>
+                            <option value="FinTech">FinTech</option>
+                            <option value="CleanTech">CleanTech</option>
+                            <option value="Creator">Creator Economy</option>
+                        </select>
+                        <select id="founder-location-select" class="filter-select" aria-label="Filter by Location">
+                            <option value="">All Locations</option>
+                            <option value="Delhi">Delhi (IIT Delhi)</option>
+                            <option value="Trichy">Trichy (NIT Trichy)</option>
+                            <option value="Pilani">Pilani (BITS Pilani)</option>
+                            <option value="Mumbai">Mumbai (NMIMS / IITB)</option>
+                            <option value="Vellore">Vellore (VIT Vellore)</option>
+                        </select>
+                    </div>
+                    <div class="filter-meta">
+                        <span id="founder-results-count" class="results-count">Showing 6 of 6 Founders</span>
+                        <button type="button" id="founder-clear-filters" class="btn-clear-filters">Reset</button>
+                    </div>
+                </div>
 
                 <div class="grid-3">
 
                     <!-- Founder 1: Aarav Kumar -->
-                    <article class="founder-card" id="founder-aarav">
+                    <article class="founder-card" id="founder-aarav" data-domain="EdTech" data-location="Delhi">
                         <img src="images/avatar-aarav.svg" alt="Aarav Kumar avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Aarav Kumar</h3>
                         <span class="role-tag">Full-Stack &amp; AI Developer</span>
-                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>IIT Delhi</strong></p>
+                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>IIT Delhi</strong>, New Delhi</p>
                         
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -103,27 +134,49 @@
                             <span class="tag">FastAPI</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            AI Peer Tutoring Engine for Tier-2 engineering students.
+                            <strong>FinSight AI / PeerPrep:</strong> AI Peer Tutoring &amp; vernacular exam engine.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>CampusBazaar:</em> Student P2P book exchange (1,200 active users).
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">15 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Growth &amp; Campus Partnerships Lead</div>
+                            <p class="founder-seeking-desc">
+                                Seeking a proactive business partner to lead campus onboarding, mentor relations, and student community expansion.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">Growth Marketing</span>
+                                <span class="seeking-skill-tag">Campus Outreach</span>
+                                <span class="seeking-skill-tag">Product Ops</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Code should solve real human pain points, not just pass test cases.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Aarav Kumar" data-founder-role="Growth &amp; Campus Partnerships Lead">Collaborate</button>
                         </div>
                     </article>
 
                     <!-- Founder 2: Priya Sharma -->
-                    <article class="founder-card" id="founder-priya">
+                    <article class="founder-card" id="founder-priya" data-domain="Health" data-location="Trichy">
                         <img src="images/avatar-priya.svg" alt="Priya Sharma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Priya Sharma</h3>
                         <span class="role-tag">UI/UX Designer &amp; Product Lead</span>
-                        <p>2<sup>nd</sup> Year B.Tech &bull; IT &bull; <strong>NIT Trichy</strong></p>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; IT &bull; <strong>NIT Trichy</strong>, Tamil Nadu</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -133,27 +186,49 @@
                             <span class="tag">Accessibility</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            Campus Mental Wellness App with anonymous counseling portals.
+                            <strong>MindEase Campus:</strong> Anonymous peer counseling &amp; wellness portal.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>HostelSync UI:</em> Redesigned hostel complaint dashboard for 4,000 residents.
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">20 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Full-Stack Web Architect (Backend)</div>
+                            <p class="founder-seeking-desc">
+                                Seeking an engineering lead to architect secure, encrypted chat APIs and HIPAA-compliant data pipelines.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">Node.js</span>
+                                <span class="seeking-skill-tag">WebSockets</span>
+                                <span class="seeking-skill-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Design is not just what it looks like &mdash; design is how it works.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Priya Sharma" data-founder-role="Full-Stack Web Architect">Collaborate</button>
                         </div>
                     </article>
 
                     <!-- Founder 3: Rohit Verma -->
-                    <article class="founder-card" id="founder-rohit">
+                    <article class="founder-card" id="founder-rohit" data-domain="AgriTech" data-location="Pilani">
                         <img src="images/avatar-rohit.svg" alt="Rohit Verma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Rohit Verma</h3>
                         <span class="role-tag">IoT &amp; Hardware Engineer</span>
-                        <p>4<sup>th</sup> Year B.Tech &bull; ECE &bull; <strong>BITS Pilani</strong></p>
+                        <p>4<sup>th</sup> Year B.Tech &bull; ECE &bull; <strong>BITS Pilani</strong>, Rajasthan</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -163,27 +238,49 @@
                             <span class="tag">Python</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            Smart Crop Advisory via WhatsApp &amp; low-cost soil moisture telemetry.
+                            <strong>AgriSense Telemetry:</strong> Sub-₹500 soil moisture &amp; crop disease monitor.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>SmartHydroponics:</em> Automated nutrient dispenser deployed in campus greenhouse.
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">15 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Frontend / Mobile App Lead</div>
+                            <p class="founder-seeking-desc">
+                                Looking for a co-founder to build offline-first farmer dashboard in Flutter/React with Hindi &amp; regional voice output.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">Flutter</span>
+                                <span class="seeking-skill-tag">React</span>
+                                <span class="seeking-skill-tag">Voice APIs</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Bringing IoT telemetry to rural smallholders at sub-&#8377;500 pricing.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Rohit Verma" data-founder-role="Frontend / Mobile App Lead">Collaborate</button>
                         </div>
                     </article>
 
                     <!-- Founder 4: Sneha Patel -->
-                    <article class="founder-card" id="founder-sneha">
+                    <article class="founder-card" id="founder-sneha" data-domain="FinTech" data-location="Mumbai">
                         <img src="images/avatar-sneha.svg" alt="Sneha Patel avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Sneha Patel</h3>
                         <span class="role-tag">FinTech &amp; Data Analyst</span>
-                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>NMIMS Mumbai</strong></p>
+                        <p>3<sup>rd</sup> Year B.Tech &bull; CSE &bull; <strong>NMIMS Mumbai</strong>, Maharashtra</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -193,27 +290,49 @@
                             <span class="tag">UPI APIs</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            Gamified student expense tracker and automatic roommate split-pay.
+                            <strong>PocketSplit:</strong> Gamified student expense tracker and automated roommate settlement.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>CampusCanteen Pay:</em> QR-based digital token system testing in NMIMS hostel mess.
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">18 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Banking Security &amp; Compliance Lead</div>
+                            <p class="founder-seeking-desc">
+                                Seeking a co-founder with interest in fintech regulation, NPCI protocols, and payment gateway integration.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">UPI SDKs</span>
+                                <span class="seeking-skill-tag">Fintech Law</span>
+                                <span class="seeking-skill-tag">Cybersecurity</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Financial literacy in college prevents debt traps in your thirties.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Sneha Patel" data-founder-role="Banking Security &amp; Compliance Lead">Collaborate</button>
                         </div>
                     </article>
 
                     <!-- Founder 5: Vikram Malhotra -->
-                    <article class="founder-card" id="founder-vikram">
+                    <article class="founder-card" id="founder-vikram" data-domain="CleanTech" data-location="Mumbai">
                         <img src="images/avatar-vikram.svg" alt="Vikram Malhotra avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Vikram Malhotra</h3>
                         <span class="role-tag">CleanTech &amp; Embedded Systems</span>
-                        <p>4<sup>th</sup> Year B.Tech &bull; Mech &bull; <strong>IIT Bombay</strong></p>
+                        <p>4<sup>th</sup> Year B.Tech &bull; Mech &bull; <strong>IIT Bombay</strong>, Mumbai</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -223,27 +342,49 @@
                             <span class="tag">CleanTech</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            Campus dormitory energy conservation dashboard reducing CO<sub>2</sub>.
+                            <strong>EcoDorm:</strong> Campus dormitory energy conservation dashboard reducing electricity consumption by 22%.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>SolarTracker:</em> Dual-axis solar tracking panel model tested at IITB energy park.
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">20 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Full-Stack Cloud &amp; Analytics Lead</div>
+                            <p class="founder-seeking-desc">
+                                Seeking a software co-founder to build AWS IoT streaming data architecture, telemetry analytics, and alerts.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">AWS IoT</span>
+                                <span class="seeking-skill-tag">Time-Series DB</span>
+                                <span class="seeking-skill-tag">Next.js</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Sustainability isn't sacrifice &mdash; it's smarter resource allocation.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Vikram Malhotra" data-founder-role="Full-Stack Cloud &amp; Analytics Lead">Collaborate</button>
                         </div>
                     </article>
 
                     <!-- Founder 6: Ananya Iyer -->
-                    <article class="founder-card" id="founder-ananya">
+                    <article class="founder-card" id="founder-ananya" data-domain="Creator" data-location="Vellore">
                         <img src="images/avatar-ananya.svg" alt="Ananya Iyer avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
                         <h3>Ananya Iyer</h3>
                         <span class="role-tag">Growth Marketer &amp; Community Lead</span>
-                        <p>2<sup>nd</sup> Year B.Tech &bull; CSBS &bull; <strong>VIT Vellore</strong></p>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; CSBS &bull; <strong>VIT Vellore</strong>, Tamil Nadu</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -253,20 +394,50 @@
                             <span class="tag">Analytics</span>
                         </div>
 
-                        <p class="idea-label" style="align-self:flex-start;">Startup Focus</p>
+                        <p class="idea-label" style="align-self:flex-start;">Current Startup Venture</p>
                         <p style="font-size:0.88rem; text-align:left; width:100%;">
-                            Student Creator Network connecting college podcasters with brand sponsors.
+                            <strong>PodCastle:</strong> Student Creator Network connecting collegiate podcasters with tech brands.
                         </p>
 
-                        <blockquote style="margin: 10px 0; font-size: 0.82rem; text-align:left; width:100%;">
+                        <p class="idea-label" style="align-self:flex-start;">Previously Completed</p>
+                        <p style="font-size:0.82rem; color:var(--text-light); text-align:left; width:100%;">
+                            &bull; <em>Riviera Media Portal:</em> Managed 50k+ visitor festival site and sponsor media campaigns.
+                        </p>
+
+                        <!-- Co-Founder Wanted Callout Box -->
+                        <div class="founder-seeking-box">
+                            <div class="founder-seeking-header">
+                                <span class="founder-seeking-title">&#128101; Looking For Co-Founder</span>
+                                <span class="cohort-badge" style="background:#ddd6fe; color:#5b21b6;">15 hrs/wk</span>
+                            </div>
+                            <div class="founder-seeking-role">Technical Co-Founder (Audio / AI)</div>
+                            <p class="founder-seeking-desc">
+                                Seeking an audio DSP or ML engineer to automate podcast audio cleanup, transcription, and viral clip generation.
+                            </p>
+                            <div class="seeking-skills-wrap">
+                                <span class="seeking-skill-tag">Whisper AI</span>
+                                <span class="seeking-skill-tag">Python Audio</span>
+                                <span class="seeking-skill-tag">Web Audio API</span>
+                            </div>
+                        </div>
+
+                        <blockquote style="margin: 6px 0 12px; font-size: 0.82rem; text-align:left; width:100%;">
                             &ldquo;Great engineering without distribution is just a private repository.&rdquo;
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">View Profile &rarr;</a>
-                            <a href="contact.html" class="btn btn-secondary btn-sm">Connect</a>
+                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Ananya Iyer" data-founder-role="Technical Co-Founder (Audio / AI)">Collaborate</button>
                         </div>
                     </article>
+
+                    <!-- Empty State Fallback -->
+                    <div id="founder-empty-state" class="empty-state">
+                        <div class="empty-state-icon">&#128269;</div>
+                        <h3 class="empty-state-title">No Founders Found</h3>
+                        <p class="empty-state-desc">We couldn't find any founders matching your current search criteria. Try clearing some filters or searching for broader terms.</p>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('founder-clear-filters').click()">Clear All Filters</button>
+                    </div>
 
                 </div>
             </div>
@@ -426,7 +597,7 @@
                         <li><a href="#cohort-roadmap">Ordered Lists (type="1", "A")</a></li>
                         <li><a href="#skill-taxonomy">Nested Lists</a></li>
                         <li><a href="#founder-glossary">Definition Lists (&lt;dl&gt;)</a></li>
-                        <li><a href="founder-profile.html#css-precedence">CSS Precedence Demo</a></li>
+                        <li><a href="founder-profile.html#credentials">Founder Credentials</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -445,6 +616,22 @@
             </div>
         </div>
     </footer>
+
+    <!-- ===== Universal Collaboration & Registration Modal ===== -->
+    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
+        <div class="fh-modal-container">
+            <div class="fh-modal-header">
+                <h3 id="fh-modal-title" class="fh-modal-title">Connect with Founder</h3>
+                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div id="fh-modal-body" class="fh-modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Client-Side Discovery & Modal JavaScript Engine -->
+    <script src="js/main.js"></script>
 
 </body>
 </html>
