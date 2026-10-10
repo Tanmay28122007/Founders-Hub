@@ -235,25 +235,25 @@ function initModalSystem() {
 
             modalTitle.textContent = `Express Interest: Collaborate with ${founderName}`;
             modalBody.innerHTML = `
-                <p style="font-size:0.95rem; color:#cbd5e1; margin-bottom:18px; line-height:1.6;">
-                    Send an introduction to <strong style="color:#ffffff;">${founderName}</strong> regarding their <em style="color:#818cf8;">${roleSeeking}</em> opening.
+                <p style="font-size:0.95rem; color:var(--text-mid); margin-bottom:18px; line-height:1.6;">
+                    Send an introduction to <strong style="color:var(--text-dark);">${founderName}</strong> regarding their <em style="color:var(--accent); font-weight:600;">${roleSeeking}</em> opening.
                 </p>
                 <form id="interest-form" onsubmit="handleFormSubmission(event, 'Collaboration proposal sent to ${founderName}!')">
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Your Full Name <span style="color:#f43f5e;">*</span></label>
-                        <input type="text" required placeholder="e.g. Tanmay Anand" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Your Full Name <span style="color:var(--danger);">*</span></label>
+                        <input type="text" required placeholder="e.g. Tanmay Anand" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">University / Institution Email <span style="color:#f43f5e;">*</span></label>
-                        <input type="email" required placeholder="e.g. student@institution.edu" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">University / Institution Email <span style="color:var(--danger);">*</span></label>
+                        <input type="email" required placeholder="e.g. student@institution.edu" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Your Primary Skills &amp; Role Fit <span style="color:#f43f5e;">*</span></label>
-                        <input type="text" required placeholder="e.g. Growth Marketing, Flutter Development, UI/UX" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Your Primary Skills &amp; Role Fit <span style="color:var(--danger);">*</span></label>
+                        <input type="text" required placeholder="e.g. Growth Marketing, Flutter Development, UI/UX" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:18px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Why do you want to collaborate? (Elevator Pitch) <span style="color:#f43f5e;">*</span></label>
-                        <textarea required rows="3" placeholder="Briefly explain what value you bring and your weekly availability..." class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem; resize:vertical;"></textarea>
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Why do you want to collaborate? (Elevator Pitch) <span style="color:var(--danger);">*</span></label>
+                        <textarea required rows="3" placeholder="Briefly explain what value you bring and your weekly availability..." class="form-control" style="resize:vertical;"></textarea>
                     </div>
                     <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:20px;">
                         <button type="button" class="btn btn-secondary" onclick="document.getElementById('fh-universal-modal').classList.remove('active')">Cancel</button>
@@ -276,29 +276,29 @@ function initModalSystem() {
 
             modalTitle.textContent = `Apply to Join: ${startupName}`;
             modalBody.innerHTML = `
-                <p style="font-size:0.95rem; color:#cbd5e1; margin-bottom:18px; line-height:1.6;">
-                    Express your interest in joining <strong style="color:#ffffff;">${startupName}</strong>. Open roles: <span style="background:rgba(99, 102, 241, 0.2); color:#c7d2fe; border:1px solid rgba(99, 102, 241, 0.5); padding:3px 10px; border-radius:6px; font-weight:600; font-size:0.85rem; display:inline-flex; align-items:center; margin-left:4px;">${openRoles}</span>
+                <p style="font-size:0.95rem; color:var(--text-mid); margin-bottom:18px; line-height:1.6;">
+                    Express your interest in joining <strong style="color:var(--text-dark);">${startupName}</strong>. Open roles: <span style="background:var(--accent-light); color:var(--accent); border:1px solid rgba(188, 84, 56, 0.3); padding:3px 10px; border-radius:var(--radius-full); font-weight:600; font-size:0.85rem; display:inline-flex; align-items:center; margin-left:4px;">${openRoles}</span>
                 </p>
                 <form id="join-form" onsubmit="handleFormSubmission(event, 'Application successfully submitted to ${startupName}!')">
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Your Full Name <span style="color:#f43f5e;">*</span></label>
-                        <input type="text" required placeholder="e.g. Priyanshu Roy" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Your Full Name <span style="color:var(--danger);">*</span></label>
+                        <input type="text" required placeholder="e.g. Priyanshu Roy" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Academic Email / Phone <span style="color:#f43f5e;">*</span></label>
-                        <input type="text" required placeholder="e.g. dev@college.edu or +91 98765 43210" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Academic Email / Phone <span style="color:var(--danger);">*</span></label>
+                        <input type="text" required placeholder="e.g. dev@college.edu or +91 98765 43210" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Role You Wish to Take Up <span style="color:#f43f5e;">*</span></label>
-                        <input type="text" required value="${openRoles.split(',')[0].trim()}" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem; font-weight:500;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Role You Wish to Take Up <span style="color:var(--danger);">*</span></label>
+                        <input type="text" required value="${openRoles.split(',')[0].trim()}" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:16px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">GitHub / Portfolio Link</label>
-                        <input type="url" placeholder="https://github.com/yourhandle" class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem;" />
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">GitHub / Portfolio Link</label>
+                        <input type="url" placeholder="https://github.com/yourhandle" class="form-control" />
                     </div>
                     <div class="form-group" style="margin-bottom:18px;">
-                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:#f1f5f9;">Relevant Experience &amp; Contributions</label>
-                        <textarea rows="3" placeholder="Share any relevant projects, libraries, or previous hackathon work..." class="form-control" style="width:100%; padding:11px 14px; border:1.5px solid #334155; border-radius:8px; background:#141f35; color:#ffffff; font-size:0.95rem; resize:vertical;"></textarea>
+                        <label style="font-size:0.88rem; font-weight:600; display:block; margin-bottom:6px; color:var(--text-dark);">Relevant Experience &amp; Contributions</label>
+                        <textarea rows="3" placeholder="Share any relevant projects, libraries, or previous hackathon work..." class="form-control" style="resize:vertical;"></textarea>
                     </div>
                     <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:20px;">
                         <button type="button" class="btn btn-secondary" onclick="document.getElementById('fh-universal-modal').classList.remove('active')">Cancel</button>

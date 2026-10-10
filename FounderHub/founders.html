@@ -57,9 +57,7 @@
         <div class="container">
             <ul class="quick-jump-links">
                 <li><a href="#founders-list">Founders Directory</a></li>
-                <li><a href="#cohort-roadmap">Incubation Roadmap (Ordered Lists)</a></li>
-                <li><a href="#skill-taxonomy">Skill Taxonomy (Nested Lists)</a></li>
-                <li><a href="#founder-glossary">Terminology (<span style="text-transform:lowercase;">&lt;dl&gt;</span> Glossary)</a></li>
+                <li><a href="#featured-founder">Founder of the Month</a></li>
             </ul>
         </div>
     </div>
@@ -443,120 +441,17 @@
             </div>
         </section>
 
-        <!-- ===== HTML Lists Section: Ordered, Nested & Definition Lists (Unit 2, Slides 31-41) ===== -->
-        <section class="section section-alt" id="cohort-roadmap">
-            <div class="container">
-                <h2 class="section-title">Cohort Incubation Roadmap &amp; Skill Taxonomies</h2>
-                <p class="section-subtitle">
-                    Demonstrating Ordered Lists with <code>type="1"</code>, <code>type="A"</code>, 
-                    and <code>start="5"</code> (Unit 2, Slides 35-37), plus nested unordered lists.
-                </p>
-
-                <div class="grid-2">
-
-                    <!-- Ordered List: Milestone Phases -->
-                    <div class="card">
-                        <h3>5-Stage Founder Incubation Process</h3>
-                        <p>Founders advance through sequential verification milestones (Ordered List with <code>type="1"</code>):</p>
-                        <ol class="list-decimal" type="1" start="1">
-                            <li>
-                                <strong>Problem Discovery &amp; Validation:</strong>
-                                Conduct 30+ student user interviews to confirm genuine demand.
-                            </li>
-                            <li>
-                                <strong>MVP Prototyping:</strong>
-                                Build an initial proof-of-concept using pure HTML5, CSS3, and mock data.
-                            </li>
-                            <li>
-                                <strong>Peer Review &amp; Beta Testing:</strong>
-                                Deploy prototype to 100+ beta student users across campus hostels.
-                            </li>
-                            <li>
-                                <strong>Business Model Formulation:</strong>
-                                Calculate unit economics, server hosting costs, and gross margins.
-                            </li>
-                            <li>
-                                <strong>Demo Day &amp; Grant Pitching:</strong>
-                                Present before institutional angel networks and collegiate incubators.
-                            </li>
-                        </ol>
-
-                        <h4 style="margin-top:20px;">Secondary Track Evaluation (<code>type="A"</code>)</h4>
-                        <ol class="list-alpha" type="A">
-                            <li>Intellectual Property &amp; Trademark Clearance</li>
-                            <li>Privacy Compliance (GDPR &amp; India Digital Personal Data Act)</li>
-                            <li>Venture Incorporation &amp; Founder Vesting Agreements</li>
-                        </ol>
-                    </div>
-
-                    <!-- Nested Lists: Technical Skill Taxonomy -->
-                    <div class="card" id="skill-taxonomy">
-                        <h3>Comprehensive Founder Skill Taxonomy</h3>
-                        <p>Categorized skill tree demonstrating nested <code>&lt;ul&gt;</code> structures with customized bullet markers:</p>
-                        <ul class="list-disc">
-                            <li>
-                                <strong>Frontend Engineering</strong>
-                                <ul class="list-circle">
-                                    <li>HTML5 Semantic Structure (header, nav, main, section, footer)</li>
-                                    <li>CSS3 Box Model (Content, Padding, Border, Margin)</li>
-                                    <li>CSS Responsive Layouts (Flexbox &amp; CSS Grid)</li>
-                                </ul>
-                            </li>
-                            <li>
-                                <strong>Backend &amp; Cloud Infrastructure</strong>
-                                <ul class="list-circle">
-                                    <li>Node.js &amp; Python REST APIs</li>
-                                    <li>Relational DBs (PostgreSQL) &amp; Document Stores (MongoDB)</li>
-                                    <li>HTTP Methods (GET, POST, PUT, DELETE) &amp; Status Codes (200, 404, 500)</li>
-                                </ul>
-                            </li>
-                            <li>
-                                <strong>Startup Strategy &amp; Growth</strong>
-                                <ul class="list-circle">
-                                    <li>User Acquisition &amp; SEO Best Practices</li>
-                                    <li>Pitch Deck Financial Modeling</li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
-
-                </div>
-
-                <!-- Definition List: Startup Terminology (Unit 2, Slide 39) -->
-                <div class="founder-aside" id="founder-glossary">
-                    <h3 style="color:var(--primary); margin-bottom:8px;">Essential Startup Terminology (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)</h3>
-                    <p style="margin-bottom:16px;">
-                        As taught in Unit 2 Slide 39, Definition Lists present pairs of terms and their corresponding descriptions:
-                    </p>
-                    <dl class="def-list">
-                        <dt>MVP (Minimum Viable Product)</dt>
-                        <dd>The simplest version of a deployable product created to test hypotheses and collect validated customer learning with least effort.</dd>
-
-                        <dt>Product-Market Fit (PMF)</dt>
-                        <dd>The milestone where a startup's product satisfies strong market demand and customers spontaneously recommend it to peers.</dd>
-
-                        <dt>Bootstrapping</dt>
-                        <dd>Building and scaling a venture entirely using personal savings and early customer revenue without external venture capital.</dd>
-
-                        <dt>Cap Table (Capitalization Table)</dt>
-                        <dd>A legal spreadsheet tracking equity ownership percentages, dilution, and liquidation preferences across founders and investors.</dd>
-                    </dl>
-                </div>
-
-            </div>
-        </section>
-
         <!-- ===== Semantic Aside: Founder of the Month (Unit 2, Slide 15) ===== -->
-        <section class="section">
+        <section class="section" id="featured-founder">
             <div class="container">
-                <aside style="background:linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color:#ffffff; padding:36px; border-radius:var(--radius); box-shadow:var(--shadow);">
+                <aside style="background:linear-gradient(135deg, #1b362b 0%, #274c3d 100%); color:#ffffff; padding:36px; border-radius:var(--radius); box-shadow:var(--shadow);">
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
                         <div>
                             <span style="background:var(--accent); color:#ffffff; font-size:0.78rem; font-weight:800; padding:4px 10px; border-radius:4px; text-transform:uppercase;">
                                 Featured &bull; Founder of the Month
                             </span>
                             <h2 style="color:#ffffff; margin-top:12px; margin-bottom:8px;">Aarav Kumar (AI Peer Tutoring Engine)</h2>
-                            <p style="color:#bfdbfe; max-width:650px; margin-bottom:0;">
+                            <p style="color:#e2ebe6; max-width:650px; margin-bottom:0;">
                                 Selected for exceptional implementation of semantic web architectures, peer-to-peer tutoring algorithms, 
                                 and securing second place at the National Smart India Hackathon.
                             </p>
@@ -592,12 +487,11 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Course Highlights</h4>
+                    <h4>Platform Highlights</h4>
                     <ul>
-                        <li><a href="#cohort-roadmap">Ordered Lists (type="1", "A")</a></li>
-                        <li><a href="#skill-taxonomy">Nested Lists</a></li>
-                        <li><a href="#founder-glossary">Definition Lists (&lt;dl&gt;)</a></li>
-                        <li><a href="founder-profile.html#credentials">Founder Credentials</a></li>
+                        <li><a href="#founders-list">Founders Directory</a></li>
+                        <li><a href="#featured-founder">Founder of the Month</a></li>
+                        <li><a href="founder-profile.html">Founder Credentials</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
