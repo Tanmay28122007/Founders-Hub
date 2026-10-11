@@ -36,7 +36,6 @@
             <ul class="quick-jump-links">
                 <li><a href="#overview">&#128218; Project Overview</a></li>
                 <li><a href="#creators">&#128101; Platform Creators</a></li>
-                <li><a href="#html5-syllabus">&#128196; Unit 2: HTML5 Mapping</a></li>
                 <li><a href="#css3-syllabus">&#127912; Unit 3: CSS3 Mapping</a></li>
                 <li><a href="#box-model">&#128230; CSS Box Model</a></li>
                 <li><a href="#frames-vs-iframes">&#128444; Frames vs Iframes</a></li>
@@ -114,91 +113,7 @@
             </div>
         </section>
 
-        <!-- ===== Unit 2: HTML Syllabus Mapping (93 Slides) ===== -->
-        <section class="section section-alt" id="html5-syllabus">
-            <div class="container">
-                <h2 class="section-title">Unit 2 &mdash; HTML Syllabus Mapping (93 Slides)</h2>
-                <p class="section-subtitle">
-                    How every HTML topic from <em>Unit 2- HTML(2).pptx</em> is implemented across the FounderHub project.
-                </p>
 
-                <div class="table-responsive">
-                    <table class="syllabus-table">
-                        <caption>Table 6: Unit 2 HTML Topic-to-Implementation Traceability Matrix</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Slide Range</th>
-                                <th scope="col">Curriculum Topic</th>
-                                <th scope="col">Core Elements / Attributes</th>
-                                <th scope="col">Where Implemented in FounderHub</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Slides 1&ndash;5</td>
-                                <td>HTML Basics &amp; Document Tree</td>
-                                <td><code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;body&gt;</code></td>
-                                <td>Standard across all pages in FounderHub.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 6&ndash;16</td>
-                                <td>HTML5 Semantic Elements</td>
-                                <td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;footer&gt;</code></td>
-                                <td>Full page landmark hierarchy across <code>index.html</code>, <code>founders.html</code>, and profile pages.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 18&ndash;20</td>
-                                <td>Text Formatting Tags</td>
-                                <td><code>&lt;b&gt;</code>, <code>&lt;i&gt;</code>, <code>&lt;u&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code>, <code>&lt;blockquote&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;br&gt;</code></td>
-                                <td>Applied in founder bios, stats (50<sup>+</sup>), environmental metrics, and quotes.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 21&ndash;30</td>
-                                <td>Images &amp; Attributes</td>
-                                <td><code>&lt;img&gt;</code> with <code>src</code>, <code>alt</code>, <code>title</code>, <code>width</code>, <code>height</code>, <code>loading="lazy"</code>, image links, responsive CSS</td>
-                                <td>Avatars in <code>founders.html</code>, project previews in <code>index.html</code>, clickable image links.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 31&ndash;41</td>
-                                <td>Lists &amp; Nested Hierarchies</td>
-                                <td>Unordered (<code>&lt;ul&gt;</code> with disc, circle, square), Ordered (<code>&lt;ol&gt;</code> with <code>type="1", "A", "I"</code>, <code>start="5"</code>), Definition Lists (<code>&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;</code>)</td>
-                                <td>Roadmap phases in <code>founders.html</code>, application guide in <code>opportunities.html</code>.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 42&ndash;54</td>
-                                <td>Multimedia Embedding</td>
-                                <td><code>&lt;audio controls&gt;</code>, <code>&lt;video controls poster&gt;</code>, YouTube <code>&lt;iframe&gt;</code>, <code>&lt;embed&gt;</code> PDF, <code>&lt;object&gt;</code> with fallbacks</td>
-                                <td>Embedded PDF grant guidelines in <code>opportunities.html</code>.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 55&ndash;67</td>
-                                <td>HTML Tables &amp; Cell Merging</td>
-                                <td><code>&lt;table&gt;</code>, <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>border-collapse</code>, <code>rowspan</code>, <code>colspan</code>, <code>scope</code></td>
-                                <td>Tables across <code>startup-ideas.html</code>, <code>opportunities.html</code>, <code>founder-profile.html</code>, and <code>about.html</code>.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 68&ndash;71</td>
-                                <td>Internal &amp; External Linking</td>
-                                <td>Relative paths (<code>page.html</code>), In-page hash bookmarks (<code>#id</code>), External links with <code>target="_blank"</code> and <code>title</code></td>
-                                <td>Quick-Jump navigation bars on every page and external hackathon portal links.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 72&ndash;79</td>
-                                <td>Frameset Deprecation &amp; Iframes</td>
-                                <td>Historical frameset analysis, deprecation rationale, modern <code>&lt;iframe&gt;</code> standard</td>
-                                <td>Examined in detail below in Table 8.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 80&ndash;93</td>
-                                <td>Forms &amp; HTML5 Validation</td>
-                                <td><code>&lt;form action method&gt;</code>, text, password, email, radio, checkbox, single/multiple select, file upload, hidden, textarea, submit/reset, <code>required</code></td>
-                                <td>Exhaustive founder application form in <code>contact.html</code> with dual submit/reset actions.</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
 
         <!-- ===== Unit 3: CSS Syllabus Mapping (74 Slides) ===== -->
         <section class="section" id="css3-syllabus">
