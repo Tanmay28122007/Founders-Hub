@@ -83,14 +83,14 @@
                     Discover entrepreneurs by location, industry domain, and required co-founder skills. Connect and build startups together.
                 </p>
 
-                <!-- Architecture Filter & Search Toolbar -->
-                <div class="filter-toolbar" role="search" aria-label="Founder Search and Filter">
+                <!-- Standard HTML Form Controls for Directory Search (Unit 2, Slides 80-92) -->
+                <form class="filter-toolbar" method="GET" action="founders.html" role="search" aria-label="Founder Search and Filter">
                     <div class="filter-group-left">
                         <div class="search-input-wrap">
                             <span class="search-icon">&#128269;</span>
-                            <input type="text" id="founder-search-input" placeholder="Search by name, skills, location, or vision..." aria-label="Search founders" />
+                            <input type="text" id="founder-search-input" name="search" placeholder="Search by name, skills, location, or vision..." aria-label="Search founders" />
                         </div>
-                        <select id="founder-domain-select" class="filter-select" aria-label="Filter by Domain">
+                        <select id="founder-domain-select" name="domain" class="filter-select" aria-label="Filter by Domain">
                             <option value="">All Domains</option>
                             <option value="EdTech">EdTech &amp; AI</option>
                             <option value="Health">Mental Wellness &amp; Health</option>
@@ -99,20 +99,21 @@
                             <option value="CleanTech">CleanTech</option>
                             <option value="Creator">Creator Economy</option>
                         </select>
-                        <select id="founder-location-select" class="filter-select" aria-label="Filter by Location">
+                        <select id="founder-location-select" name="location" class="filter-select" aria-label="Filter by Location">
                             <option value="">All Locations</option>
                             <option value="Delhi">Delhi (IIT Delhi)</option>
                             <option value="Trichy">Trichy (NIT Trichy)</option>
+                            <option value="Hyderabad">Hyderabad (IIIT Hyderabad)</option>
                             <option value="Pilani">Pilani (BITS Pilani)</option>
                             <option value="Mumbai">Mumbai (NMIMS / IITB)</option>
                             <option value="Vellore">Vellore (VIT Vellore)</option>
                         </select>
                     </div>
                     <div class="filter-meta">
-                        <span id="founder-results-count" class="results-count">Showing 6 of 6 Founders</span>
-                        <button type="button" id="founder-clear-filters" class="btn-clear-filters">Reset</button>
+                        <span id="founder-results-count" class="results-count">Active Cohort: 6 Founders</span>
+                        <button type="reset" id="founder-clear-filters" class="btn-clear-filters">Reset</button>
                     </div>
-                </div>
+                </form>
 
                 <div class="grid-3">
 
@@ -164,7 +165,7 @@
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
                             <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Aarav Kumar" data-founder-role="Growth &amp; Campus Partnerships Lead">Collaborate</button>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
 
@@ -215,17 +216,17 @@
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Priya Sharma" data-founder-role="Full-Stack Web Architect">Collaborate</button>
+                            <a href="founder-profile-priya.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
 
-                    <!-- Founder 3: Rohit Verma -->
-                    <article class="founder-card" id="founder-rohit" data-domain="AgriTech" data-location="Pilani">
-                        <img src="images/avatar-rohit.svg" alt="Rohit Verma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
-                        <h3>Rohit Verma</h3>
+                    <!-- Founder 3: Ritika Sharma -->
+                    <article class="founder-card" id="founder-ritika" data-domain="AgriTech" data-location="Hyderabad">
+                        <img src="images/avatar-ritika.svg" alt="Ritika Sharma avatar" class="founder-avatar" width="80" height="80" loading="lazy" />
+                        <h3>Ritika Sharma</h3>
                         <span class="role-tag">IoT &amp; Hardware Engineer</span>
-                        <p>4<sup>th</sup> Year B.Tech &bull; ECE &bull; <strong>BITS Pilani</strong>, Rajasthan</p>
+                        <p>2<sup>nd</sup> Year B.Tech &bull; CSE &bull; <strong>IIIT Hyderabad</strong>, Telangana</p>
 
                         <p class="idea-label" style="align-self:flex-start;">Technical Skills</p>
                         <div class="tag-list">
@@ -267,8 +268,8 @@
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Rohit Verma" data-founder-role="Frontend / Mobile App Lead">Collaborate</button>
+                            <a href="founder-profile-ritika.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
 
@@ -319,8 +320,8 @@
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Sneha Patel" data-founder-role="Banking Security &amp; Compliance Lead">Collaborate</button>
+                            <a href="founder-profile-sneha.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
 
@@ -371,8 +372,8 @@
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Vikram Malhotra" data-founder-role="Full-Stack Cloud &amp; Analytics Lead">Collaborate</button>
+                            <a href="founder-profile-vikram.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
 
@@ -423,18 +424,10 @@
                         </blockquote>
 
                         <div style="display:flex; gap:8px; width:100%; margin-top:auto;">
-                            <a href="founder-profile.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
-                            <button type="button" class="btn btn-secondary btn-sm btn-express-interest" data-founder-name="Ananya Iyer" data-founder-role="Technical Co-Founder (Audio / AI)">Collaborate</button>
+                            <a href="founder-profile-ananya.html" class="btn btn-primary btn-sm" style="flex:1;">Explore Founder &rarr;</a>
+                            <a href="contact.html" class="btn btn-secondary btn-sm">Collaborate</a>
                         </div>
                     </article>
-
-                    <!-- Empty State Fallback -->
-                    <div id="founder-empty-state" class="empty-state">
-                        <div class="empty-state-icon">&#128269;</div>
-                        <h3 class="empty-state-title">No Founders Found</h3>
-                        <p class="empty-state-desc">We couldn't find any founders matching your current search criteria. Try clearing some filters or searching for broader terms.</p>
-                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('founder-clear-filters').click()">Clear All Filters</button>
-                    </div>
 
                 </div>
             </div>
@@ -502,27 +495,11 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project. All Rights Reserved.</p>
+                <p>&copy; 2026 FounderHub. All Rights Reserved.</p>
                 <p><a href="#founders-list" style="color:var(--text-mid); text-decoration:none;">&#8593; Back to Top</a></p>
             </div>
         </div>
     </footer>
-
-    <!-- ===== Universal Collaboration & Registration Modal ===== -->
-    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
-        <div class="fh-modal-container">
-            <div class="fh-modal-header">
-                <h3 id="fh-modal-title" class="fh-modal-title">Connect with Founder</h3>
-                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
-            </div>
-            <div id="fh-modal-body" class="fh-modal-body">
-                <!-- Injected via JavaScript -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Client-Side Discovery & Modal JavaScript Engine -->
-    <script src="js/main.js"></script>
 
 </body>
 </html>

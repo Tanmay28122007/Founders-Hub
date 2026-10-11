@@ -80,7 +80,7 @@
                         </thead>
                         <tbody>
                             <!-- Category 1: Hackathons (demonstrates rowspan="2") -->
-                            <tr>
+                            <tr id="hackathons">
                                 <th scope="row" rowspan="2" style="background:#f8f6f0; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                     <strong>National Hackathons</strong>
                                 </th>
@@ -130,7 +130,7 @@
                             </tr>
 
                             <!-- Category 3: Campus Incubators (demonstrates rowspan="2") -->
-                            <tr>
+                            <tr id="incubators">
                                 <th scope="row" rowspan="2" style="background:#f8f6f0; color:var(--text-dark); vertical-align:middle; text-align:center;">
                                     <strong>Incubation Cohorts</strong>
                                 </th>
@@ -182,27 +182,15 @@
                     Explore active hackathons, upcoming startup pitch challenges, equity-free incubation grants, and past benchmark competitions.
                 </p>
 
-                <!-- Status Tab Switcher (Ongoing, Upcoming, Past) -->
-                <div class="opp-tabs-nav" role="tablist" aria-label="Opportunity Status Tabs">
-                    <button type="button" class="opp-tab-btn active" data-tab="ongoing" role="tab" aria-selected="true">&#9679; Ongoing (Active)</button>
-                    <button type="button" class="opp-tab-btn" data-tab="upcoming" role="tab" aria-selected="false">&#128197; Upcoming (Scheduled)</button>
-                    <button type="button" class="opp-tab-btn" data-tab="past" role="tab" aria-selected="false">&#128218; Past Opportunities (Reference)</button>
-                </div>
-
-                <!-- Category Filter Toolbar -->
+                <!-- Status & Category Overview Navigation (Unit 2 Semantic Badges) -->
                 <div class="filter-toolbar" style="margin-bottom: 24px;">
-                    <div class="filter-group-left">
-                        <select id="opp-category-select" class="filter-select" aria-label="Filter by Category">
-                            <option value="">All Opportunity Categories</option>
-                            <option value="hackathon">Hackathons</option>
-                            <option value="startup competition">Startup Competitions</option>
-                            <option value="pitching">Pitching Events</option>
-                            <option value="incubation">Incubation Programs</option>
-                            <option value="grant">Innovation Challenges &amp; Grants</option>
-                        </select>
+                    <div class="filter-group-left" style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+                        <span class="badge-table badge-green" style="font-size:0.85rem; padding:6px 14px;">&#9679; 3 Active Ongoing</span>
+                        <span class="badge-table badge-blue" style="font-size:0.85rem; padding:6px 14px;">&#128197; 2 Upcoming Sprints</span>
+                        <span class="badge-table badge-amber" style="font-size:0.85rem; padding:6px 14px;">&#128218; 2 Past Benchmarks</span>
                     </div>
                     <div class="filter-meta">
-                        <span id="opp-results-count" class="results-count">Showing 3 Ongoing Opportunities</span>
+                        <span id="opp-results-count" class="results-count">Total 7 National Opportunities</span>
                     </div>
                 </div>
 
@@ -305,7 +293,7 @@
                     </article>
 
                     <!-- ================= UPCOMING 1 ================= -->
-                    <article class="opportunity-card" data-status="upcoming" data-category="hackathon" style="display:none;">
+                    <article class="opportunity-card" data-status="upcoming" data-category="hackathon">
                         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
                             <span class="badge-opp-category">Hackathon</span>
                             <span class="badge-stage badge-status-upcoming">&#128197; Upcoming</span>
@@ -336,7 +324,7 @@
                     </article>
 
                     <!-- ================= UPCOMING 2 ================= -->
-                    <article class="opportunity-card" data-status="upcoming" data-category="startup competition" style="display:none;">
+                    <article class="opportunity-card" data-status="upcoming" data-category="startup competition">
                         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
                             <span class="badge-opp-category">Startup Competition</span>
                             <span class="badge-stage badge-status-upcoming">&#128197; Upcoming</span>
@@ -367,7 +355,7 @@
                     </article>
 
                     <!-- ================= PAST 1 ================= -->
-                    <article class="opportunity-card" data-status="past" data-category="hackathon" style="display:none;">
+                    <article class="opportunity-card" data-status="past" data-category="hackathon">
                         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
                             <span class="badge-opp-category">Hackathon</span>
                             <span class="badge-stage badge-status-past">&#10004; Completed</span>
@@ -397,7 +385,7 @@
                     </article>
 
                     <!-- ================= PAST 2 ================= -->
-                    <article class="opportunity-card" data-status="past" data-category="grant" style="display:none;">
+                    <article class="opportunity-card" data-status="past" data-category="grant">
                         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:10px;">
                             <span class="badge-opp-category">Innovation Challenge</span>
                             <span class="badge-stage badge-status-past">&#10004; Completed</span>
@@ -424,14 +412,6 @@
                             <a href="startup-ideas.html#cleantech" class="btn btn-secondary btn-sm" style="width:100%;">View Resulting Startup Concept &rarr;</a>
                         </div>
                     </article>
-
-                    <!-- Empty State Fallback -->
-                    <div id="opp-empty-state" class="empty-state">
-                        <div class="empty-state-icon">&#127942;</div>
-                        <h3 class="empty-state-title">No Opportunities Found</h3>
-                        <p class="empty-state-desc">There are currently no events matching this category filter. Try selecting "All Categories" or checking another status tab.</p>
-                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('opp-category-select').value=''; document.getElementById('opp-category-select').dispatchEvent(new Event('change'));">Show All Categories</button>
-                    </div>
 
                 </div>
             </div>
@@ -575,27 +555,11 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Academic Project. All Rights Reserved.</p>
+                <p>&copy; 2026 FounderHub. All Rights Reserved.</p>
                 <p><a href="#opp-table" style="color:var(--text-mid); text-decoration:none;">&#8593; Back to Schedule</a></p>
             </div>
         </div>
     </footer>
-
-    <!-- ===== Universal Collaboration & Registration Modal ===== -->
-    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
-        <div class="fh-modal-container">
-            <div class="fh-modal-header">
-                <h3 id="fh-modal-title" class="fh-modal-title">Opportunity Registration</h3>
-                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
-            </div>
-            <div id="fh-modal-body" class="fh-modal-body">
-                <!-- Injected via JavaScript -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Client-Side Discovery & Modal JavaScript Engine -->
-    <script src="js/main.js"></script>
 
 </body>
 </html>

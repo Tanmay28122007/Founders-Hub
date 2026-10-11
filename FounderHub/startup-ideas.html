@@ -69,14 +69,14 @@
                     Explore ongoing student startup projects across varying maturity stages. Filter by stage, domain, or required roles, and apply to join founding teams.
                 </p>
 
-                <!-- Architecture Filter & Search Toolbar -->
-                <div class="filter-toolbar" role="search" aria-label="Startup Search and Filter">
+                <!-- Standard HTML Form Controls for Project Search (Unit 2, Slides 80-92) -->
+                <form class="filter-toolbar" method="GET" action="startup-ideas.html" role="search" aria-label="Startup Search and Filter">
                     <div class="filter-group-left">
                         <div class="search-input-wrap">
                             <span class="search-icon">&#128269;</span>
-                            <input type="text" id="startup-search-input" placeholder="Search by project name, problem, or required skills..." aria-label="Search startups" />
+                            <input type="text" id="startup-search-input" name="search" placeholder="Search by project name, problem, or required skills..." aria-label="Search startups" />
                         </div>
-                        <select id="startup-stage-select" class="filter-select" aria-label="Filter by Stage">
+                        <select id="startup-stage-select" name="stage" class="filter-select" aria-label="Filter by Stage">
                             <option value="">All Development Stages</option>
                             <option value="Idea">Idea Stage</option>
                             <option value="Research">Research &amp; Validation</option>
@@ -84,7 +84,7 @@
                             <option value="Testing">Testing &amp; Beta</option>
                             <option value="Launched">Launched &amp; Live</option>
                         </select>
-                        <select id="startup-industry-select" class="filter-select" aria-label="Filter by Industry">
+                        <select id="startup-industry-select" name="industry" class="filter-select" aria-label="Filter by Industry">
                             <option value="">All Industries</option>
                             <option value="EdTech">EdTech</option>
                             <option value="HealthTech">HealthTech</option>
@@ -98,10 +98,10 @@
                         </select>
                     </div>
                     <div class="filter-meta">
-                        <span id="startup-results-count" class="results-count">Showing 9 of 9 Projects</span>
-                        <button type="button" id="startup-clear-filters" class="btn-clear-filters">Reset</button>
+                        <span id="startup-results-count" class="results-count">Verified Directory: 9 Projects</span>
+                        <button type="reset" id="startup-clear-filters" class="btn-clear-filters">Reset</button>
                     </div>
-                </div>
+                </form>
 
                 <div class="grid-3">
 
@@ -141,7 +141,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Offering 20&ndash;30% equity for technical co-founder.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PeerPrep AI" data-startup-roles="Growth Lead, FastAPI Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 2: HealthTech -->
@@ -180,7 +180,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Encrypted chat infrastructure lead wanted.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="MindEase Campus" data-startup-roles="Backend Architect, WebSockets Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 3: AgriTech -->
@@ -194,7 +194,7 @@
                         </div>
 
                         <p style="font-size:0.85rem; color:var(--text-mid); margin-bottom:6px;">
-                            <strong>Founder:</strong> <a href="founders.html#founder-rohit" style="color:var(--primary); font-weight:600;">Rohit Verma (BITS Pilani)</a>
+                            <strong>Founder:</strong> <a href="founders.html#founder-ritika" style="color:var(--primary); font-weight:600;">Ritika Sharma (IIIT Hyderabad)</a>
                         </p>
                         <div class="startup-meta-duration">
                             <span>&#128197; Initiated: Oct 2025</span> &bull; <span>Active: 6 Months</span>
@@ -219,7 +219,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Grant funding secured; hardware prototype ready.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="AgriSense Telemetry" data-startup-roles="Mobile Web Lead, Flutter Developer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 4: FinTech -->
@@ -258,7 +258,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Partnering with student banks for pilot rollout.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PocketSplit" data-startup-roles="FinTech Legal Lead, React Native Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 5: CleanTech -->
@@ -297,7 +297,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Hardware sensors built; cloud architect wanted.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="EcoDorm Telemetry" data-startup-roles="Cloud Architect, AWS IoT Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 6: Creator Economy -->
@@ -336,7 +336,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Currently generating monthly sponsor revenue.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="PodCastle" data-startup-roles="Audio AI DSP Engineer, Video Editor" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 7: GovTech -->
@@ -375,7 +375,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Seeking policy researchers and geocoding devs.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="CivicPulse" data-startup-roles="Open Data Engineer, GIS Mapping Lead" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 8: LegalTech -->
@@ -414,7 +414,7 @@
                             <span style="font-size:0.78rem; color:#92400e;">Need a technical co-founder to build web form wizard.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="LexStudent IP" data-startup-roles="Full-Stack Web Architect" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
 
                     <!-- Idea 9: FoodTech -->
@@ -453,16 +453,8 @@
                             <span style="font-size:0.78rem; color:#92400e;">30 daily meal subscriptions active in pilot hostel.</span>
                         </div>
 
-                        <button type="button" class="btn btn-primary btn-sm btn-join-startup" data-startup-name="CampusTiffin" data-startup-roles="Logistics Ops Lead, PWA Engineer" style="margin-top:auto;">Join This Startup &rarr;</button>
+                        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:auto;">Join This Startup &rarr;</a>
                     </article>
-
-                    <!-- Empty State Fallback -->
-                    <div id="startup-empty-state" class="empty-state">
-                        <div class="empty-state-icon">&#128640;</div>
-                        <h3 class="empty-state-title">No Startup Concepts Found</h3>
-                        <p class="empty-state-desc">We couldn't find any startup projects matching your filter criteria. Try selecting "All Stages" or clearing the search box.</p>
-                        <button type="button" class="btn btn-primary btn-sm" onclick="document.getElementById('startup-clear-filters').click()">Clear All Filters</button>
-                    </div>
 
                 </div>
             </div>
@@ -523,27 +515,11 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 FounderHub &bull; B.Tech Web Development Course Project. All Rights Reserved.</p>
+                <p>&copy; 2026 FounderHub. All Rights Reserved.</p>
                 <p><a href="#ideas-grid" style="color:var(--text-mid); text-decoration:none;">&#8593; Back to Top</a></p>
             </div>
         </div>
     </footer>
-
-    <!-- ===== Universal Collaboration & Registration Modal ===== -->
-    <div id="fh-universal-modal" class="fh-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="fh-modal-title">
-        <div class="fh-modal-container">
-            <div class="fh-modal-header">
-                <h3 id="fh-modal-title" class="fh-modal-title">Join Startup Team</h3>
-                <button type="button" id="fh-modal-close" class="fh-modal-close" aria-label="Close dialog">&times;</button>
-            </div>
-            <div id="fh-modal-body" class="fh-modal-body">
-                <!-- Injected via JavaScript -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Client-Side Discovery & Modal JavaScript Engine -->
-    <script src="js/main.js"></script>
 
 </body>
 </html>
