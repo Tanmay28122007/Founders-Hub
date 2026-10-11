@@ -36,9 +36,6 @@
             <ul class="quick-jump-links">
                 <li><a href="#overview">&#128218; Project Overview</a></li>
                 <li><a href="#creators">&#128101; Platform Creators</a></li>
-                <li><a href="#box-model">&#128230; CSS Box Model</a></li>
-                <li><a href="#frames-vs-iframes">&#128444; Frames vs Iframes</a></li>
-                <li><a href="#web-fundamentals">&#127760; Web Fundamentals</a></li>
             </ul>
         </div>
     </div>
@@ -48,10 +45,9 @@
         <!-- ===== Page Header ===== -->
         <div class="page-header">
             <div class="container">
-                <h1>About FounderHub &amp; Academic Documentation</h1>
+                <h1>About FounderHub</h1>
                 <p>
-                    Comprehensive curriculum compliance guide mapping all 93 HTML lecture slides, 
-                    74 CSS lecture slides, and 24 Web Fundamentals slides to working codebase components.
+                    A student-focused platform connecting campus entrepreneurs, innovators, and future founders to build transformative projects.
                 </p>
             </div>
         </div>
@@ -113,152 +109,6 @@
         </section>
 
 
-        <!-- ===== CSS Box Model Interactive Visual Breakdown (Unit 3, Slides 12-13) ===== -->
-        <section class="section section-alt" id="box-model">
-            <div class="container">
-                <h2 class="section-title">The CSS Box Model In Action</h2>
-                <p class="section-subtitle">
-                    CSS treats every HTML element as a nested rectangular box (Unit 3, Slide 12). 
-                    Here is the physical breakdown: Margin &rarr; Border &rarr; Padding &rarr; Content.
-                </p>
-
-                <!-- Box Model Visualizer -->
-                <div class="box-model-demo">
-                    <p style="font-weight:bold; color:#854d0e; margin-bottom:8px;">
-                        MARGIN (Outermost spacing clearing area around the border)
-                    </p>
-                    
-                    <div class="box-model-border">
-                        <p style="font-weight:bold; color:#9a3412; margin-bottom:8px;">
-                            BORDER (Solid boundary surrounding the padding)
-                        </p>
-
-                        <div class="box-model-padding">
-                            <p style="font-weight:bold; color:#166534; margin-bottom:8px;">
-                                PADDING (Clear space between the content and the border)
-                            </p>
-
-                            <div class="box-model-content">
-                                CONTENT (Actual text, image, or media of the HTML element)
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card" style="margin-top:20px; background:#f8f6f0; border-left:4px solid var(--primary);">
-                    <h4 style="margin-bottom:6px;">Why <code>box-sizing: border-box;</code> Matters:</h4>
-                    <p style="margin-bottom:0; font-size:0.92rem;">
-                        Under the default browser box model (<code>content-box</code>), adding padding and border increases 
-                        the element's computed width, causing layout breaks. In FounderHub, we apply <code>box-sizing: border-box;</code> 
-                        universally, so <code>width: 300px;</code> includes both padding and border without unexpected overflows.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== HTML Frames vs Modern Iframes (Unit 2, Slides 72-79) ===== -->
-        <section class="section section-alt" id="frames-vs-iframes">
-            <div class="container">
-                <h2 class="section-title">HTML Frames vs. Modern Iframes &amp; CSS Layouts</h2>
-                <p class="section-subtitle">
-                    Why historical <code>&lt;frameset&gt;</code> and <code>&lt;frame&gt;</code> tags were deprecated in HTML5 
-                    and how modern web development replaced them (Unit 2, Slides 72-79).
-                </p>
-
-                <div class="table-responsive">
-                    <table>
-                        <caption>Table 8: Historical Frameset Deprecation Analysis vs. Modern Alternatives</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Aspect / Criterion</th>
-                                <th scope="col">Deprecated HTML Frames (&lt;frameset&gt;, &lt;frame&gt;)</th>
-                                <th scope="col">Modern Alternatives (CSS Grid, Flexbox, &lt;iframe&gt;)</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">HTML5 Status</th>
-                                <td><span class="badge-table badge-amber">Obsolete / Deprecated</span> (No longer standard)</td>
-                                <td><span class="badge-table badge-green">Modern Standard</span> (W3C Living Standard)</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Search Engine Optimization (SEO)</th>
-                                <td>Poor; web crawlers could not properly index multiple isolated documents.</td>
-                                <td>Excellent; semantic HTML5 markup creates a unified crawlable DOM tree.</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Browser Back Button Behavior</th>
-                                <td>Broken; navigating within a frame did not update the parent URL.</td>
-                                <td>Native history support; URL hash bookmarks and navigation work seamlessly.</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Mobile &amp; Responsive Layouts</th>
-                                <td>Incompatible; rigid percentage row/column cuts broke on mobile screens.</td>
-                                <td>Fluid responsive design with media queries, Flexbox, and CSS Grid.</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Modern Use Case for &lt;iframe&gt;</th>
-                                <td>None (Entire page divided into frames is obsolete).</td>
-                                <td>Targeted inline embedding: YouTube videos, Google Maps, payment widgets.</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== Web Fundamentals Summary (Web Fundamentals Lecture) ===== -->
-        <section class="section" id="web-fundamentals">
-            <div class="container">
-                <h2 class="section-title">Web Fundamentals Core Tenets</h2>
-                <p class="section-subtitle">
-                    Essential concepts governing the global internet infrastructure from the <em>Web Fundamentals</em> lecture.
-                </p>
-
-                <div class="grid-3">
-
-                    <div class="card">
-                        <h3 style="color:var(--primary); font-size:1.15rem;">&#127760; Client-Side Rendering</h3>
-                        <p style="font-size:0.9rem;">
-                            The 5-step browser execution pipeline (Slide 13):
-                        </p>
-                        <ol class="list-decimal" style="font-size:0.85rem; padding-left:20px;">
-                            <li>Parse HTML into Document Object Model (DOM)</li>
-                            <li>Load &amp; calculate CSS Object Model (CSSOM)</li>
-                            <li>Execute script logic &amp; event listeners</li>
-                            <li>Compute layout &amp; paint pixels to screen</li>
-                            <li>Listen for user clicks, keyboard, &amp; scrolling</li>
-                        </ol>
-                    </div>
-
-                    <div class="card">
-                        <h3 style="color:var(--primary); font-size:1.15rem;">&#128225; Server-Side Cycle</h3>
-                        <p style="font-size:0.9rem;">
-                            The 4-step web server request-response lifecycle (Slide 14):
-                        </p>
-                        <ol class="list-decimal" style="font-size:0.85rem; padding-left:20px;">
-                            <li><strong>Listen:</strong> Monitor ports (80 HTTP, 443 HTTPS)</li>
-                            <li><strong>Receive:</strong> Accept incoming HTTP request</li>
-                            <li><strong>Process:</strong> Execute business rules &amp; DB queries</li>
-                            <li><strong>Respond:</strong> Emit payload with status code (200 OK)</li>
-                        </ol>
-                    </div>
-
-                    <div class="card">
-                        <h3 style="color:var(--primary); font-size:1.15rem;">&#127988; Web Standards Bodies</h3>
-                        <p style="font-size:0.9rem;">
-                            Standardization organizations ensuring cross-browser interoperability (Slide 21):
-                        </p>
-                        <ul class="list-disc" style="font-size:0.85rem; padding-left:20px;">
-                            <li><strong>W3C:</strong> World Wide Web Consortium (CSS &amp; Accessibility)</li>
-                            <li><strong>WHATWG:</strong> HTML Living Standard specification</li>
-                            <li><strong>ECMA:</strong> Scripting &amp; language definitions</li>
-                        </ul>
-                    </div>
-
-                </div>
-            </div>
-        </section>
 
         <!-- ===== Call to Action ===== -->
         <section class="cta-section">
