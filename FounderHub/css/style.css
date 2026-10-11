@@ -69,9 +69,9 @@
     --radius-xl: 44px;
     --radius-full: 9999px;
 
-    /* Transitions - Snappy, Energetic & Smooth */
-    --transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
-    --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    /* Transitions (Unit 3, Slides 68-73) - Standard ease timing */
+    --transition: all 0.25s ease;
+    --transition-spring: all 0.25s ease;
 }
 
 /* --------------------------------------------------------------------------
@@ -314,9 +314,7 @@ a:focus-visible {
    6. Navigation Bar
    -------------------------------------------------------------------------- */
 .navbar {
-    background-color: rgba(253, 252, 248, 0.94);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background-color: #ffffff;
     border-bottom: 1px solid var(--border);
     position: sticky;
     top: 0;
@@ -344,7 +342,7 @@ a:focus-visible {
 }
 
 .nav-brand:hover {
-    transform: translateY(-2px) scale(1.03);
+    transform: translateY(-1px);
 }
 
 .nav-brand .brand-mark {
@@ -353,13 +351,13 @@ a:focus-visible {
     border-radius: 6px;
     background: linear-gradient(135deg, #274c3d 0%, #bc5438 100%);
     display: inline-block;
-    box-shadow: 0 2px 8px rgba(39, 76, 61, 0.25);
-    transition: var(--transition-spring);
+    box-shadow: 0 2px 6px rgba(39, 76, 61, 0.2);
+    transition: var(--transition);
 }
 
 .nav-brand:hover .brand-mark {
-    transform: scale(1.22) rotate(8deg);
-    box-shadow: 0 6px 16px rgba(188, 84, 56, 0.38);
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(188, 84, 56, 0.3);
 }
 
 .nav-brand span.brand-hub {
@@ -420,7 +418,7 @@ a:focus-visible {
 }
 
 .btn:active {
-    transform: translateY(0px) scale(0.97) !important;
+    transform: translateY(1px);
 }
 
 .btn-primary {
@@ -700,8 +698,8 @@ a:focus-visible {
 }
 
 .card:hover {
-    transform: translateY(-12px) scale(1.025);
-    box-shadow: 0 32px 64px -10px rgba(46, 63, 53, 0.2), 0 0 36px rgba(188, 84, 56, 0.2);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
     border-color: var(--accent);
 }
 
@@ -720,25 +718,25 @@ a:focus-visible {
 }
 
 .founder-card:hover {
-    transform: translateY(-14px) scale(1.035);
-    box-shadow: 0 34px 68px -10px rgba(46, 63, 53, 0.22), 0 0 42px rgba(188, 84, 56, 0.25);
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
     border-color: var(--accent);
 }
 
 .founder-avatar {
-    width: 82px;
-    height: 82px;
+    width: 130px;
+    height: 130px;
     border-radius: 50%;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
     object-fit: cover;
-    border: 2.5px solid var(--border);
+    border: 3px solid var(--border);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     transition: var(--transition-spring);
 }
 
 .founder-card:hover .founder-avatar {
     border-color: var(--accent);
-    transform: scale(1.22) rotate(6deg);
-    box-shadow: 0 12px 30px rgba(188, 84, 56, 0.38);
+    transform: scale(1.08);
 }
 
 .founder-card h3 {
@@ -778,72 +776,50 @@ a:focus-visible {
 
 /* Team Square Avatars & Cards */
 .team-member-card {
-    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transition: var(--transition);
     padding: 34px 30px;
-    border-radius: 36px;
+    border-radius: var(--radius-lg);
     text-align: center;
     background: #ffffff;
     border: 1.5px solid var(--border);
-    box-shadow: 0 10px 30px rgba(46, 63, 53, 0.06);
-    position: relative;
-    overflow: hidden;
-    cursor: pointer;
-}
-
-.team-member-card::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(circle, rgba(188, 84, 56, 0.08) 0%, transparent 65%);
-    opacity: 0;
-    transition: opacity 0.4s ease;
-    pointer-events: none;
-}
-
-.team-member-card:hover::before {
-    opacity: 1;
+    box-shadow: var(--shadow-card);
 }
 
 .team-member-card:hover {
-    transform: translateY(-16px) scale(1.05);
+    transform: translateY(-6px);
     border-color: var(--accent);
-    box-shadow: 0 42px 84px rgba(46, 63, 53, 0.24),
-                0 0 52px rgba(188, 84, 56, 0.35);
+    box-shadow: var(--shadow-hover);
 }
 
 .team-avatar-square,
 .team-avatar-oval {
-    width: 220px;
-    height: 220px;
-    aspect-ratio: 1 / 1;
-    border-radius: 34px;
+    width: 200px;
+    height: 200px;
+    border-radius: var(--radius);
     object-fit: cover;
     object-position: center top;
-    border: 3.5px solid var(--primary);
-    box-shadow: 0 8px 24px rgba(46, 63, 53, 0.12);
-    transition: all 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 3px solid var(--primary);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
     display: block;
+    margin: 0 auto;
 }
 
 .team-member-card:hover .team-avatar-square,
 .team-member-card:hover .team-avatar-oval {
-    transform: scale(1.12) rotate(3deg);
     border-color: var(--accent);
-    box-shadow: 0 22px 48px rgba(188, 84, 56, 0.42);
+    box-shadow: 0 8px 24px rgba(188, 84, 56, 0.25);
 }
 
 .team-member-card h4 {
     font-family: var(--font-heading);
     color: var(--text-dark);
     font-size: 1.35rem;
-    transition: color 0.3s ease;
+    transition: var(--transition);
 }
 
 .team-member-card:hover h4 {
-    color: var(--accent) !important;
+    color: var(--accent);
     text-shadow: none;
 }
 
@@ -868,8 +844,8 @@ a:focus-visible {
 }
 
 .idea-card:hover {
-    transform: translateY(-12px) scale(1.03);
-    box-shadow: 0 32px 64px -10px rgba(46, 63, 53, 0.2), 0 0 36px rgba(188, 84, 56, 0.22);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
     border-color: var(--accent);
 }
 
@@ -925,9 +901,9 @@ a:focus-visible {
 }
 
 .opportunity-card:hover {
-    transform: translateY(-14px) scale(1.03);
-    box-shadow: 0 34px 68px -10px rgba(46, 63, 53, 0.22), 0 0 40px rgba(188, 84, 56, 0.24);
-    border-left-width: 8px;
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-left-width: 6px;
     border-color: var(--accent);
 }
 
@@ -1074,9 +1050,8 @@ tr:nth-child(even) {
 }
 
 tbody tr:hover {
-    background-color: #f0ebe0 !important;
-    box-shadow: inset 6px 0 0 var(--accent);
-    transform: scale(1.004) translateY(-1px);
+    background-color: #f0ebe0;
+    box-shadow: inset 4px 0 0 var(--accent);
 }
 
 tfoot td {
@@ -1456,8 +1431,8 @@ audio {
 }
 
 ::placeholder {
-    color: var(--text-muted) !important;
-    opacity: 0.95 !important;
+    color: var(--text-muted);
+    opacity: 0.9;
 }
 
 .form-options-group {
@@ -2194,8 +2169,8 @@ footer {
 }
 
 .startup-project-card:hover {
-    transform: translateY(-14px) scale(1.035);
-    box-shadow: 0 34px 68px -10px rgba(46, 63, 53, 0.22), 0 0 42px rgba(188, 84, 56, 0.24);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
     border-color: var(--accent);
 }
 
@@ -2251,10 +2226,10 @@ footer {
 }
 
 .opportunity-card:hover {
-    transform: translateY(-14px) scale(1.03);
-    box-shadow: 0 34px 68px -10px rgba(46, 63, 53, 0.22), 0 0 40px rgba(188, 84, 56, 0.24);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
     border-color: var(--accent);
-    border-left-width: 8px;
+    border-left-width: 6px;
 }
 
 .opp-prize-banner {
@@ -2275,26 +2250,4 @@ footer {
 .opp-prize-banner:hover {
     transform: translateY(-3px) scale(1.04);
     box-shadow: 0 8px 24px rgba(39, 76, 61, 0.25);
-}
-
-/* 7. Custom Scrollbar Presentation (CSS3) */
-
-/* 10. Custom Cyber Indigo Dark Scrollbar */
-::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
-}
-
-::-webkit-scrollbar-track {
-    background: #f4f1ea;
-}
-
-::-webkit-scrollbar-thumb {
-    background: #d8d3c7;
-    border-radius: 5px;
-    border: 2px solid #f4f1ea;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: #bc5438;
 }

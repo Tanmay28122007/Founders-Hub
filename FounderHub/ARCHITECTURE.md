@@ -35,7 +35,7 @@ flowchart TD
     Founders["Explore Founders (founders.html)<br/>• Search & Filter System<br/>• Founders Directory Cards<br/>• Incubation Roadmap & Cohorts"]
     FounderProfile["Founder Profile (founder-profile.html)<br/>• In-depth Bio & Credentials<br/>• Current Startup Idea<br/>• Past Projects Portfolio<br/>• Looking-For Co-founder Specs<br/>• Collaboration CTA"]
     
-    Startups["Startup Ideas (startup-ideas.html)<br/>• Stage & Industry Filters<br/>• Startup Project Cards<br/>• Domain Comparison Matrix<br/>• Schema Comparison (XML/JSON)"]
+    Startups["Startup Ideas (startup-ideas.html)<br/>• Stage & Industry Filters<br/>• Startup Project Cards<br/>• Domain Comparison Matrix"]
     StartupModal["Startup Detail View / Modal<br/>• Problem & Solution<br/>• Milestones & Team<br/>• Open Roles & Skills Needed<br/>• 'Join This Startup' CTA"]
     
     Opportunities["Opportunities (opportunities.html)<br/>• Filter: Ongoing / Upcoming / Past<br/>• Category Taxonomy<br/>• Prize & Deadline Badges<br/>• Official Registration CTAs"]
@@ -115,7 +115,6 @@ flowchart TD
   1. *Filter & Sort Bar*: Filter by Stage (`Idea`, `Research`, `MVP Development`, `Testing`, `Launched`) and Industry (`EdTech`, `FinTech`, `HealthTech`, `AgriTech`, `CleanTech`).
   2. *Startup Project Cards*: Rich cards detailing problem statement, founder name (linked to profile), active duration, needed skills, and "Join This Startup" button.
   3. *Domain Comparison Matrix*: Semantic HTML table comparing requirements, tech stacks, and team compositions.
-  4. *Live Data Schema Section*: Educational & structural reference demonstrating data payloads (JSON vs XML formats).
 
 #### 5. Opportunities & Competitions Page (`opportunities.html`)
 * **Purpose**: Curated aggregator of hackathons, grant programs, and incubation challenges.
@@ -172,7 +171,7 @@ To maintain consistency and modularity, the website UI is organized into standar
 | **`OpportunityCard`** | Card Molecule | `title`, `organizer`, `type`, `status` (Ongoing/Upcoming/Past), `deadline`, `prizePool`, `locationType` | Color-coded status ribbon (Green=Ongoing, Blue=Upcoming, Gray=Past), prize callout. |
 | **`StageBadge`** | Atom Pill | `stage`: 'Idea' \| 'Research' \| 'MVP' \| 'Testing' \| 'Launched' | Distinct HSL colors: Amber (Idea), Cyan (Research), Indigo (MVP), Purple (Testing), Emerald (Launched). |
 | **`SkillBadge`** | Atom Pill | `skillName`, `category` (Tech, Design, Business) | Compact padding, rounded-full border-radius, clean legible micro-font. |
-| **`FilterBar`** | Molecule | `searchQuery`, `categoryFilter`, `locationFilter`, `sortOrder` | Responsive flex wrap, instantaneous CSS/JS filter reaction, clear-all toggle. |
+| **`FilterBar`** | Molecule | `searchQuery`, `categoryFilter`, `locationFilter`, `sortOrder` | Responsive layout, semantic form controls, reset action. |
 | **`EmptyState`** | Molecule | `icon`, `title`, `description`, `actionBtn` | Centered layout, illustrated icon, helpful suggestion and reset filter trigger. |
 | **`ExpressInterestModal`** | Organism | `targetEntity` (Founder or Startup), `contactForm` | Accessible dialog, backdrop blur, validation state, dismiss trigger. |
 
@@ -186,13 +185,13 @@ The application handles 3 structured entities: **Founders**, **Startups**, and *
 
 ```json
 {
-  "id": "founder-aarav-kumar",
-  "fullName": "Aarav Kumar",
-  "avatar": "images/avatar-aarav.svg",
-  "initials": "AK",
-  "headline": "AI & Full-Stack Developer | Final Year Computer Science",
-  "location": "Mumbai, India",
-  "institution": "NMIMS MPSTME",
+  "id": "founder-aarav-shah",
+  "fullName": "Aarav Shah",
+  "avatar": "images/aarav.png",
+  "initials": "AS",
+  "headline": "AI & Full-Stack Developer | 2nd Year Computer Science",
+  "location": "Hyderabad, India",
+  "institution": "NMIMS Hyderabad",
   "areasOfInterest": ["FinTech", "AI Agents", "Decentralized Finance"],
   "keySkills": ["Python", "TensorFlow", "React", "TypeScript", "FastAPI", "PostgreSQL"],
   "experience": "2+ years building full-stack web applications and deep learning models.",
@@ -231,9 +230,9 @@ The application handles 3 structured entities: **Founders**, **Startups**, and *
   "initiationDate": "2025-11-15",
   "activeDuration": "5 Months",
   "founder": {
-    "name": "Sneha Patil",
-    "profileSlug": "founder-profile.html#sneha-patil",
-    "role": "Founder & Supply Chain Lead"
+    "name": "Pranshu Sharma",
+    "profileSlug": "founder-profile-pranshu.html#about-pranshu",
+    "role": "Founder & FinTech Lead"
   },
   "problemStatement": "Marginal farmers lose 30-40% of crop value to multiple layers of intermediaries and delayed logistics.",
   "proposedSolution": "Direct batch aggregation mobile platform connecting farmer clusters to university canteens and hostels.",
@@ -244,7 +243,7 @@ The application handles 3 structured entities: **Founders**, **Startups**, and *
     "Q3 2026: Scale to 50 tons monthly throughput"
   ],
   "team": [
-    {"name": "Sneha Patil", "role": "CEO & Operations"},
+    {"name": "Pranshu Sharma", "role": "CEO & Operations"},
     {"name": "Open Position", "role": "Full-Stack Web Architect (Co-Founder)"}
   ],
   "resourcesNeeded": {
@@ -479,29 +478,27 @@ gantt
   - Perform SEO and accessibility checks (`aria-labels`, semantic hierarchy `h1`–`h4`, contrast compliance).
   - Cross-device testing (Chrome, Safari, Firefox; mobile, tablet, desktop).
 
----
+## 9. Scalability Considerations & Future Scope
 
-## 9. Scalability Considerations
-
-While designed with clean HTML5, CSS3, and JavaScript suitable for a high-distinction student project, the architecture is ready for future full-stack expansion:
+While designed as a pure static HTML5 and CSS3 platform for B.Tech academic evaluation, the architecture provides a clear path for future full-stack expansion:
 
 ```mermaid
 graph LR
-    subgraph Current Static Tier
+    subgraph Current Static Architecture
         HTML5[HTML5 Semantic Markup]
-        CSS3[CSS3 Design Tokens]
-        JS[Vanilla JS State & Filtering]
+        CSS3[CSS3 Presentation & Box Model]
+        Nav[Static Links & GET Forms]
     end
 
     subgraph Future Service Tier
         API[Node.js / Express or FastAPI REST API]
         Auth[OAuth2 / University SSO Auth]
-        DB[(PostgreSQL / Supabase)]
+        DB[(PostgreSQL / Database)]
         Realtime[WebSockets Live Chat]
     end
 
     HTML5 -.-> API
-    JS -.-> API
+    Nav -.-> API
     API --> Auth
     API --> DB
     API --> Realtime

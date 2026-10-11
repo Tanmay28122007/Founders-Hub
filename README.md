@@ -13,23 +13,22 @@ FounderHub is a platform that connects aspiring entrepreneurs with potential co-
 
 ## Getting Started
 
-To run FounderHub locally:
+FounderHub is a pure static website built exclusively with **HTML5** and **CSS3**. It requires **no build tools**, **no package manager (npm)**, and **no server or database**.
 
-```bash
-# Clone the repository
-git clone https://github.com/Tanmay28122007/Founders-Hub.git
+### Running FounderHub
 
-# Navigate into the project directory
-cd Founders-Hub
+1. **Directly in Browser (Recommended):**
+   * Simply double-click or open [`FounderHub/index.html`](file:///FounderHub/index.html) in any modern web browser (Google Chrome, Mozilla Firefox, Safari, Microsoft Edge).
+   * All pages, stylesheets, images, and links resolve seamlessly via relative file paths.
 
-# Install dependencies
-npm install
-
-# Start the local development server
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser to view the platform.
+2. **Or clone and open:**
+   ```bash
+   git clone https://github.com/Tanmay28122007/Founders-Hub.git
+   cd Founders-Hub
+   open FounderHub/index.html   # On macOS
+   # or xdg-open FounderHub/index.html  (On Linux)
+   # or start FounderHub/index.html     (On Windows)
+   ```
 
 ## Built With
 
