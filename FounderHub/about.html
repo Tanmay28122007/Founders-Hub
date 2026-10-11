@@ -36,7 +36,6 @@
             <ul class="quick-jump-links">
                 <li><a href="#overview">&#128218; Project Overview</a></li>
                 <li><a href="#creators">&#128101; Platform Creators</a></li>
-                <li><a href="#css3-syllabus">&#127912; Unit 3: CSS3 Mapping</a></li>
                 <li><a href="#box-model">&#128230; CSS Box Model</a></li>
                 <li><a href="#frames-vs-iframes">&#128444; Frames vs Iframes</a></li>
                 <li><a href="#web-fundamentals">&#127760; Web Fundamentals</a></li>
@@ -114,89 +113,8 @@
         </section>
 
 
-
-        <!-- ===== Unit 3: CSS Syllabus Mapping (74 Slides) ===== -->
-        <section class="section" id="css3-syllabus">
-            <div class="container">
-                <h2 class="section-title">Unit 3 &mdash; CSS Syllabus Mapping (74 Slides)</h2>
-                <p class="section-subtitle">
-                    How every styling concept from <em>Unit 3- CSS(2).pptx</em> is structured inside <code>css/style.css</code>.
-                </p>
-
-                <div class="table-responsive">
-                    <table class="syllabus-table">
-                        <caption>Table 7: Unit 3 CSS Presentation Traceability Matrix</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Slide Range</th>
-                                <th scope="col">Curriculum Concept</th>
-                                <th scope="col">CSS Properties / Techniques</th>
-                                <th scope="col">Implementation &amp; Demonstration</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Slides 2&ndash;8</td>
-                                <td>CSS Basics, Selectors &amp; Syntax</td>
-                                <td>Element, class (<code>.class</code>), ID (<code>#id</code>), descendant, pseudo-classes (<code>:hover</code>, <code>:nth-child</code>), comments (<code>/* ... */</code>)</td>
-                                <td>Structured throughout <code>css/style.css</code> with modular headers and clean commenting.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 9&ndash;11</td>
-                                <td>Color Types &amp; Values</td>
-                                <td>Named colors (<code>navy</code>), HEX (<code>#274c3d</code>), RGB/RGBA transparent values (<code>rgba(39,76,61,0.08)</code>)</td>
-                                <td>Configured inside <code>:root</code> variables and transparent card hover shadows.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 12&ndash;13</td>
-                                <td>CSS Box Model</td>
-                                <td>Content &rarr; Padding &rarr; Border &rarr; Margin &bull; <code>box-sizing: border-box;</code></td>
-                                <td>Universal reset in <code>style.css</code> and visual demonstrator below.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 16&ndash;35</td>
-                                <td>External vs. Internal Stylesheets</td>
-                                <td><code>&lt;link rel="stylesheet" href="style.css"&gt;</code> vs. <code>&lt;style&gt;</code> in <code>&lt;head&gt;</code></td>
-                                <td>Site-wide styling via <code>style.css</code>; internal page overrides in <code>founders.html</code> and profile pages.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 36&ndash;48</td>
-                                <td>CSS Precedence &amp; Inline Styles</td>
-                                <td>Inline CSS &gt; Internal CSS &gt; External CSS overriding hierarchy</td>
-                                <td>Applied consistently across page layout components.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 49&ndash;57</td>
-                                <td>Backgrounds &amp; Gradients</td>
-                                <td><code>background-color</code>, <code>background-image</code>, <code>background-size: cover</code>, <code>linear-gradient()</code>, shorthand <code>background</code></td>
-                                <td>Hero section gradients, page banners in profile pages, and CTA sections.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 58&ndash;67</td>
-                                <td>Typography &amp; Fonts</td>
-                                <td><code>font-family</code> stacks with fallbacks, <code>font-size</code> (px, rem, em), <code>font-weight</code>, <code>font-style</code>, line-height</td>
-                                <td>Prioritized typography stack with standard system and serif fallbacks.</td>
-                            </tr>
-                            <tr>
-                                <td>Slides 68&ndash;73</td>
-                                <td>Images &amp; Responsive Presentation</td>
-                                <td>Dimensions, borders, <code>border-radius</code>, <code>transform: scale(...)</code>, box-shadow</td>
-                                <td>Card and avatar presentation across all pages.</td>
-                            </tr>
-                            <tr>
-                                <td>Slide 28</td>
-                                <td>Responsive Design &amp; Media Queries</td>
-                                <td><code>@media (max-width: 900px)</code> and <code>@media (max-width: 600px)</code></td>
-                                <td>Mobile-first adaptive layouts re-stacking grids into single columns.</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-
         <!-- ===== CSS Box Model Interactive Visual Breakdown (Unit 3, Slides 12-13) ===== -->
-        <section class="section" id="box-model">
+        <section class="section section-alt" id="box-model">
             <div class="container">
                 <h2 class="section-title">The CSS Box Model In Action</h2>
                 <p class="section-subtitle">
