@@ -1,5 +1,7 @@
 # FounderHub 🚀
 
+![FounderHub Banner](FounderHub/images/founder-banner.png)
+
 FounderHub is a platform that connects aspiring entrepreneurs with potential co-founders, helping them collaborate, share startup ideas, showcase projects, and build innovative ventures together.
 
 ## Features
